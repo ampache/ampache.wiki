@@ -82,7 +82,7 @@ Your Ampache server can be accessed through DAAP protocol (iTunes server) but th
  * Default configuration is for Apache web server, you have to adapt /daap/.htaccess script for your web server if you're not using Apache
  * Url rewriting Apache mod must be enabled
  * You have to setup a dedicated Virtual Host for DAAP backend pointing to /daap subdirectory, and listen on port 3689 (recommended). Vhost example:
-```
+```htaccess
 <VirtualHost *:3689>
     DocumentRoot /var/local/ampache/daap/
     
@@ -95,7 +95,7 @@ Your Ampache server can be accessed through DAAP protocol (iTunes server) but th
 </VirtualHost>
 ```
  * Most DAAP clients only support server auto-discovery. You should setup [Avahi](https://wiki.archlinux.org/index.php/avahi) and add the following `/etc/avahi/services/ampache-daap.service` file:
-```
+```xml
 <?xml version="1.0" standalone='no'?>
 <!DOCTYPE service-group SYSTEM "avahi-service.dtd">
 <service-group>
