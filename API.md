@@ -82,7 +82,7 @@ Your Ampache server can be accessed through DAAP protocol (iTunes server) but th
  * Default configuration is for Apache web server, you have to adapt /daap/.htaccess script for your web server if you're not using Apache
  * Url rewriting Apache mod must be enabled
  * You have to setup a dedicated Virtual Host for DAAP backend pointing to /daap subdirectory, and listen on port 3689 (recommended). Vhost example:
-```htaccess
+```
 <VirtualHost *:3689>
     DocumentRoot /var/local/ampache/daap/
     
