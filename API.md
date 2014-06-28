@@ -75,3 +75,39 @@ Your Ampache server can be accessed through Plex API but there is some prerequis
  * PHP cUrl mod must be installed
  * Plex users are linked to Ampache users based on e-mail address. Setup correctly your user email address or disable this feature in the following management interface.
  * Administrate and publish the server to myPlex with http://localhost:32400/web
+
+# DAAP API
+Your Ampache server can be accessed through DAAP protocol (iTunes server) but there is some prerequisite for that:
+ * You must enable _DAAP Backend_ in System settings.
+ * Default configuration is for Apache web server, you have to adapt /daap/.htaccess script for your web server if you're not using Apache
+ * Url rewriting Apache mod must be enabled
+ * You have to setup a dedicated Virtual Host for DAAP backend pointing to /daap subdirectory, and listen on port 3689 (recommended). Vhost example:
+```
+<VirtualHost *:3689>
+    DocumentRoot /var/local/ampache/daap/
+    
+    <Directory "/var/local/ampache/daap/">
+        Options Indexes FollowSymLinks MultiViews
+        AllowOverride all
+            Order allow,deny
+        Allow from all
+    </Directory>
+</VirtualHost>
+```
+ * Most DAAP clients only support server auto-discovery. You should setup [Avahi](https://wiki.archlinux.org/index.php/avahi) and add the following `/etc/avahi/services/ampache-daap.service` file:
+```
+<service-group>
+  <name replace-wildcards="yes">%h</name>
+
+  <service>
+    <type>_daap._tcp</type>
+    <port>3689</port>
+  </service>
+  
+  <service>
+    <type>_rsp._tcp</type>
+    <port>3689</port>
+  </service>
+</service-group>
+```
+ * PHP cUrl mod is recommended
