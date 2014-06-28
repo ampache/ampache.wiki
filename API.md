@@ -96,8 +96,10 @@ Your Ampache server can be accessed through DAAP protocol (iTunes server) but th
 ```
  * Most DAAP clients only support server auto-discovery. You should setup [Avahi](https://wiki.archlinux.org/index.php/avahi) and add the following `/etc/avahi/services/ampache-daap.service` file:
 ```
+<?xml version="1.0" standalone='no'?>
+<!DOCTYPE service-group SYSTEM "avahi-service.dtd">
 <service-group>
-  <name replace-wildcards="yes">%h</name>
+  <name>Ampache DAAP protocol</name>
 
   <service>
     <type>_daap._tcp</type>
