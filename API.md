@@ -111,3 +111,4 @@ Your Ampache server can be accessed through DAAP protocol (iTunes server) but th
 </service-group>
 ```
  * PHP cUrl mod is recommended
+ * DAAP protocol doesn't support multiusers. If you want authentication, you should setup the DAAP password configuration in system settings.
