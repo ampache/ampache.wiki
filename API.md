@@ -95,8 +95,8 @@ Your Ampache server can be accessed through DAAP protocol (iTunes server) but th
 </VirtualHost>
 ```
  * Most DAAP clients only support server auto-discovery.
-  - On Linux: you should setup [Avahi](https://wiki.archlinux.org/index.php/avahi) and add the following `/etc/avahi/services/ampache-daap.service` file:
-```xml
+  * On Linux: you should setup [Avahi](https://wiki.archlinux.org/index.php/avahi) and add the following `/etc/avahi/services/ampache-daap.service` file:
+ ```xml
 <?xml version="1.0" standalone='no'?>
 <!DOCTYPE service-group SYSTEM "avahi-service.dtd">
 <service-group>
@@ -113,7 +113,6 @@ Your Ampache server can be accessed through DAAP protocol (iTunes server) but th
   </service>
 </service-group>
 ```
-
-  - On Windows: you should run the following command once Bonjour service installed: `dns-sd -R "Ampache DAAP" _daap._tcp local 3689`
+  * On Windows: you should run the following command once Bonjour service installed: `dns-sd -R "Ampache DAAP" _daap._tcp local 3689`
  * PHP cUrl mod is recommended
  * DAAP protocol doesn't support multiusers. If you want authentication, you should setup the DAAP password configuration in system settings.
