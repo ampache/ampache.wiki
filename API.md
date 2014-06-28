@@ -116,7 +116,7 @@ Your Ampache server can be accessed through DAAP protocol (iTunes server) but th
     <txt-record>Ver=131073</txt-record>
     <txt-record>DvSv=2305</txt-record>
     <txt-record>DvTy=iTunes</txt-record>
-    <txt-record>DbId=D41D8CD98F00B204</txt-record>
+    <txt-record>DbId=416D7061636865</txt-record>
   </service>
   
   <service>
@@ -125,6 +125,6 @@ Your Ampache server can be accessed through DAAP protocol (iTunes server) but th
   </service>
 </service-group>
 ```
-  * On Windows: you should run the following commands once Bonjour service installed: `dns-sd -R "Ampache DAAP" _daap._tcp local 3689` and `dns-sd -R "Ampache Touch" _touch-able._tcp local 3689 txtvers=1 OSsi=0x10313 CtlN=Ampache Ver=131073 DvSv=2305 DvTy=iTunes DbId=D41D8CD98F00B204`
+  * On Windows: you should run the following commands once Bonjour service installed: `dns-sd -R "Ampache DAAP" _daap._tcp local 3689` and `dns-sd -R "Ampache Touch" _touch-able._tcp local 3689 txtvers=1 OSsi=0x10313 CtlN=Ampache Ver=131073 DvSv=2305 DvTy=iTunes DbId=416D7061636865`
  * PHP cUrl mod is recommended
  * DAAP protocol doesn't support multiusers. If you want authentication, you should setup the DAAP password configuration in system settings.
