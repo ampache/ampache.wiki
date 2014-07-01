@@ -139,8 +139,8 @@ Your Ampache server can be accessed through DAAP protocol (iTunes server) but th
  * PHP cUrl mod is recommended
  * DAAP protocol doesn't support multiusers. If you want authentication, you should setup the DAAP password configuration in system settings.
 
-# UPnP API
-Your Ampache server can be accessed through UPnP API but there is some prerequisite for that:
+# UPnP / DLNA API
+Your Ampache server can be accessed through UPnP / DLNA API but there is some prerequisite for that:
  * You must enable _UPnP Backend_ in System settings.
  * PHP Socket mod must be enabled
  * You should broadcast the server periodically calling http://localhost/ampache/upnp/?btnSend=Send+SSDP+broadcast
