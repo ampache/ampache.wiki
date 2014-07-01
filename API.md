@@ -138,3 +138,9 @@ Your Ampache server can be accessed through DAAP protocol (iTunes server) but th
   * On Windows: you should run the following commands once Bonjour service installed: `dns-sd -R Ampache _http._tcp local 3689`, `dns-sd -R Ampache _daap._tcp local 3689`, `dns-sd -R Ampache _dacp._tcp local 3689`, `dns-sd -R Ampache _touch-able._tcp local 3689 txtvers=1 OSsi=0x10313 CtlN=Ampache Ver=131073 DvSv=2305 DvTy=iTunes DbId=416D7061636865`
  * PHP cUrl mod is recommended
  * DAAP protocol doesn't support multiusers. If you want authentication, you should setup the DAAP password configuration in system settings.
+
+# UPnP API
+Your Ampache server can be accessed through Plex API but there is some prerequisite for that:
+ * You must enable _UPnP Backend_ in System settings.
+ * PHP Socket mod must be enabled
+ * You should broadcast the server periodically calling http://localhost/ampache/upnp/?btnSend=Send+SSDP+broadcast
