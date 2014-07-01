@@ -142,5 +142,6 @@ Your Ampache server can be accessed through DAAP protocol (iTunes server) but th
 # UPnP / DLNA API
 Your Ampache server can be accessed through UPnP / DLNA API but there is some prerequisite for that:
  * You must enable _UPnP Backend_ in System settings.
+ * You must also enable _Use beautiful stream url_ in Streaming settings.
  * PHP Socket mod must be enabled
  * You should broadcast the server periodically calling http://localhost/ampache/upnp/?btnSend=Send+SSDP+broadcast
