@@ -140,7 +140,7 @@ Your Ampache server can be accessed through DAAP protocol (iTunes server) but th
  * DAAP protocol doesn't support multiusers. If you want authentication, you should setup the DAAP password configuration in system settings.
 
 # UPnP API
-Your Ampache server can be accessed through Plex API but there is some prerequisite for that:
+Your Ampache server can be accessed through UPnP API but there is some prerequisite for that:
  * You must enable _UPnP Backend_ in System settings.
  * PHP Socket mod must be enabled
  * You should broadcast the server periodically calling http://localhost/ampache/upnp/?btnSend=Send+SSDP+broadcast
