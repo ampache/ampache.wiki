@@ -6,17 +6,18 @@
 ## Few functionalities...
 
   * [Web Player](WebPlayer) (HTML5 and/or Flash web players) (embedded or popup)
-  * [Subsonic Backend](SubsonicBackend) (any subsonic client can play Ampache content transparently)
-  * [Plex Backend](PlexBackend)
+  * [Subsonic Backend](API#subsonic-api) (any subsonic client can play Ampache content transparently)
+  * [Plex Backend](API#plex-api)
+  * [DAAP Backend](API#daap-api)
+  * [UPnP Backend](API#upnp-api)
   * [Localplay for Httpq/MPD/VLC/XBMC](Localplay), [Stream](Stream), [Democratic](Democratic)
-  * [Live streams/Radio](LiveStream)
-  * [Subsonic remote catalog](SubsonicCatalog) (you can import musics coming from an existing Subsonic instance)
-  * [Dropbox remote catalog](DropboxCatalog)
-  * [Soundcloud remote catalog](SoundCloudCatalog)
-  * [GoogleMusic remote catalog](GoogleMusicCatalog)
-  * [Another Ampache instance remote catalog](AmpacheCatalog)
-  * [Get song lyrics from ChartLyrics and LyricsWiki](Lyrics)
-  * [Import metadata from MusicBrainz](MusicBrainz)
-  * [Get similar artists/biography/pictures asynchonously from Last.FM](Last.FM)
-  * [Transcoding](Transcode) (Live transcoding fully configurable using ffmpeg, avconv, neatokeen or any other command)
+  * [Live streams/Radio]
+  * [Subsonic remote catalog] (you can import musics coming from an existing Subsonic instance)
+  * [Dropbox remote catalog]
+  * [Soundcloud remote catalog]
+  * [Another Ampache instance remote catalog]
+  * [Get song lyrics from ChartLyrics and LyricsWiki]
+  * [Import metadata from MusicBrainz]
+  * [Get similar artists/biography/pictures asynchonously from Last.FM]
+  * [Transcoding] (Live transcoding fully configurable using ffmpeg, avconv, neatokeen or any other command)
   * ...
