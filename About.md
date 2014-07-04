@@ -11,13 +11,13 @@
   * [DAAP Backend](API#daap-api)
   * [UPnP Backend](API#upnp-api)
   * [Localplay for Httpq/MPD/VLC/XBMC](Localplay), [Stream](Stream), [Democratic](Democratic)
-  * [Live streams/Radio]
-  * [Subsonic remote catalog] (you can import musics coming from an existing Subsonic instance)
-  * [Dropbox remote catalog]
-  * [Soundcloud remote catalog]
-  * [Another Ampache instance remote catalog]
-  * [Get song lyrics from ChartLyrics and LyricsWiki]
-  * [Import metadata from MusicBrainz]
-  * [Get similar artists/biography/pictures asynchonously from Last.FM]
-  * [Transcoding] (Live transcoding fully configurable using ffmpeg, avconv, neatokeen or any other command)
+  * Live streams/Radio
+  * Subsonic remote catalog (you can import musics coming from an existing Subsonic instance)
+  * Dropbox remote catalog
+  * Soundcloud remote catalog
+  * Another Ampache instance remote catalog
+  * Get song lyrics from ChartLyrics and LyricsWiki
+  * Import metadata from MusicBrainz
+  * Get similar artists/biography/pictures asynchonously from Last.FM
+  * Transcoding (Live transcoding fully configurable using ffmpeg, avconv, neatokeen or any other command)
   * ...
