@@ -16,7 +16,7 @@
   * [Access Control Lists](wiki/ACL)
   * [Ampache Remote catalogs](wiki/API-RPC)
   * [LDAP Authentication](wiki/LDAP)
-  * [Using the API](wiki/API)
+  * [Using the API (Ampache, Subsonic, Plex, UPnP, DAAP ...)](wiki/API)
   * [Command Line Tools](wiki/CLI)
  * [Transcoding](wiki/Transcoding)
  * [Localplay](wiki/Localplay)
@@ -28,7 +28,7 @@
  * [Missing Albums](wiki/Missing-Albums)
  * [Channels](wiki/Channels)
  * [Broadcasts](wiki/Broadcasts)
- * [UPnP / DLNA](wiki/Coherence)
+ * [Coherence (3rd party UPnP / DLNA server)](wiki/Coherence)
 
 ## Theming
  * [Theming Ampache](wiki/Themes)
