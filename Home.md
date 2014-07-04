@@ -16,7 +16,7 @@
   * [Access Control Lists](wiki/ACL)
   * [Ampache Remote catalogs](wiki/API-RPC)
   * [LDAP Authentication](wiki/LDAP)
-  * [Using the API (Ampache, Subsonic, Plex, UPnP, DAAP ...)](wiki/API)
+  * [Using an API (Ampache, Subsonic, Plex, UPnP, DAAP ...)](wiki/API)
   * [Command Line Tools](wiki/CLI)
  * [Transcoding](wiki/Transcoding)
  * [Localplay](wiki/Localplay)
