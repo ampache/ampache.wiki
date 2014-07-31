@@ -1,6 +1,7 @@
-### I'm getting errors about memory limits being reached?
+### I'm getting errors about memory limits being reached / out of memory?
 
 The most common cause of memory issues is a file (or files) with corrupt or malformed tags.  Enable logging to find the file causing the issue.
+This could also happen because your php setting memory limit is too low. You should check your php.ini `memory_limit` setting and maybe increase its value.
 
 ### I'm getting errors about execution time-outs?
 
