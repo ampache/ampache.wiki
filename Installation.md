@@ -55,6 +55,16 @@ server {
 
    # Beautiful URL Rewriting
    rewrite ^/play/ssid/(\w+)/type/(\w+)/oid/([0-9]+)/uid/([0-9]+)/name/(.*)$ /play/index.php?ssid=$1&type=$2&oid=$3&uid=$4&name=$5 last;
+   location /play {
+      if (!-e $request_filename) {
+         rewrite ^/play/art/([^/]+)/([^/]+)/([0-9]+)/thumb([0-9]*)\.([a-z]+)$ /image.php?object_type=$2&object_id=$3&auth=$1;
+         break;
+      }
+
+      rewrite ^/([^/]+)/([^/]+)(/.*)?$ /play/$3?$1=$2;
+      rewrite ^/(/[^/]+|[^/]+/|/?)$ /play/index.php last;
+      break;
+   }
 
    location /rest {
       limit_except GET POST {
