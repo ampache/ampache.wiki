@@ -34,6 +34,20 @@ The key that must be passed to Ampache is the API Key generated for a specific u
 
 `http://localhost/ampache/server/xml.server.php?action=handshake&auth=$apikey
 
+### Application Name
+
+ * Application Name
+
+By default Ampache use USER_AGENT as application name but this could be set through http query string. Add `&client=YourAppName` to override the application name. This parameter also works on stream sessions.
+
+### Geolocation
+
+ * Latitude
+ * Longitude
+ * Place name
+
+Optionally, you can also provide geolocation information `&geo_latitude=$latitude&geo_longitude=$longitude`, with an optional place name if you already know coordinates match `&geo_name=$placename`.
+
 ### Result
 
 If your authenticated User and IP match a row in the Access List the following will be returned.
