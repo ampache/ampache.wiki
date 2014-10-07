@@ -38,7 +38,7 @@ The key that must be passed to Ampache is the API Key generated for a specific u
 
  * Application Name
 
-By default Ampache use USER_AGENT as application name but this could be set through http query string. Add `&client=YourAppName` to override the application name. This parameter also works on stream sessions.
+By default Ampache use USER_AGENT as application name but this could also be defined through http query string. Add `&client=YourAppName` to override the application name. This parameter also works on stream sessions.
 
 ### Geolocation
 
