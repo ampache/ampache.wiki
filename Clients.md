@@ -10,6 +10,7 @@ Client Name | Operating Systems | Description
 :--: | :--: | :--:
 [VLC](http://videolan.org/) | Linux / Windows / MAC | Light and powerful open source player
 [WinAMP](http://www.winamp.com/) | Linux (Wine) / Windows / MAC | The other free and old media player
+[Foobar2000](http://www.foobar2000.org/) | Windows| A Winamp like player on Windows
 [Windows Media Player](http://windows.microsoft.com/en-us/windows/windows-media-player) | Windows | Media player from Microsoft
 And almost any media player able to play http streams.
 
@@ -22,12 +23,22 @@ Client Name | Operating Systems | Description
 [Rhythmbox](https://code.google.com/p/rhythmbox-ampache/) | Linux | Ampache plugin for [Rhythmbox](http://projects.gnome.org/rhythmbox/)
 [Tomahawk](http://www.tomahawk-player.org/) | Linux / Windows / MAC | Another 'Connected' Music player
 [Coherence](http://coherence-project.org/) | Linux / Windows | UPnP/DLNA Server
-[Amdroid](https://play.google.com/store/apps/details?id=com.sound.ampache) | Android | Official Ampache player for Android
-[Ampache.Net](https://play.google.com/store/apps/details?id=johnmooreampachenet.johnmooreampachenet) | Android | Another Ampache player for Android, more up to date.
+[Amdroid](https://play.google.com/store/apps/details?id=com.sound.ampache) | Android | Ampache player for Android
+[Ampache.Net](https://play.google.com/store/apps/details?id=johnmooreampachenet.johnmooreampachenet) | Android | Another Ampache player for Android
+[Just Player](https://play.google.com/store/apps/details?id=jp.co.kayo.android.localplayer) | Android | Another Ampache player for Android
+[Ampdroid](https://github.com/meandor/ampdroid) | Android | Another Ampache player for Android
+[Amplify](https://play.google.com/store/apps/details?id=org.ampache.amplify) | Android | Another Ampache player for Android
+[Lullaby 4 Ampache](https://play.google.com/store/apps/details?id=com.blackspruce.lullaby) | Android | Another Ampache player for Android
 [Ampache Mobile](https://developer.palm.com/appredirect/?packageid=com.app.ampachemobile) | WebOS | Ampache player for PalmPre
 [iAmpache](http://iampache.com/) | iOS | Ampache player for iPhone
+[AmpacheX](http://ampachex.com/) | iOS | Another Ampache player for iPhone
+[iAmp-Mobile)(https://github.com/bahamas10/iAmp-Mobile) | iOS | Another Ampache player for iPhone
 [Ampacheberry](https://code.google.com/p/ampacheberry/) | BlackBerry | Ampache player for BlackBerry
 
 ## Subsonic API clients
 Ampache provide Subsonic API backend. In that way, your server can also be used with Subsonic clients.
 See the official [Subsonic Apps page](http://www.subsonic.org/pages/apps.jsp).
+
+## Plex API clients
+Ampache provide Plex API backend. In that way, your server can also be used with Plex clients.
+See the official [Plex Apps page](https://plex.tv/downloads#plex-apps).
