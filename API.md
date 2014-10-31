@@ -49,6 +49,7 @@ You should get the following XML response:
     <error code="10" message="Required parameter is missing."/>
 </subsonic-response>
 ```
+If you get successfully this XML message, you can now add your server on a Subsonic client, adding *http://localhost/ampache* as web server url.
 
 # Plex API
 Your Ampache server can be accessed through Plex API but there is some prerequisite for that:
