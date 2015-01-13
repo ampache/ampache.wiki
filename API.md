@@ -41,6 +41,7 @@ location /rest/ {
  * Access control and XML-API must be [enabled](API#enabling-use-of-the-api)
  * PHP cUrl mod is highly recommended
  * To not break few clients, Authorization header should be passed (some Apache module can remove this header for security reason). To be sure, please add the following directive in your Apache configuration : ``SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1``
+ * Most SubSonic client will request cover thumbnail. To return real thumbnail on the fly, PHP-GD module is recommended.
 
 Once these prerequisites matched, the best test is to open http://localhost/ampache/rest/ping.view page with your browser and see the output.
 You should get the following XML response:
