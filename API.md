@@ -24,6 +24,7 @@ Your Ampache server can be accessed through SubSonic API but there is some prere
  * You must enable _SubSonic Backend_ in System settings.
  * Default configuration is for Apache web server, you have to adapt /rest/.htaccess script for your web server if you're not using Apache
  * Url rewriting Apache mod must be enabled and your Apache configuration must allow configuration override (AllowOverride all).
+
 If you use Nginx, htaccess is not read. You must add this lines in you VHost file:
 
 ```nginx
@@ -36,6 +37,13 @@ location /rest/ {
 		deny all;
 	}
 }
+```
+
+The same for lighttpd:
+```lighttpd
+url.rewrite-once = (
+  "^/rest/(([^\?]+)\.view)(\?(.*))?" => "/rest/index.php?ssaction=$2&$4"
+)
 ```
 
  * Access control and XML-API must be [enabled](API#enabling-use-of-the-api)
