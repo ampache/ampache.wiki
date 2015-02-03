@@ -25,7 +25,7 @@ Your Ampache server can be accessed through SubSonic API but there is some prere
  * Default configuration is for Apache web server, you have to adapt /rest/.htaccess script for your web server if you're not using Apache
  * Url rewriting Apache mod must be enabled and your Apache configuration must allow configuration override (AllowOverride all).
 
-If you use Nginx, htaccess is not read. You must add this lines in you VHost file:
+If you use Nginx, htaccess files are not read. You must add this lines in your VHost file:
 
 ```nginx
 if ( !-d $request_filename ) {
