@@ -34,6 +34,17 @@ The key that must be passed to Ampache is the API Key generated for a specific u
 
 `http://localhost/ampache/server/xml.server.php?action=handshake&auth=$apikey
 
+### Ampache sheme
+
+To standardize how to transfer Ampache connection information, the following Ampache scheme is defined.
+
+`ampache://authentification@hostname[:port]/subdirectory[#parameters]`
+
+for example:
+ - ampache://myuser:mypwd@localhost/ampache
+ - ampache://yourapikey@localhost:993/ampache#ssl=true
+
+
 ### Application Name
 
  * Application Name
