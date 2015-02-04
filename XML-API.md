@@ -38,7 +38,7 @@ The key that must be passed to Ampache is the API Key generated for a specific u
 
 To standardize how to transfer Ampache connection information, the following Ampache scheme is defined.
 
-`ampache://authentification@hostname[:port]/subdirectory[#parameters]`
+`ampache://authentication@hostname[:port]/subdirectory[#parameters]`
 
 for example:
  - ampache://myuser:mypwd@localhost/ampache
