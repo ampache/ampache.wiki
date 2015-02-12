@@ -42,3 +42,11 @@ See the official [Subsonic Apps page](http://www.subsonic.org/pages/apps.jsp).
 ## Plex API clients
 Ampache provide Plex API backend. In that way, your server can also be used with Plex clients.
 See the official [Plex Apps page](https://plex.tv/downloads#plex-apps).
+
+## UPnP/DLNA clients
+Ampache provide UPnP/DLNA backend. In that way, your server can also be used with UPnP/DLNA clients.
+See wikipedia [UPnP players page](https://en.wikipedia.org/wiki/List_of_UPnP_AV_media_servers_and_clients#UPnP_control_points_and_player_software)
+
+## DAAP clients
+Ampache provide DAAP backend. In that way, your server can also be used with Itunes and other DAAP clients.
+See wikipedia [DAAP clients page](https://en.wikipedia.org/wiki/Digital_Audio_Access_Protocol#DAAP_clients)
