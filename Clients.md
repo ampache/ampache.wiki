@@ -2,7 +2,7 @@
 
 Ampache run on a web interface allowing you to play media directly. See [Standard](Web-Interface) page.
 
-Thanks to its API, Ampache has also been integrated and can be use in a large list of client for several platforms.
+Thanks to its API, Ampache has also been integrated and can be use in a large list of client for several platforms. You should take a look on [API](API) page to check how to setup these APIs.
 
 ## Playlist only clients
 
