@@ -19,6 +19,9 @@ Troubleshooting:
 
  * It's possible that an ACL error is an erroneous error message, particularly in regard to Amarok.  Amarok fails because your RPC version is too old, but doesn't report it.  It then attempts to get through the ACL and you get the ACL message not because the ACL itself is failing, but your client cannot connect do to the previous Version Too Old.  Amarok only reports the last error it got, not the first.
 
+## Note about SSL
+Using Ampache over SSL is recommended for security and privacy reasons, but it can be tricky to setup on few clients. If you're using a self-signed certificate or a certificate delivered by a local authority, be sure you can configure your client to ignore invalid certificates or set the root certificate as a trusted authority (see [ubuntu](http://askubuntu.com/questions/73287/how-do-i-install-a-root-certificate) explanation example).
+
 # SubSonic API
 Your Ampache server can be accessed through SubSonic API but there is some prerequisite for that:
  * You must enable _SubSonic Backend_ in System settings.
@@ -160,3 +163,4 @@ Your Ampache server can be accessed through UPnP / DLNA API but there is some pr
  * You must also enable _Use beautiful stream url_ in Streaming settings.
  * PHP Socket mod must be enabled
  * You should broadcast the server periodically calling `http://localhost/ampache/upnp/?btnSend=Send+SSDP+broadcast` or `php bin/broadcast.inc` with a cron (every 1-2 minutes recommended).
+
