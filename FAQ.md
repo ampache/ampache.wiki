@@ -30,6 +30,19 @@ Don't forget to change them back after you've used the admin panel to reset the 
 
 Another option is to create a new admin account using the [command line tools](CLI)
 
+### Unable to get transcoding working?
+
+You can check first logs to see if there's an error you could resolve by yourself. Otherwise, you can try to execute the transcoding command manually to see if it's working outside Ampache.
+
+Example:
+```
+    2015-02-07 10:27:08 [admin] (stream) -> Transcode command: avconv -i '/music/song.flac' -vn -b:a 32K -c:a libmp3lame -f mp3 pipe:1
+    2015-02-07 10:27:08 [admin] (play) -> Stream ended at 0 (0) bytes out of
+```
+
+For ubuntu, you may have to install ``sudo apt-get install ubuntu-restricted-extras`` to get proprietary codecs to work.
+
+
 ### Ampache / Ampache Doped, what is the difference?
 
 Today, none.
