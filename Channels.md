@@ -25,4 +25,5 @@ channel = true
 
 ## Start a channel
 Channels can be started and stopped from the web interface, in *Channels* page. This could require additional web server permissions to run shell application from php.
+
 You can also start the channel from your terminal using `php bin/channel_run.inc -c 1 > /dev/null &` where *1* is the channel identifier to start.
