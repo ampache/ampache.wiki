@@ -6,7 +6,7 @@ When you choose to become a broadcaster, all web player events (song change, pos
 Listeners cannot interact with their web player which is controlled according to what you're doing on your side. This ensures connected listeners are playing the same music at the same time than you.
 
 ## Prerequisites
-libevent
+ * libevent
 
 ## Apache configuration
 Apache doesn't support WebSocket properly, need to setup a proxy.
