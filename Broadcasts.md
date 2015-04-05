@@ -27,6 +27,7 @@ See http://socketo.me/docs/deploy#serverconfiguration
 ### Ampache settings
 In config/ampache.cfg.php change the following setting:
 ```
+broadcast = true
 websocket_address = "ws://localhost/ws"
 ```
 
