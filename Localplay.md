@@ -7,6 +7,8 @@ Ampache has the ability to remote control 3rd party programs through the web int
   * [MPD](MPD) _Linux_
   * [HttpQ](HttpQ) _Windows_
   * [VideoLan Client](VLC) _Linux and Windows_
+  * [Kodi / XBMC](Kodi) _Linux and Windows_
+  * [UPnP](UPnP Controller) _Linux and Windows_
 
 ## Localplay Permission Levels
 
