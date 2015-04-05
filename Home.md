@@ -23,6 +23,8 @@
   * [MPD](wiki/MPD)
   * [HttpQ](wiki/HttpQ)
   * [VLC](wiki/VLC)
+  * [Kodi](wiki/Kodi)
+  * [UPnP](wiki/UPnP Controller)
  * [Democratic Playback](wiki/Democratic)
  * [Web player](wiki/Web-Player)
  * [Missing Albums](wiki/Missing-Albums)
