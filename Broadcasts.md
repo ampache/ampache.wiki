@@ -25,7 +25,7 @@ You can also temporary open the binding port (8100 here) to internet access and 
 See http://socketo.me/docs/deploy#serverconfiguration
 
 ### Ampache settings
-In config/ampache.cfg.php change the following setting:
+In config/ampache.cfg.php change the following settings:
 ```
 broadcast = true
 websocket_address = "ws://localhost/ws"
