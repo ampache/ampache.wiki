@@ -1,6 +1,9 @@
 # Broadcasts
+Broadcast what you're currently playing in your web player to other users.
 
 ## How it works
+When you choose to become a broadcaster, all web player events (song change, position, play, pause ...) are transmitted to the web socket server which redistribute the information to listeners.
+Listeners cannot interact with their web player which is controlled according to what you're doing on your side. This ensures connected listeners are playing the same music at the same time than you.
 
 ## Prerequisites
 libevent
@@ -22,7 +25,10 @@ You can also temporary open the binding port (8100 here) to internet access and 
 See http://socketo.me/docs/deploy#serverconfiguration
 
 ### Ampache settings
+In config/ampache.cfg.php change the following setting:
+```
 websocket_address = "ws://localhost/ws"
+```
 
 ### Run
 `php bin/websocket_run.inc -p 8100 > /dev/null &`
