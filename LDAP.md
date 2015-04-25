@@ -16,7 +16,7 @@ The above example does not include MySQL authentication support. Ampache can hav
 
   * Specifying an ldap_objectclass value other than "*" may cause authentication to fail--check this value if you are getting authentication failure messages from the login page.
 
-  * The auto_user variable DOES apply to the autocreation of LDAP users in Ampache's database, but the possible values are incorrectly specified. Valid values for auto_user are "guest", "user", and "admin".
+  * The auto_user variable DOES apply to the autocreation of LDAP users in Ampache's database. Valid values for auto_user are "guest", "user", and "admin".
 
   * When setting the value of ldap_filter, the config file states "For OpenLDAP use "uid"". In the large majority of cases this is correct, but it is worth verifying that the uid field does indeed exist in your LDAP configuration if you are having trouble authenticating.
 
