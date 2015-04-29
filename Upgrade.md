@@ -21,11 +21,18 @@ Every attempt is made to make upgrading your Ampache installation as painless as
 
   * Attempt to login as normal, Ampache will prompt you for any database upgrades which must be performed
 
-## Migrating from Ampache 3.4.x --> 3.5
+## Maintenance mode
+If you attempt to run migration or custom scripts, it's good practice to put your website in maintenance mode to avoid users doing mistakes during that time.
+
+To put Ampache in maintenance mode, simply create a new `.maintenance` file in Ampache root directory. An example redirecting a page hosted in ampache.org is provided under `.maintenance.example` file.
+When creating your custom message, don't forget to add `exit;` at the end to stop the script going further.
+
+## Old versions
+### Migrating from Ampache 3.4.x --> 3.5
 
 If Ampache reports that your config file is 'unreadable' after upgrading open your config file and remove all configuration options relating to RSS Feeds, these options should be at the bottom.  This is due to a change in PHP versions which is often done at the same time as an Ampache upgrade. 
 
 
-## Migrating from Ampache 3.3.x --> 3.4
+### Migrating from Ampache 3.3.x --> 3.4
 
 Ampache 3.4 Introduces a new config format. Still follow the basic instructions however when attempting to login Ampache will redirect you to a different update page telling you that your ampache.cfg.php is out of date and must be updated. Run the command line script as instructed before continuing. 
