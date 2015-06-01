@@ -34,6 +34,8 @@ Alternatively, you can specify different arguments if you do not want a full upd
 
 This is intentional as you don't want to run a verify on files that are going to be deleted right after and you don't want to run a verify on the files that just now got added because they're still accurate.
 
+It is recommended to run the command line with the user running your web server (www-data for instance).
+
 ## Troubleshooting a Catalog Build
 
 **Always Enable [Logging](Troubleshooting#Enable-Logging) when troubleshooting your catalog**
