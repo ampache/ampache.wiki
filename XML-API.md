@@ -167,7 +167,7 @@ All methods must be passed as action=METHODNAME. All methods except the handshak
   * following
     * username (username of the user for who to get following list)
   * last_shouts
-    * username (optional, username of the user for who to get latest shouts)
+    * username (username of the user for who to get latest shouts. Optional)
 
 ### Control Methods
   * localplay
