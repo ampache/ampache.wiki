@@ -160,14 +160,15 @@ All methods must be passed as action=METHODNAME. All methods except the handshak
     * filter (UID of video, returns video XML)
   * stats
     * type (Type of album stats to retrieve [newest|highest|frequent|recent|flagged|random])
+    * username (Username filter for the stats, only if type is *recent* for now. Optional)
   * user
-    * username (username of the user for who to get details)
+    * username (Username of the user for who to get details)
   * followers
-    * username (username of the user for who to get followers list)
+    * username (Username of the user for who to get followers list)
   * following
-    * username (username of the user for who to get following list)
+    * username (Username of the user for who to get following list)
   * last_shouts
-    * username (username of the user for who to get latest shouts. Optional)
+    * username (Username of the user for who to get latest shouts. Optional)
 
 ### Control Methods
   * localplay
