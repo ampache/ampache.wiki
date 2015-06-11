@@ -31,11 +31,9 @@
  * [Channels](wiki/Channels)
  * [Broadcasts](wiki/Broadcasts)
  * [Coherence (3rd party UPnP / DLNA server)](wiki/Coherence)
- * [Varnish cache](wiki/Varnish)
 
 ## Theming
  * [Theming Ampache](wiki/Themes)
- * [3nd party themes](https://github.com/ampache/ampache-contrib/tree/master/themes)
 
 ## Development
  * [Coding Standards](wiki/Coding-Standards)
