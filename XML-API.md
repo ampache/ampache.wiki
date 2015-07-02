@@ -194,7 +194,7 @@ For the purpose of this example the Ampache host is 'localhost' and the path to 
 
 **Requesting all genres who's name starts with Rock**
 
-`http://localhost/ampache/server/xml.server.php?action=genres&auth=1234567890123456789012345678901&filter=Rock`
+`http://localhost/ampache/server/xml.server.php?action=tags&auth=1234567890123456789012345678901&filter=Rock`
 
 **Requesting all song titles, with an offset of 5000**
 
