@@ -18,7 +18,7 @@ Vlc comes standard with a built in http interface, this needs to be activated be
           Same as above, directory is mostly at /usr/share/vlc/http , the interface can also be started from the command line see.
 ```
 
-There is no password used so security happens thru a **.host** file that only allows access from hosts in the file("/usr/share/vlc/http/.hosts" for linux) or ("%PROGRAMFILES%\VideoLAN\VLC\http\.hosts" for Windows).
+There is no password used so security happens thru a **.host** file that only allows access from hosts in the file("/usr/share/vlc/lua/http/.hosts" for linux) or ("%PROGRAMFILES%\VideoLAN\VLC\http\.hosts" for Windows).
  
 Here you have to make sure the ip adress of your ampache server is included or uncommented. 
 
@@ -47,4 +47,3 @@ Once you created an instance, the name of the instance should show up under _Act
 
 The vlc controller is still in beta, if you find any errors or problems please let me know (davevdv).
 Vlc uses xml files to communicate and in standard mode sends it's entire medialibary along if requesting a playlist, so a big medialibary can make things slow.
-
