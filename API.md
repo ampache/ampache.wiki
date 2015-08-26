@@ -78,8 +78,7 @@ Your Ampache server can be accessed through Plex API but there is some prerequis
     <Directory "/var/local/ampache/plex/">
         Options Indexes FollowSymLinks MultiViews
         AllowOverride all
-            Order allow,deny
-        Allow from all
+        Require all granted
     </Directory>
 </VirtualHost>
 ```
@@ -96,14 +95,17 @@ Your Ampache server can be accessed through DAAP protocol (iTunes server) but th
  * Url rewriting Apache mod must be enabled
  * You have to setup a dedicated Virtual Host for DAAP backend pointing to /daap subdirectory, and listen on port 3689 (recommended). Vhost example:
 ```
-<VirtualHost *:3689>
+<VirtualHost _default_:3689>
     DocumentRoot /var/local/ampache/daap/
-    
+
+    SetEnv nokeepalive
+    SetEnv downgrade-1.0
+    SetEnv force-response-1.0
+
     <Directory "/var/local/ampache/daap/">
         Options Indexes FollowSymLinks MultiViews
         AllowOverride all
-            Order allow,deny
-        Allow from all
+        Require all granted
     </Directory>
 </VirtualHost>
 ```
