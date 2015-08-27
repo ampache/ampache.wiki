@@ -42,6 +42,10 @@ Example:
 
 For ubuntu, you may have to install ``sudo apt-get install ubuntu-restricted-extras`` to get proprietary codecs to work.
 
+### When using an API (Ampache, Subsonic, UPnP ...) I can browse my library but playback doesn't work whereas it is working using the web interface, how to make it work?
+For most API backend it is recommended to have php cUrl module installed and enabled. Otherwise few clients could failed the playback if they are excepting a specific url format.
+
+If your server support ipv6, be careful that your webserver (eg. Apache) is listening the same way on ipv4 and ipv6. Be aware that when using cUrl with a default configuration, ipv6 will always be used by default on cUrl operations.
 
 ### Ampache / Ampache Doped, what is the difference?
 
