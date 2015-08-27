@@ -6,7 +6,7 @@ The purpose of this document is to establish a standard for all PHP and HTML cod
 Ampache automatically check each commit in respect to this Coding Standards using Travis build. Please make sure your commits/pull requests doesn't break the build checking your files locally with php-cs-fixer utility.
 
  * Go to your local Ampache directory
- * Download [php-cs-fixed](http://cs.sensiolabs.org/get/php-cs-fixer.phar)
+ * Download [php-cs-fixer](http://cs.sensiolabs.org/get/php-cs-fixer.phar)
  * Run `php php-cs-fixer.phar fix -v --fixers=indentation,linefeed,trailing_spaces,short_tag,braces,controls_spaces,eof_ending,visibility --dry-run .`
  * If any error, try to automatic fix it removing `--dry-run` argument
 
