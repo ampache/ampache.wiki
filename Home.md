@@ -31,6 +31,7 @@
  * [Channels](wiki/Channels)
  * [Broadcasts](wiki/Broadcasts)
  * [Coherence (3rd party UPnP / DLNA server)](wiki/Coherence)
+ * [TV Show and Movie File Patterns](wiki/TV-Show-and-Movie-File-Patterns)
 
 ## Theming
  * [Theming Ampache](wiki/Themes)
