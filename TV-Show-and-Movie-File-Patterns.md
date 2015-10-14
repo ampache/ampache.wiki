@@ -21,4 +21,5 @@ Because the following patterns are widely used in news groups and other download
 *Note: The parsing routine is case insensitive and the results will be converted to "camel case" before being imported. Item separators are limited to period (.), hyphen (-), underscore (_) and space (" ").*
 
 ####Abbreviation Filter:
-    Many downloaded files have extraneous abbreviations mixed in with the title and cause problems with parsing the file names. An abbreviation list has been added to the config file to filter out the annoying abbreviations.  The list is not case sensitive.
+
+Many downloaded files have extraneous abbreviations mixed in with the title and cause problems with parsing the file names. An abbreviation list has been added to the config file to filter out the annoying abbreviations.  The list is not case sensitive.
