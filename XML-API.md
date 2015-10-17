@@ -169,6 +169,10 @@ All methods must be passed as action=METHODNAME. All methods except the handshak
     * username (Username of the user for who to get following list)
   * last_shouts
     * username (Username of the user for who to get latest shouts. Optional)
+  * rate
+    * type (library item type, album|artist|song|video)
+    * id (library item id)
+    * rating (rating between 0-5)
 
 ### Control Methods
   * localplay
