@@ -6,7 +6,7 @@ Because the following patterns are widely used in news groups and other download
      1. title.[date].S#[#]E#[#][.episode title].ext
          Example: Awkward (2014).S04E03.Touched by an Angel.mp4
      2. title.[date].#[#]X#[#][.episode title].ext
-        Example: Awkward.2014.04x03.Touched By an Angel.mp4
+        Example: Awkward.2014.04x03.Touched By an AngTV Show and Movie File Patternsel.mp4
      3. title.[date].Season #[#] Episode #[#][.episode title].ext
         Example: Awkward.Season 04 Episode 03.Touched by An Angel.mp4
      4. title.[date].###.ext		(maximum of 9 seasons)
@@ -23,3 +23,9 @@ Because the following patterns are widely used in news groups and other download
 ####Abbreviation Filter:
 
 Many downloaded files have extraneous abbreviations mixed in with the title and cause problems with parsing the file names. An abbreviation list has been added to the config file to filter out the annoying abbreviations.  The list is not case sensitive.
+
+####Configuration for Tvdb and Tmdb plugins.
+
+* metadata_order_video = "filename,getID3,Tvdb"
+
+This order will insure that information from the physical file such as audio/video codecs used will be grabbed.
