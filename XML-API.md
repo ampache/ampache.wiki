@@ -167,12 +167,17 @@ All methods must be passed as action=METHODNAME. All methods except the handshak
     * username (Username of the user for who to get followers list)
   * following
     * username (Username of the user for who to get following list)
+  * toggle_follow
+    * username (Username of the user to follow/unfollow)
   * last_shouts
     * username (Username of the user for who to get latest shouts. Optional)
   * rate
     * type (library item type, album|artist|song|video)
     * id (library item id)
     * rating (rating between 0-5)
+  * timeline
+    * username (Username of the user for who to get the timeline)
+  * friends_timeline
 
 ### Control Methods
   * localplay
