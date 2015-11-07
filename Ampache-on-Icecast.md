@@ -1,0 +1,66 @@
+Ampache can easily serve an [Icecast](http://icecast.org) server using [Ices](http://icecast.org/ices/) and *script* module.
+
+## Ices configuration
+Create a regular Ices configuration file and setup the following input module parameters:
+```xml
+<input>
+   <param name="type">script</param>
+   <param name="program">/etc/ices/get_random.sh</param>
+</input>
+```
+
+## Ampache script file
+Located in this example at /etc/ices/get_random.sh
+```bash
+#!/bin/bash
+
+########################
+## Configuration Begin #
+########################
+
+ICES_TMP=/etc/ices/tmp           # Temporary folder for cache
+AMPACHE=http://localhost/ampache # Ampache server url
+NBCACHE=3                        # Number of tracks to cache
+
+########################
+## Configuration End   #
+########################
+
+
+i=$(<$ICES_TMP/index)
+
+# For first track, do initial cache
+dli=0
+if [ $i -eq 0 ]; then
+   let dli+=$NBCACHE
+fi
+
+while [ $dli -gt -1 ]; do
+   li=$i
+   let li+=$NBCACHE
+   let li-=$dli
+   if [ $li -ge 10 ]; then
+      let li-=9
+   fi
+   wget $AMPACHE'/play/?uid=-1&random=1&transcode_to=ogg' -o /dev/null -O $ICES_TMP/last_$li.ogg
+   let dli-=1
+done
+
+echo $ICES_TMP/last_$i.ogg
+
+((i++))
+if [ $i = 10 ]; then
+   i=1
+fi
+echo $i>$ICES_TMP/index
+```
+
+## Start the source
+ * Create the following script start.sh
+```bash
+`rm /etc/ices/tmp/*.ogg -f
+echo '0'>/etc/ices/tmp/index
+ices /etc/ices/ices.xml
+```
+ * chmod +x start.sh
+ * ./start.sh
