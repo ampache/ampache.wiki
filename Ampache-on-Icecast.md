@@ -10,7 +10,7 @@ Create a regular Ices configuration file and setup the following input module pa
 ```
 
 ## Ampache script file
-Located in this example at /etc/ices/get_random.sh
+get_random.sh, located in this example under /etc/ices
 ```bash
 #!/bin/bash
 
