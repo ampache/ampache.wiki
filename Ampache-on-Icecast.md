@@ -31,8 +31,10 @@ i=$(<$ICES_TMP/ampcache_index)
 
 # For first track, do initial cache
 dli=0
+back=' &'
 if [ $i -eq 0 ]; then
    let dli+=$NBCACHE
+   back=''
 fi
 
 while [ $dli -gt -1 ]; do
@@ -42,7 +44,9 @@ while [ $dli -gt -1 ]; do
    if [ $li -ge 10 ]; then
       let li-=9
    fi
-   wget $AMPACHE'/play/?uid=-1&random=1&transcode_to=ogg' -o /dev/null -O $ICES_TMP/ampcache_$li.ogg
+
+   dlcmd="wget ${AMPACHE}'/play/?uid=-1&random=1&transcode_to=ogg' -o /dev/null -O ${ICES_TMP}/last_${li}.ogg${back}"
+   eval $dlcmd
    let dli-=1
 done
 
