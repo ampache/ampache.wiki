@@ -27,7 +27,7 @@ NBCACHE=3                        # Number of tracks to cache
 ########################
 
 
-i=$(<$ICES_TMP/index)
+i=$(<$ICES_TMP/ampcache_index)
 
 # For first track, do initial cache
 dli=0
@@ -52,14 +52,14 @@ echo $ICES_TMP/ampcache_$i.ogg
 if [ $i = 10 ]; then
    i=1
 fi
-echo $i>$ICES_TMP/index
+echo $i>$ICES_TMP/ampcache_index
 ```
 
 ## Start the source
  * Create the following script start.sh
 ```bash
-rm /etc/ices/tmp/*.ogg -f
-echo '0'>/etc/ices/tmp/index
+rm /tmp/ampcache_*.ogg -f
+echo '0'>/tmp/ampcache_index
 ices /etc/ices/ices.xml
 ```
  * chmod +x start.sh
