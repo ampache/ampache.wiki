@@ -26,3 +26,7 @@ Once you created an instance you the name of the instance should show up under _
 
   * **Ampache can't connect to MPD but I'm sure I've got the host set correctly**: If MPD is not on the same box as your ampache instance you need to make sure that MPD is not listening on localhost, instead it will need to listen on all addresses so that it can accept the stream from Ampache. 
   * **I can add songs but I can't stop or start MPD**: Most likely your [Localplay Access](Localplay#Localplay-Permission-Levels) is set to user, change it to Manager or Admin.
+
+## Ampache and Mopidy
+
+If you're using [Mopidy](http://www.mopidy.com) then you should be aware that it is also possible to browse and play your Ampache library from Mopidy web interface using [Mopidy-Subsonic](https://github.com/rattboi/mopidy-subsonic) backend extension.
