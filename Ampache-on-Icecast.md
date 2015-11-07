@@ -18,7 +18,7 @@ get_random.sh, located in this example under /etc/ices
 ## Configuration Begin #
 ########################
 
-ICES_TMP=/tmp           # Temporary folder for cache
+ICES_TMP=/tmp                    # Temporary folder for cache
 AMPACHE=http://localhost/ampache # Ampache server url
 NBCACHE=3                        # Number of tracks to cache
 
