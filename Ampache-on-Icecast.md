@@ -58,7 +58,7 @@ echo $i>$ICES_TMP/index
 ## Start the source
  * Create the following script start.sh
 ```bash
-`rm /etc/ices/tmp/*.ogg -f
+rm /etc/ices/tmp/*.ogg -f
 echo '0'>/etc/ices/tmp/index
 ices /etc/ices/ices.xml
 ```
