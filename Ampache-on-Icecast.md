@@ -18,7 +18,7 @@ get_random.sh, located in this example under /etc/ices
 ## Configuration Begin #
 ########################
 
-ICES_TMP=/etc/ices/tmp           # Temporary folder for cache
+ICES_TMP=/tmp           # Temporary folder for cache
 AMPACHE=http://localhost/ampache # Ampache server url
 NBCACHE=3                        # Number of tracks to cache
 
@@ -42,11 +42,11 @@ while [ $dli -gt -1 ]; do
    if [ $li -ge 10 ]; then
       let li-=9
    fi
-   wget $AMPACHE'/play/?uid=-1&random=1&transcode_to=ogg' -o /dev/null -O $ICES_TMP/last_$li.ogg
+   wget $AMPACHE'/play/?uid=-1&random=1&transcode_to=ogg' -o /dev/null -O $ICES_TMP/ampcache_$li.ogg
    let dli-=1
 done
 
-echo $ICES_TMP/last_$i.ogg
+echo $ICES_TMP/ampcache_$i.ogg
 
 ((i++))
 if [ $i = 10 ]; then
