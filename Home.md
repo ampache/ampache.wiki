@@ -29,6 +29,7 @@
  * [Web player](wiki/Web-Player)
  * [Missing Albums](wiki/Missing-Albums)
  * [Channels](wiki/Channels)
+  * [[Ampache on Icecast]]
  * [Broadcasts](wiki/Broadcasts)
  * [Coherence (3rd party UPnP / DLNA server)](wiki/Coherence)
  * [TV Shows and Movies](wiki/TV Shows and Movies)
