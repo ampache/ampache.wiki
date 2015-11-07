@@ -2,7 +2,9 @@
 Channels are running server-side and never stop if *random* or *loop* parameters are enabled. Based on existing Ampache playlists and **Icecast** compatible, it's a good way to play the same non-stop music to several third party applications / clients, without any additional server software requirement.
 
 ## Limitations
-PHP is not very well suited for broadcasting. If you attempt to serve hundreds of listeners we would recommend to use a real [Icecast2](http://icecast.org) server. See [[Ampache on Icecast]].
+MP3 on OGG streams only.
+
+Also, PHP is not very well suited for broadcasting. If you attempt to serve hundreds of listeners we would recommend to use a real [Icecast2](http://icecast.org) server. See [[Ampache on Icecast]].
 
 ## Ampache Configuration
 To create an unique stream, [transcoding](Transcoding) must be setup and the target format transcode-allowed.
