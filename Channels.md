@@ -4,7 +4,7 @@ Channels are running server-side and never stop if *random* or *loop* parameters
 ## Limitations
 MP3 or OGG streams only.
 
-Also, PHP is not very well suited for broadcasting. If you attempt to serve hundreds of listeners we would recommend to use a real [Icecast2](http://icecast.org) server. See [[Ampache on Icecast2]].
+Also, PHP is not very well suited for broadcasting. If you attempt to serve hundreds of listeners we would recommend to use a real [Icecast2](http://icecast.org) server. See [[Ampache on Icecast]].
 
 ## Ampache Configuration
 To create a unique stream, [transcoding](Transcoding) must be setup and the target format must be configured as 'allowed' in the cfg file. 
