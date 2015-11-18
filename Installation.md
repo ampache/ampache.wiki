@@ -23,6 +23,10 @@ Whichever method you choose, place the extracted source tree somewhere served by
     tar -xvzf master.tar.gz
     mv master /var/www/html/ampache
 
+#### Composer
+Since 3.8.1, [Composer](https://getcomposer.org/) is used to manage dependencies.
+You should download it and install it (e.g: mv composer.phar /usr/local/bin/composer), then run `composer install --prefer-source --no-interaction` on Ampache directory.
+
 ## Web server configuration
 #### Apache
 Ampache is developed to work instantly with Apache without additional configuration except setting up a regular vhost.
