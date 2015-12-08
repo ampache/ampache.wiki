@@ -27,6 +27,8 @@ Whichever method you choose, place the extracted source tree somewhere served by
 Since 3.8.1, [Composer](https://getcomposer.org/) is used to manage dependencies.
 You should download it and install it (e.g: mv composer.phar /usr/local/bin/composer), then run `composer install --prefer-source --no-interaction` on Ampache directory.
 
+If you cannot use Composer, you should download the release archive *ampache-x.x.x_all.zip* which contains all dependencies.
+
 ## Web server configuration
 #### Apache
 Ampache is developed to work instantly with Apache without additional configuration except setting up a regular vhost.
