@@ -19,6 +19,8 @@ Every attempt is made to make upgrading your Ampache installation as painless as
 
 `cp ampache.old/config/ampache.cfg.php ampache/config/`
 
+  * Since Ampache 3.8.1, don't forget to update [Composer dependencies](https://github.com/ampache/ampache/wiki/Installation#composer) with `composer install --prefer-source --no-interaction`
+
   * Attempt to login as normal, Ampache will prompt you for any database upgrades which must be performed
 
 ## Maintenance mode
