@@ -34,6 +34,7 @@ Client Name | Operating Systems | Description
 [AmpacheX](http://ampachex.com/) | iOS | Another Ampache player for iPhone
 [iAmp-Mobile](https://github.com/bahamas10/iAmp-Mobile) | iOS | Another Ampache player for iPhone
 [Ampacheberry](https://code.google.com/p/ampacheberry/) | BlackBerry | Ampache player for BlackBerry
+[Kodi Plugin](https://github.com/lusum/ampache-xbmc-plugin) | Win Android Linux | Plugin for Kodi Media center
 
 ## Subsonic API clients
 Ampache provide Subsonic API backend. In that way, your server can also be used with Subsonic clients.
