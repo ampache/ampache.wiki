@@ -42,5 +42,5 @@
  * [Code Philosophy](wiki/Code-Philosophy)
  * [Localplay API](wiki/Localplay-API)
  * [XML API Documentation](wiki/XML-API)
- * [Translating Ampache](https://github.com/ampache/ampache/blob/master/locale/base/TRANSLATIONS)
+ * [Translating Ampache](https://github.com/ampache/ampache/blob/master/locale/base/TRANSLATIONS.md)
  
