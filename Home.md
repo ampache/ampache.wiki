@@ -33,6 +33,7 @@
  * [Broadcasts](wiki/Broadcasts)
  * [Coherence (3rd party UPnP / DLNA server)](wiki/Coherence)
  * [TV Shows and Movies](wiki/TV Shows and Movies)
+ * [Podcasts](wiki/Podcasts)
 
 ## Theming
  * [Theming Ampache](wiki/Themes)
