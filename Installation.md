@@ -33,7 +33,6 @@ If you cannot use Composer, you should download the release archive *ampache-x.x
 #### Apache
 Ampache is developed to work instantly with Apache without additional configuration except setting up a regular vhost.
 
-#### Url rewriting
 Some features requires url rewriting to work correctly. It is highly recommended to enable it.
  * Be sure mod_rewrite is enable on your Apache installation. Otherwise install/activate it and restart your Apache service
  * Check that Ampache website is allowed to override Apache settings (`AllowOverride All` in vhost config file for instance).
@@ -127,6 +126,13 @@ server {
     proxy_pass http://127.0.0.1:8100/;
    }
 }
+```
+
+#### Lighttpd
+```
+url.rewrite-once = (
+  "^/rest/(([^\?]+)\.view)(\?(.*))?" => "/rest/index.php?ssaction=$2&$4"
+)
 ```
 ## Web-based Installer
 
