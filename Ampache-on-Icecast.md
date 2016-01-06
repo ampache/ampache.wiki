@@ -1,4 +1,4 @@
-Ampache can easily serve an [Icecast/Icecast2](http://icecast.org) server using [Ices](http://icecast.org/ices/) and *script* module.
+Ampache can easily serve an [Icecast / Icecast2](http://icecast.org) server using [Ices](http://icecast.org/ices/) and *script* module.
 
 ## Ices configuration
 Create a regular Ices configuration file and setup the following input module parameters:
