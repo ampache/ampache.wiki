@@ -52,6 +52,9 @@ server {
    root PATH;
    index index.php;
 
+   # My test platform misbehaved without this set...
+   proxy_max_temp_file_size 0;
+
    # Rewrite rule for Subsonic backend
    if ( !-d $request_filename ) {
       rewrite ^/rest/(.*).view$ /rest/index.php?action=$1 last;
