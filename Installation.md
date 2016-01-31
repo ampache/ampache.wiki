@@ -85,6 +85,8 @@ server {
    }
 
    location /rest {
+      try_files $uri $uri/ @ampacheroute;
+      error_page 404 = @ampacheroute;
       limit_except GET POST {
          deny all;
       }
@@ -125,6 +127,12 @@ server {
     proxy_set_header Host $host;
     proxy_pass http://127.0.0.1:8100/;
    }
+
+   location @ampacheroute {
+    rewrite ^/ampache/rest/(.*)\.view$ /ampache/rest/index.php?action=$1 last;
+    rewrite ^/ampache/rest/fake/(.+)$ /ampache/play/$1 last;
+   }
+
 }
 ```
 
