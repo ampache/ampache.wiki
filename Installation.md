@@ -55,12 +55,6 @@ server {
    # My test platform misbehaved without this set...
    proxy_max_temp_file_size 0;
 
-   # Rewrite rule for Subsonic backend
-   if ( !-d $request_filename ) {
-      rewrite ^/rest/(.*).view$ /rest/index.php?action=$1 last;
-      rewrite ^/rest/fake/(.+)$ /play/$1 last;
-   }
-
    # Rewrite rule for Plex backend
    if ( !-d $request_filename ) {
       rewrite ^/plex/(.*)$ /plex/index.php?action=$1 last;
@@ -88,7 +82,6 @@ server {
    }
 
    location /rest {
-      try_files $uri $uri/ @ampacheroute;
       error_page 404 = @ampacheroute;
       limit_except GET POST {
          deny all;
