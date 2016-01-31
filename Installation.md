@@ -132,8 +132,8 @@ server {
    }
 
    location @ampacheroute {
-    rewrite ^/ampache/rest/(.*)\.view$ /ampache/rest/index.php?action=$1 last;
-    rewrite ^/ampache/rest/fake/(.+)$ /ampache/play/$1 last;
+    rewrite ^/rest/(.*)\.view$ /rest/index.php?action=$1 last;
+    rewrite ^/rest/fake/(.+)$ /play/$1 last;
    }
 
 }
