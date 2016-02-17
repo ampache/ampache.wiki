@@ -32,5 +32,8 @@ websocket_address = "ws://localhost/ws"
 ```
 
 ### Run
+#### Linux
 `php bin/websocket_run.inc -p 8100 > /dev/null &`
 
+#### Windows
+`php bin\websocket_run.inc -p 8100 > nul &`
