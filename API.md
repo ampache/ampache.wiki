@@ -83,7 +83,7 @@ Your Ampache server can be accessed through Plex API but there is some prerequis
 </VirtualHost>
 ```
  * Access control and XML-API must be enabled
- * *http_host* setting in ampache.cfg.php must be configured. You should also configure *local_web_path* setting.
+ * *http_host* and *http_port*settings in ampache.cfg.php must be configured. You should also configure *local_web_path* setting.
  * PHP cUrl mod must be installed
  * Plex users are linked to Ampache users based on e-mail address. Setup correctly your user email address or disable this feature in the following management interface.
  * Administrate and publish the server to myPlex with http://localhost:32400/web
