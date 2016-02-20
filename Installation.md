@@ -45,51 +45,63 @@ Some features requires url rewriting to work correctly. It is highly recommended
 Working Nginx configuration sample for Ampache
 ```
 server {
-   listen   80;
-   server_name FQDN;
-   charset utf-8;
 
-   root PATH;
-   index index.php;
+    # listen to
+    listen  [::]:used_port; #ssl; ipv6 optional with ssl enabled
+    listen       used_port; #ssl; ipv4 optional with ssl enabled
 
-   # My test platform misbehaved without this set...
-   proxy_max_temp_file_size 0;
+    server_name my_server_name;
+    charset utf-8;
 
-   # Rewrite rule for Plex backend
-   if ( !-d $request_filename ) {
-      rewrite ^/plex/(.*)$ /plex/index.php?action=$1 last;
-   }
+    # Logging, error_log mode [notice] is necessary for rewrite_log on,
+    # (very usefull if rewrite rules do not work as expected)
 
-   # Rewrite rule for Channels
-   if (!-d $request_filename){
+         error_log       /var/log/ampache/error.log; # notice;
+       # access_log      /var/log/ampache/access.log;
+       # rewrite_log     on;
+
+    # only optional for ssl encryption enabled: Path to certificate/key
+
+        # ssl_certificate         /etc/ssl/certs/cert.crt;
+        # ssl_certificate_key     /etc/ssl/private/key.key;
+
+    root /var/www/ampache;
+    index index.php;
+
+    # Somebody said this helps, in my setup it doesn't prevent temporary saving in files
+    proxy_max_temp_file_size 0;
+
+    # Rewrite rule for Subsonic backend
+    if ( !-d $request_filename ) {
+        rewrite ^/rest/(.*).view$ /rest/index.php?action=$1 last;
+        rewrite ^/rest/fake/(.+)$ /play/$1 last;
+    }
+
+    # Rewrite rule for Channels
+    if (!-d $request_filename){
       rewrite ^/channel/([0-9]+)/(.*)$ /channel/index.php?channel=$1&target=$2 last;
-   }
+    }
 
-   # Beautiful URL Rewriting
-   rewrite ^/play/ssid/(\w+)/type/(\w+)/oid/([0-9]+)/uid/([0-9]+)/name/(.*)$ /play/index.php?ssid=$1&type=$2&oid=$3&uid=$4&name=$5 last;
-   rewrite ^/play/ssid/(\w+)/type/(\w+)/oid/([0-9]+)/uid/([0-9]+)/client/(.*)/noscrobble/([0-1])/name/(.*)$ /play/index.php?ssid=$1&type=$2&oid=$3&uid=$4&client=$5&noscrobble=$6&name=$7 last;
-   rewrite ^/play/ssid/(\w+)/type/(\w+)/oid/([0-9]+)/uid/([0-9]+)/client/(.*)/noscrobble/([0-1])/api/(.*)/name/(.*)$ /play/index.php?ssid=$1&type=$2&oid=$3&uid=$4&client=$5&noscrobble=$6&api=$7&name=$8 last;
-   rewrite ^/play/ssid/(\w+)/type/(\w+)/oid/([0-9]+)/uid/([0-9]+)/clienT/(.*)/noscrobble/([0-1])/transcode_to/(w+)/bitrate/([0-9]+)/api/(.*)/name/(.*)$ /play/index.php?ssid=$1&type=$2&oid=$3&uid=$4&client=$5&noscrobble=$6&transcode_to=$7&bitrate=$8&api=$9&name=$10 last;
-   rewrite ^/play/ssid/(\w+)/type/(\w+)/oid/([0-9]+)/uid/([0-9]+)/client/(.*)/noscrobble/([0-1])/bitrate/([0-9]+)/player/api/name/(.*)$ /play/index.php?ssid=$1&type=$2&oid=$3&uid=$4&client=$5&noscrobble=$6&bitrate=$7&name=$8 last;
-   location /play {
-      if (!-e $request_filename) {
-         rewrite ^/play/art/([^/]+)/([^/]+)/([0-9]+)/thumb([0-9]*)\.([a-z]+)$ /image.php?object_type=$2&object_id=$3&auth=$1;
-         break;
-      }
+    # Beautiful URL Rewriting
+        rewrite ^/play/ssid/(\w+)/type/(\w+)/oid/([0-9]+)/uid/([0-9]+)/name/(.*)$ /play/index.php?ssid=$1&type=$2&oid=$3&uid=$4&name=$5 last;
+        rewrite ^/play/ssid/(\w+)/type/(\w+)/oid/([0-9]+)/uid/([0-9]+)/client/(.*)/noscrobble/([0-1])/name/(.*)$ /play/index.php?ssid=$1&type=$2&oid=$3&uid=$4&client=$5&noscrobble=$6&name=$7 last;
+        rewrite ^/play/ssid/(.*)/type/(.*)/oid/([0-9]+)/uid/([0-9]+)/client/(.*)/noscrobble/([0-1])/player/(.*)/name/(.*)$ /play/index.php?ssid=$1&type=$2&oid=$3&uid=$4&client=$5&noscrobble=$6&player=$7&name=$8 last;
+        rewrite ^/play/ssid/(.*)/type/(.*)/oid/([0-9]+)/uid/([0-9]+)/client/(.*)/noscrobble/([0-1])/transcode_to/(w+)/bitrate/([0-9]+)/player/(.*)/name/(.*)$ /play/index.php?ssid=$1&type=$2&oid=$3&uid=$4&client=$5&noscrobble=$6&transcode_to=$7&bitrate=$8&player=$9&name=$10 last;
+    
+    # the following line was needed for me to get downloads of single songs to work
+        rewrite ^/play/ssid/(.*)/type/(.*)/oid/([0-9]+)/uid/([0-9]+)/action/(.*)/name/(.*)$ /play/index.php?ssid=$1&type=$2&oid=$3&uid=$4action=$5&name=$6 last;
+        location /play {
+                if (!-e $request_filename) {
+                rewrite ^/play/art/([^/]+)/([^/]+)/([0-9]+)/thumb([0-9]*)\.([a-z]+)$ /image.php?object_type=$2&object_id=$3&auth=$1;
+                break;
+                }
 
-      rewrite ^/([^/]+)/([^/]+)(/.*)?$ /play/$3?$1=$2;
-      rewrite ^/(/[^/]+|[^/]+/|/?)$ /play/index.php last;
-      break;
-   }
+        rewrite ^/([^/]+)/([^/]+)(/.*)?$ /play/$3?$1=$2;
+        rewrite ^/(/[^/]+|[^/]+/|/?)$ /play/index.php last;
+        break;
+        }
 
    location /rest {
-      error_page 404 = @ampacheroute;
-      limit_except GET POST {
-         deny all;
-      }
-   }
-
-   location /plex {
       limit_except GET POST {
          deny all;
       }
@@ -112,24 +124,34 @@ server {
    }
 
    location ~ ^/.*.php {
-    # PHP config...
+        try_files $uri = 404;
+        fastcgi_index index.php;
+
+    # sets the timeout for requests in [s] , 60s are normally enough
+        fastcgi_read_timeout 600s;
+
+        include fastcgi_params;
+        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+
+    # has to be set to on if encryption (https) is used:
+        # fastcgi_param HTTPS on;
+
+        fastcgi_split_path_info ^(.+?\.php)(/.*)$;
+
+    # chose as your php-fpm is configured to listen on
+        fastcgi_pass unix:/var/run/php5-fpm.sock;
+        # fastcgi_pass 127.0.0.1:8000/;
    }
 
    # Rewrite rule for WebSocket
    location /ws {
-    rewrite ^/ws/(.*) /$1 break;
-    proxy_http_version 1.1;
-    proxy_set_header Upgrade $http_upgrade;
-    proxy_set_header Connection "upgrade";
-    proxy_set_header Host $host;
-    proxy_pass http://127.0.0.1:8100/;
+        rewrite ^/ws/(.*) /$1 break;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+        proxy_set_header Host $host;
+        proxy_pass http://127.0.0.1:8100/;
    }
-
-   location @ampacheroute {
-    rewrite ^/rest/(.*)\.view$ /rest/index.php?action=$1 last;
-    rewrite ^/rest/fake/(.+)$ /play/$1 last;
-   }
-
 }
 ```
 
