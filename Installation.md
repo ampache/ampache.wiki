@@ -65,7 +65,7 @@ server {
         # ssl_certificate         /etc/ssl/certs/cert.crt;
         # ssl_certificate_key     /etc/ssl/private/key.key;
 
-    root /var/www/ampache;
+    root /path/to/ampache/root/directory;
     index index.php;
 
     # Somebody said this helps, in my setup it doesn't prevent temporary saving in files
