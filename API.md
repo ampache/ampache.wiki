@@ -24,37 +24,61 @@ Using Ampache over SSL is recommended for security and privacy reasons, but it c
 
 # SubSonic API
 Your Ampache server can be accessed through SubSonic API but there is some prerequisite for that:
- * You must enable _SubSonic Backend_ in System settings.
- * Default configuration is for Apache web server, you have to adapt /rest/.htaccess script for your web server if you're not using Apache
+ 
+For Apache users:
+ * Default configuration is for Apache web server, you have to adapt /rest/.htaccess script for your web server if you're not using Apache 
  * Url rewriting Apache mod must be enabled and your Apache configuration must allow configuration override (AllowOverride all).
 
-If you use Nginx, htaccess files are not read. You must add this lines in your VHost file:
-
+For Nginx users:
+ * rewriting must be enabled (is enabled by default, just to be sure)
+ * make sure that locale_web_path is set in your ampache.cfg.php the following way: local_ip:your_http_server_port or at least localhost:your_http_server_port
+ * Use the example nginx.conf in [General Installation](https://github.com/ampache/ampache/wiki/Installation#nginx)       and change it for your needs or add the following lines to your existing config: 
 ```nginx
 if ( !-d $request_filename ) {
 	rewrite ^/rest/(.*)\.view$ /rest/index.php?action=$1 last;
 }
 
-location /rest/ {
-	limit_except GET POST {
-		deny all;
-	}
+rewrite ^/play/ssid/(.*)/type/(.*)/oid/([0-9]+)/uid/([0-9]+)/client/(.*)/noscrobble/([0-1])/player/(.*)/name/(.*)$ /play/index.php?ssid=$1&type=$2&oid=$3&uid=$4&client=$5&noscrobble=$6&player=$7&name=$8 last;
+rewrite ^/play/ssid/(.*)/type/(.*)/oid/([0-9]+)/uid/([0-9]+)/client/(.*)/noscrobble/([0-1])/bitrate/([0-9]+)/player/(.*)/name/(.*)$ /play/index.php?ssid=$1&type=$2&oid=$3&uid=$4&client=$5&noscrobble=$6&bitrate=$7player=$8&name=$9 last;
+rewrite ^/play/ssid/(.*)/type/(.*)/oid/([0-9]+)/uid/([0-9]+)/client/(.*)/noscrobble/([0-1])/transcode_to/(w+)/bitrate/([0-9]+)/player/(.*)/name/(.*)$ /play/index.php?ssid=$1&type=$2&oid=$3&uid=$4&client=$5&noscrobble=$6&transcode_to=$7&bitrate=$8&player=$9&name=$10 last;
+
+# The following line necessary for me to be able to download single songs 
+rewrite ^/play/ssid/(.*)/type/(.*)/oid/([0-9]+)/uid/([0-9]+)/action/(.*)/name/(.*)$ /play/index.php?ssid=$1&type=$2&oid=$3&uid=$4action=$5&name=$6 last;
+
+# used for transfering art work to some clients, seems not to work for clementine because of an clementine-internal issue
+location /play {
+         if (!-e $request_filename) {
+             rewrite ^/play/art/([^/]+)/([^/]+)/([0-9]+)/thumb([0-9]*)\.([a-z]+)$ /image.php?object_type=$2&object_id=$3&auth=$1;
+             break;
+         }
+         rewrite ^/([^/]+)/([^/]+)(/.*)?$ /play/$3?$1=$2;
+         rewrite ^/(/[^/]+|[^/]+/|/?)$ /play/index.php last;
+         break;
+}
+
+location /rest {
+         limit_except GET POST {
+         deny all;
+         }
 }
 ```
+For others:
+ * You have to adapt /rest/.htaccess script for your web server if you're not using Apache or Nginx
+ * For lighttpd following lines need to be added:
 
-The same for lighttpd:
 ```lighttpd
 url.rewrite-once = (
   "^/rest/(([^\?]+)\.view)(\?(.*))?" => "/rest/index.php?ssaction=$2&$4"
 )
 ```
-
+In general for all kind of webservers:
+ * You must enable _SubSonic Backend_ in System settings in the Web UI.
  * Access control and XML-API must be [enabled](API#enabling-use-of-the-api)
  * PHP cUrl mod is highly recommended
- * To not break few clients, Authorization header should be passed (some Apache module can remove this header for security reason). To be sure, please add the following directive in your Apache configuration : ``SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1``
+ * (Apache only) To not break few clients, Authorization header should be passed (some Apache module can remove this header for security reason). To be sure, please add the following directive in your Apache configuration : ``SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1``
  * Most SubSonic client will request cover thumbnail. To return real thumbnail on the fly, PHP-GD module is recommended.
 
-Once these prerequisites matched, the best test is to open http://localhost/ampache/rest/ping.view page with your browser and see the output.
+Once these prerequisites matched, the best test is to open http://your/ampache/location:port/rest/ping.view, e.g. if your ampache location is /ampache on standard port 80 open http://localhost/ampache/rest/ping.view with your browser and see the output.
 You should get the following XML response:
 ```xml
 <subsonic-response version="1.10.1" status="failed">
