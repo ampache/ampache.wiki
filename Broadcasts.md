@@ -9,9 +9,9 @@ Listeners cannot interact with their web player which is controlled according to
  * [libevent](http://php.net/manual/fr/book.libevent.php)
 
 ## Apache configuration
-Apache doesn't support WebSocket properly, need to setup a proxy.
+Apache doesn't support WebSocket by default and a proxy is needed. For WebSocket connections, proxy mod is not enough and proxy_wstunnel mod is required. Be aware that proxy_wstunnel module isn't available by default on Apache 2.2 on most distribution. Apache >= 2.4 is recommended.
 
-Enable proxy_wstunnel_module module then add this to your vhost:
+Enable proxy_wstunnel module then add this to your vhost:
 ```
 ProxyPass /ws ws://127.0.0.1:8100 retry=0
 ProxyPassReverse /ws ws://127.0.0.1:8100 retry=0
@@ -19,7 +19,6 @@ ProxyRequests off
 ProxyTimeout 15
 ```
 
-Be aware that wstunnel mod isn't available yet in most distribution as a stable package.
 You can also temporary open the binding port (8100 here) to internet access and use it directly, but it will not pass most http proxy.
 ## General configuration
 See http://socketo.me/docs/deploy#serverconfiguration
