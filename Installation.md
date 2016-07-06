@@ -157,9 +157,19 @@ server {
 
 #### Lighttpd
 ```
-url.rewrite-once = (
-  "^/rest/(([^\?]+)\.view)(\?(.*))?" => "/rest/index.php?ssaction=$2&$4"
-)
+$HTTP["host"] == "example.com" {
+    server.document-root = "/srv/http/vhosts/example.com/public/"
+    url.rewrite-if-not-file += (
+        "^/(.*)\.(css|js|jpg|png|gif)$" => "$0",
+        "^/rest/(.+)\.view$" => "/rest/index.php?ssaction=$1",
+        "^/rest/fake/(.+)$" => "/play/$1",
+        "^/play/art/([^/]+)/([^/]+)/([0-9]+)/thumb([0-9]*)\.([a-z]+)$" => "/image.php?object_type=$2&object_id=$3&auth=$1&thumb=$4&name=art.jpg",
+        "^/play/([^/]+)/([^/]+)/([^/]+)/([^/]+)(/.*)?$" => "/play/$5?$1=$2&$3=$4",
+        "^/play/([^/]+)/([^/]+)(/.*)?$" => "/play/$3?$1=$2",
+        "^/play(/[^/]+|[^/]+/|/?)$" => "/play/index.php",
+        "^/channel/([0-9]+)/(.*)$" => "/channel/index.php?channel=$1&target=$2"
+    )
+}
 ```
 ## Web-based Installer
 
