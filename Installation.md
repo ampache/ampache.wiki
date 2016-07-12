@@ -42,7 +42,8 @@ Some features requires url rewriting to work correctly. It is highly recommended
    * /channel/.htaccess.dist => /channel/.htaccess
 
 #### Nginx
-Working Nginx configuration sample for Ampache
+Working Nginx configuration sample for Ampache.
+If Ampache is served behind a reverse proxy using SSL, you will have to uncomment `fastcgi_param HTTPS on;` to prevent mixed content to be served.
 ```
 server {
 
