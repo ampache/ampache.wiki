@@ -24,6 +24,7 @@ Client Name | Operating Systems | Description
 [Tomahawk](http://www.tomahawk-player.org/) | Linux / Windows / MAC | Another 'Connected' Music player
 [Coherence](http://coherence-project.org/) | Linux / Windows | UPnP/DLNA Server
 [Amdroid](https://play.google.com/store/apps/details?id=com.sound.ampache) | Android | Ampache player for Android
+[Power Ampache](https://play.google.com/store/apps/details?id=com.antoniotari.reactiveampacheapp) | Android | Ampache player for Android
 [Ampache.Net](https://play.google.com/store/apps/details?id=johnmooreampachenet.johnmooreampachenet) | Android | Another Ampache player for Android
 [Just Player](https://play.google.com/store/apps/details?id=jp.co.kayo.android.localplayer) | Android | Another Ampache player for Android
 [Ampdroid](https://github.com/meandor/ampdroid) | Android | Another Ampache player for Android
