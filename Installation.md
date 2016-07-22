@@ -134,6 +134,9 @@ server {
         include fastcgi_params;
         fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
 
+    # Mitigate HTTPOXY https://httpoxy.org/
+        fastcgi_param HTTP_PROXY "";
+
     # has to be set to on if encryption (https) is used:
         # fastcgi_param HTTPS on;
 
