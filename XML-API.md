@@ -7,6 +7,8 @@ If you have any questions or requests for this API please submit a [Feature Requ
 
 ## Sending Handshake Request
 
+Multiple authentication methods are available, described in the next sections.
+
 ### User / Password
 The handshake is a combination of the following three things
 
@@ -14,7 +16,7 @@ The handshake is a combination of the following three things
   * Timestamp
   * Username 
 
-The key that must be passed to Ampache is SHA256(TIME+KEY) where KEY is SHA256('PASSWORD'). Below is a PHP example
+The key that must be passed to Ampache is `SHA256(TIME+KEY)` where `KEY` is `SHA256('PASSWORD')`. Below is a PHP example
 
 ```php
   $time = time(); 
@@ -22,36 +24,40 @@ The key that must be passed to Ampache is SHA256(TIME+KEY) where KEY is SHA256('
   $passphrase = hash('sha256',$time . $key); 
 ```
 
-Once you've generated the encoded call the following URL _localhost/ampache is the location of your Ampache installation_
+Once you've generated the encoded passphrase, you can call the following URL (localhost/ampache is the location of your Ampache installation)
 
-`http://localhost/ampache/server/xml.server.php?action=handshake&auth=$passphrase&timestamp=$time&version=350001&user=vollmerk`
+```
+http://localhost/ampache/server/xml.server.php?action=handshake&auth=PASSPHRASE&timestamp=TIME&version=350001&user=USER
+```
 
 ### Api Key
 
- * API Key
+The key that must be passed to Ampache is the API Key generated for a specific user (none by default, only the administrator can generate one). Then call the following URL (localhost/ampache is the location of your Ampache installation):
 
-The key that must be passed to Ampache is the API Key generated for a specific user (none by default). Then call the following URL _localhost/ampache is the location of your Ampache installation_
+```
+http://localhost/ampache/server/xml.server.php?action=handshake&auth=API_KEY
+```
 
-`http://localhost/ampache/server/xml.server.php?action=handshake&auth=$apikey
+### Other handshake-related stuff
 
-### Ampache sheme
+#### Ampache sheme
 
 To standardize how to transfer Ampache connection information, the following Ampache scheme is defined.
 
-`ampache://authentication@hostname[:port]/subdirectory[#parameters]`
+```
+ampache://authentication@hostname[:port]/subdirectory[#parameters]
+```
 
 for example:
  - ampache://myuser:mypwd@localhost/ampache
  - ampache://yourapikey@localhost:993/ampache#ssl=true
 
 
-### Application Name
+#### Application Name
 
- * Application Name
+By default Ampache uses USER_AGENT as application name but this could also be defined through http query string. Add `&client=YourAppName` to override the application name. This parameter also works on stream sessions.
 
-By default Ampache use USER_AGENT as application name but this could also be defined through http query string. Add `&client=YourAppName` to override the application name. This parameter also works on stream sessions.
-
-### Geolocation
+#### Geolocation
 
  * Latitude
  * Longitude
@@ -77,7 +83,7 @@ If your authenticated User and IP match a row in the Access List the following w
   </root>
 ```
 
-All future interactions with the Ampache API must include the TOKEN as a get variable named 'AUTH'. 
+All future interactions with the Ampache API must include the `AUTHENTICATION_TOKEN` as a `GET` variable named `auth`. 
 
 ## Errors
 
@@ -85,7 +91,7 @@ All errors will be returned as an XML document as specified in the [XML API Erro
 
 ## Methods
 
-All methods must be passed as action=METHODNAME. All methods except the handshake can take an optional offset=XXX and limit=XXX. The limit determines the maximum number of results returned. The offset will tell Ampache where to start in the result set. For Example if there are 100 total results and you set the Offset to 50, and the limit to 50 Ampache will return results 50 - 100. The default limit is 5000. The default offset is 0
+All methods must be passed as `action=METHODNAME`. All methods except the `handshake` can take an optional `offset=XXX` and `limit=XXX`. The limit determines the maximum number of results returned. The offset will tell Ampache where to start in the result set. For example if there are 100 total results and you set the offset to 50, and the limit to 50 Ampache will return results between 50 and 100. The default limit is 5000. The default offset is 0.
 
 ### Non-Data Methods
   * handshake
