@@ -5,6 +5,8 @@ Ampache has an open, published API that can allow 3rd party applications to inte
 ## Enabling use of the API
 The API is disabled out of the box in versions earlier Ampache 3.5.4. You will need to make a few modifications to the default Ampache configuration. 
 
+_Note on CORS_: If you plan on using any of the API provided by Ampache from a browser (using JavaScript code for instance), you should be aware of the necessity of enabling [CORS headers](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing). Information on how to set them for various webservers can be found [here](https://www.w3.org/wiki/CORS_Enabled).
+
 ### Creating the API/RPC ACL Entry
 As of Ampache 3.5.4 the API should work out of the box without any modifications. If you are upgrading from a previous version you will need to add an API/RPC [Access Control List](ACL) for any IP addresses that you wish to use the API from. 
 
