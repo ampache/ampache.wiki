@@ -34,6 +34,17 @@ Run the Ampache WebSocket server (necessary for Broadcasts and remote control We
     -p {PORT}            Listening port, default 8100
     -v                   Verbose
 
+### bin/write_playlists.inc 
+
+Export playlists in different formats.
+
+``Usage: bin/write_playlists.inc <DIRNAME> <TYPE> [<EXT>]``
+
+Examples:
+* to export all playlists to xspf files: ``php bin/write_playlists.inc /var/local/playlists playlists xspf``
+* to export all albums to m3u files: ``php bin/write_playlists.inc /var/local/playlists albums m3u``
+* to export all artists to pls files: ``php bin/write_playlists.inc /var/local/playlists artists pls``
+
 ### bin/install/install_db.inc
 
     Usage: install_db.inc [options]
