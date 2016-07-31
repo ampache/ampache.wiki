@@ -36,11 +36,11 @@ web_path = "/ampache"
 in your config.
 * Edit the `.htaccess` file accordingly, e.g. replacing `/play/` by `/ampache/play`.
 
-For Apache users:
+## For Apache users:
  * Default configuration is for Apache web server, you have to adapt /rest/.htaccess script for your web server if you're not using Apache 
  * Url rewriting Apache mod must be enabled and your Apache configuration must allow configuration override (AllowOverride all).
 
-For Nginx users:
+## For Nginx users:
  * rewriting must be enabled (is enabled by default, just to be sure)
  * make sure that locale_web_path is set in your ampache.cfg.php the following way: local_ip:your_http_server_port or at least localhost:your_http_server_port
  * Use the example nginx.conf in [General Installation](https://github.com/ampache/ampache/wiki/Installation#nginx)       and change it for your needs or add the following lines to your existing config: 
@@ -73,7 +73,8 @@ location /rest {
          }
 }
 ```
-For others:
+
+## For others:
  * You have to adapt /rest/.htaccess script for your web server if you're not using Apache or Nginx
  * For lighttpd following lines need to be added:
 
