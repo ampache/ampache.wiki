@@ -26,7 +26,16 @@ Using Ampache over SSL is recommended for security and privacy reasons, but it c
 
 # SubSonic API
 Your Ampache server can be accessed through SubSonic API but there is some prerequisite for that:
- 
+
+**Note**: Default configuration assumes your Ampache installation resides at the root of your webserver. If you are serving it from a subfolder (say `/ampache/`), you should:
+* Set
+```
+web_path = "/ampache"
+;local_web_path = "" 
+```
+in your config.
+* Edit the `.htaccess` file accordingly, e.g. replacing `/play/` by `/ampache/play`.
+
 For Apache users:
  * Default configuration is for Apache web server, you have to adapt /rest/.htaccess script for your web server if you're not using Apache 
  * Url rewriting Apache mod must be enabled and your Apache configuration must allow configuration override (AllowOverride all).
