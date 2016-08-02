@@ -110,6 +110,10 @@ All methods must be passed as `action=METHODNAME`. All methods except the `hands
     * exact (Boolean, if true filter is exact rather then fuzzy)
     * add (ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results added between two dates)
     * update (ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results updated between two dates)
+    * include[] (Array specified using GET convention, can contain `albums` or `songs` and will include the corresponding XML nested in the artist XML)
+  * artist
+    * filter (UID of Artist, returns artist XML)
+    * include[] (Array specified using GET convention, can contain `albums` or `songs` and will include the corresponding XML nested in the artist XML)
   * artist_songs
     * filter (UID of Artist, returns song XML)
   * artist_albums
@@ -119,6 +123,10 @@ All methods must be passed as `action=METHODNAME`. All methods except the `hands
     * exact (Boolean, if true filter is exact rather then fuzzy)
     * add (ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results added between two dates)
     * update (ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results updated between two dates)
+    * include[] (Array specified using GET convention, can contain `songs` and will include the corresponding XML nested in the album XML)
+  * album
+    * filter (UID of Album, returns album XML)
+    * include[] (Array specified using GET convention, can contain `songs` and will include the corresponding XML nested in the album XML)
   * album_songs
     * filter (UID of Album, returns song XML)
   * tags
