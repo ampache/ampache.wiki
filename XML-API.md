@@ -93,6 +93,8 @@ All errors will be returned as an XML document as specified in the [XML API Erro
 
 All methods must be passed as `action=METHODNAME`. All methods except the `handshake` can take an optional `offset=XXX` and `limit=XXX`. The limit determines the maximum number of results returned. The offset will tell Ampache where to start in the result set. For example if there are 100 total results and you set the offset to 50, and the limit to 50 Ampache will return results between 50 and 100. The default limit is 5000. The default offset is 0.
 
+You can also pass it `limit=none` to overcome the `limit` limitation and return **all** the matching elements.
+
 ### Non-Data Methods
   * handshake
     * timestamp (Timestamp used in seed of password hash. Required if login/password authentication)
