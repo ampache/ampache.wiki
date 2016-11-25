@@ -42,7 +42,7 @@ in your config.
 
 ## For Nginx users:
  * rewriting must be enabled (is enabled by default, just to be sure)
- * make sure that locale_web_path is set in your ampache.cfg.php the following way: local_ip:your_http_server_port or at least localhost:your_http_server_port
+ * make sure that local_web_path is set in your ampache.cfg.php the following way: local_ip:your_http_server_port or at least localhost:your_http_server_port
  * Use the example nginx.conf in [General Installation](https://github.com/ampache/ampache/wiki/Installation#nginx)       and change it for your needs or add the following lines to your existing config: 
 ```nginx
 if ( !-d $request_filename ) {
