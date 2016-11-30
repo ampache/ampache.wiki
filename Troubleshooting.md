@@ -1,6 +1,6 @@
 ## Ask people for help
 
-* IRC: #ampache on [webchat.freenode.net](irc://webchat.freenode.net)
+* IRC: #ampache on [webchat.freenode.net](irc://chat.freenode.net/ampache)
 
 ## Ask Ampache for help
 
