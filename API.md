@@ -200,8 +200,10 @@ Your Ampache server can be accessed through DAAP protocol (iTunes server) but th
 Your Ampache server can be accessed through UPnP / DLNA API but there is some prerequisite for that:
  * You must enable _UPnP Backend_ in System settings.
  * You must also enable _Enable url rewriting_ in Streaming settings.
+ * If your installation is within a subfolder '/ampache' you must take care for your Rewrite Rules within '[ampachepath]/play/.htaccess'.
  * PHP Socket mod must be enabled and PHP XMLReader extension available
  * You should broadcast the server periodically calling `http://localhost/ampache/upnp/?btnSend=Send+SSDP+broadcast` or `php bin/broadcast.inc` with a cron (every 1-2 minutes recommended).
+ * You need to set the http_host option within config/ampache.cfg.php to broadcast via broadcast.inc.
 
 # WebDAV API
 Your Ampache server can be accessed through WebDAV API.
