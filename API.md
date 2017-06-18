@@ -204,7 +204,7 @@ Your Ampache server can be accessed through UPnP / DLNA API but there is some pr
  * PHP Socket mod must be enabled and PHP XMLReader extension available
  * You should broadcast the server periodically calling `http://localhost/ampache/upnp/?btnSend=Send+SSDP+broadcast` or `php bin/broadcast.inc` with a cron (every 1-2 minutes recommended).
  * You need to set the http_host option within config/ampache.cfg.php to broadcast via broadcast.inc.
-
+ * You need to enable (remove leading semicolon) `;websocket_address = "ws://localhost:8100"` in config/ampache.cfg.php.
 # WebDAV API
 Your Ampache server can be accessed through WebDAV API.
  * You must enable _WebDAV Backend_ in System settings.
