@@ -53,8 +53,8 @@ Enable Ampache's logging (debug mode). Look in the logs for the lines containing
 
 #### When logging on, I get the message "undefined function ldap_connect()"
 
-Make sure PHP's LDAP libraries are installed and accessible (Debian/Ubuntu: `sudo apt-get install php5-ldap`).
-Once the libraries are installed, you may need to restart Apache if it is already running. (Debian/Ubuntu: `sudo service apache2 restart`).
+Make sure PHP's LDAP libraries are installed and accessible (Debian/Ubuntu: `sudo apt-get install php5-ldap`; Red Hat/Fedora: `sudo dnf install php-ldap php-mysqlnd php-pdo`).
+Once the libraries are installed, you may need to restart Apache if it is already running. (Debian/Ubuntu: `sudo service apache2 restart`; Red Hat/Fedora: `sudo systemctl restart httpd`).
 
 #### Miscellaneous
 
