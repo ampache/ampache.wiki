@@ -24,7 +24,6 @@
   * [HttpQ](wiki/HttpQ)
   * [VLC](wiki/VLC)
   * [Kodi](wiki/Kodi)
-  * [UPnP](wiki/UPnP Controller)
  * [Democratic Playback](wiki/Democratic)
  * [Web player](wiki/Web-Player)
  * [Missing Albums](wiki/Missing-Albums)
@@ -32,7 +31,6 @@
   * [[Ampache on Icecast]]
  * [Broadcasts](wiki/Broadcasts)
  * [Coherence (3rd party UPnP / DLNA server)](wiki/Coherence)
- * [TV Shows and Movies](wiki/TV Shows and Movies)
  * [Podcasts](wiki/Podcasts)
 
 ## Theming
