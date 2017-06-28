@@ -4,7 +4,7 @@
 * [Frequently Asked Questions](wiki/FAQ)
 * [Screenshots](https://ampache.github.io/#preview)
 * [Troubleshooting](wiki/Troubleshooting)
-* [Issues](wiki/Issues)
+* [Issues Template](wiki/Issues)
 
 ## Installation
  * [General installation](wiki/Installation)
