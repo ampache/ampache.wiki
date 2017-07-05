@@ -147,7 +147,8 @@ Your Ampache server can be accessed through DAAP protocol (iTunes server) but th
 ```
  * The DAAP handling code connects to the "main" ampache web server for retrieving the media files. You must tell it where that main server is reachable by setting the `local_web_path` variable in the `ampache.cfg.php` config file.
 So if your "main" ampache server can be reached at http://localhost/ampache, just uncomment the prepared statement:
-```local_web_path = "http://localhost/ampache"
+```
+local_web_path = "http://localhost/ampache"
 ```
  * Most DAAP clients only support server auto-discovery.
   * On Linux: you should setup [Avahi](https://wiki.archlinux.org/index.php/avahi) and add the following `/etc/avahi/services/ampache-daap.service` file:
