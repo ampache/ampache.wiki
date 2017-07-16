@@ -14,7 +14,7 @@
  Keep only the affected clients in the list below. Add client application name and version on the right of the client type you use.
 
  * Client type:
-   - Web (browser)
+   - Web (browser/version)
    - Ampache (remote catalog)
    - SubSonic
    - Plex
