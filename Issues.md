@@ -14,8 +14,8 @@
  Keep only the affected clients in the list below. Add client application name and version on the right of the client type you use.
 
  * Client type:
-   - Web
-   - Ampache
+   - Web (browser)
+   - Ampache (remote catalog)
    - SubSonic
    - Plex
    - DAAP
