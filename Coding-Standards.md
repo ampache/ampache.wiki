@@ -7,7 +7,8 @@ Ampache automatically check each commit in respect to this Coding Standards usin
 
  * Go to your local Ampache directory
  * Download [php-cs-fixer](http://get.sensiolabs.org/php-cs-fixer.phar) (version >= 2.3)
- * Run `php php-cs-fixer.phar fix -v --fixers=indentation,linefeed,trailing_spaces,short_tag,braces,controls_spaces,eof_ending,visibility,align_equals,concat_with_spaces,elseif,line_after_namespace,lowercase_constants,encoding .`
+ * Run `php php-cs-fixer.phar fix -v
+    This will automatically run the tests and check for the conditions listed in .php_cs.
 
 ## Indentation and Line Length
 
