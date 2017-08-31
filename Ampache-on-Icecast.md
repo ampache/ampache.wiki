@@ -45,7 +45,7 @@ while [ $dli -gt -1 ]; do
       let li-=9
    fi
 
-   dlcmd="wget ${AMPACHE}'/play/?uid=-1&random=1&transcode_to=ogg' -o /dev/null -O ${ICES_TMP}/last_${li}.ogg${back}"
+   dlcmd="wget ${AMPACHE}'/play/?uid=-1&random=1&transcode_to=ogg' -o /dev/null -O ${ICES_TMP}/ampcache_${li}.ogg${back}"
    eval $dlcmd
    let dli-=1
 done
