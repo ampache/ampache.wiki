@@ -73,7 +73,7 @@ Accessing shared folders and drives is possible, but requires a little work to g
 
 Getid3() should never take up more then 32MB of ram if it is working correctly, however every now and then it stumbles upon a file it can't parse correctly and uses a very large amount of Ram, and appears to hang the catalog process. The only way to solve this is to either re-encode/re-tagging the file in question or simply remove it from your collection. To figure out which file is causing the problem [enable logging](Troubleshooting#Enable-Logging) and look for the last file processed. 
 
-You can also use a varity of external tools to autmatically check and repair your files.
+You can also use a variety of external tools to automatically check and repair your files.
 
 ### Invalid Characters in Filenames
 
