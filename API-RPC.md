@@ -1,6 +1,6 @@
 # Ampache Remote Catalogs
 
-You can remotely connect one more more Ampache servers to one or more other Ampache servers. This is accomplished using API-RPC. The below documentation will walk you through configuring two Ampache installs and connecting one to the other. This functionality is disabled by default. 
+You can remotely connect one more Ampache servers to one or more other Ampache servers. This is accomplished using API-RPC. The below documentation will walk you through configuring two Ampache installs and connecting one to the other. This functionality is disabled by default. 
 
 ## What to setup first.
 
