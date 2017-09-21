@@ -3,10 +3,10 @@
 The purpose of this document is to establish a standard for all PHP and HTML code written for Ampache. This document will outline stylistic standards for code such as indentation and spacing. It will also detail naming conventions for functions and files as well as the logical layout of files under the web space. It will also outline some basic coding practices, or standards that all new Ampache PHP code should meet.
 
 ## Automatic Coding Standards check
-Ampache automatically check each commit in respect to this Coding Standards using Travis build. Please make sure your commits/pull requests doesn't break the build checking your files locally with php-cs-fixer utility.
+Ampache will automatically check each commit in respect to this Coding Standards using Travis build. Please make sure your commits/pull requests doesn't break the build checking your files locally with php-cs-fixer utility.
 
  * Go to your local Ampache directory
- * Download [php-cs-fixer](http://get.sensiolabs.org/php-cs-fixer.phar) (version >= 2.3)
+ * Download [php-cs-fixer](http://get.sensiolabs.org/php-cs-fixer.phar). It is now included in the latest develop branch.
  * Run `php php-cs-fixer.phar fix -v
     This will automatically run the tests and check for the conditions listed in .php_cs.
 
