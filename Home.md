@@ -1,7 +1,7 @@
 ## Information
 
-* Current Release: 3.8.3
-* Current Development: 3.8.4-develop
+* [Current Release: 3.8.4](https://github.com/ampache/ampache/releases/tag/3.8.4)
+* Current Development: 3.8.5-develop
 * [About](wiki/About)
 * [Frequently Asked Questions](wiki/FAQ)
 * [Screenshots](https://ampache.github.io/#preview)
