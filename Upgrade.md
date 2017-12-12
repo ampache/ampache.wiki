@@ -1,17 +1,23 @@
 # Upgrade To Release
 
+
 Upgrading to an Ampache release version is practically a "drop-in" replacement for an older version.
 
 Backup your database with the following command:
 
-   `mysqldump -u <USERNAME> -p <AMPACHEDB> --add-drop-table --allow-keywords > mybackup.sql`
+   `mysql -u <username> -p -h localhost <AMPACHEDB> < mybackup.sql`
 
-`mv ampache ampache.old`
+  * Move the old folder out of the way.
+
+    `mv ampache ampache.old`
 
   * Create new ampache folder
+
+    `mkdir ampache`
+
   * Extract the new version into the new ampache folder.
 
-    `tar -xzf current.tar.gz`
+    `unzip ampache-3.8.4_all.zip`
 
   * Copy your config file from the old install to the new directory
 
