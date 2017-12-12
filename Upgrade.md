@@ -13,7 +13,7 @@ Backup your database with the following command:
 
   * Extract the new version.
 
-    `unzip ampache-3.8.4_all.zip`
+    `unzip ampache-X.X.X_all.zip`
 
   * Copy your config file from the old install to the new directory
 
