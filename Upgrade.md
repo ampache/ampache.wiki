@@ -11,11 +11,7 @@ Backup your database with the following command:
 
     `mv ampache ampache.old`
 
-  * Create new ampache folder
-
-    `mkdir ampache`
-
-  * Extract the new version into the new ampache folder.
+  * Extract the new version.
 
     `unzip ampache-3.8.4_all.zip`
 
