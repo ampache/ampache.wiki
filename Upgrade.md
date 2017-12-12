@@ -1,4 +1,27 @@
-# Upgrade from source
+# Upgrade To Release
+
+Upgrading to an Ampache release version is practically a "drop-in" replacement for an older version.
+
+Backup your database with the following command:
+
+   `mysqldump -u <USERNAME> -p <AMPACHEDB> --add-drop-table --allow-keywords > mybackup.sql`
+
+`mv ampache ampache.old`
+
+  * Create new ampache folder
+  * Extract the new version into the new ampache folder.
+
+    `tar -xzf current.tar.gz`
+
+  * Copy your config file from the old install to the new directory
+
+    `cp ampache.old/config/ampache.cfg.php ampache/config/`
+
+  * If for some reason the database gets clobbered, recovery can be accomplished using:
+  
+    `mysql -u <username> -p -h localhost <AMPACHEDB> < mybackup.sql`
+
+# Upgrade From Source
 
 Every attempt is made to make upgrading your Ampache installation as painless as possible. Although we do everything we can to prevent data loss during an upgrade it is never a bad idea to backup your database before performing an upgrade. Below is a simple command line way to backup your MySQL database. Whenever you upgrade Ampache it is recommend that you run a catalog Verify so that any improvements/changes to the tag reading process are applied to your local collection. The catalog verify is not forced during the upgrade due to the length of time it can take. 
 
