@@ -5,7 +5,7 @@ Upgrading to an Ampache release version is practically a "drop-in" replacement f
 
 Backup your database with the following command:
 
-   `mysql -u <username> -p -h localhost <AMPACHEDB> > mybackup.sql`
+   `mysqldump -u <username> -p -h localhost <AMPACHEDB> > mybackup.sql`
 
   * Move the old folder out of the way.
 
