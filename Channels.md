@@ -15,7 +15,7 @@ channel = true
 ```
 
 ## Create a channel
- * First, create a new playlist with the music you want on it.
+ * First, create a new playlist with the music you want on it. **Do Not** create a playlist on a remote catalog.
  * Then on the playlist details, choose to `Create channel` and configure according to the parameter list bellow:
   * *Name*: The channel name that wil be displayed on Ampache and third-party applications
   * *Description*: the channel description
