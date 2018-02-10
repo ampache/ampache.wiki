@@ -15,7 +15,7 @@ channel = true
 ```
 
 ## Create a channel
- * First, create a new playlist with the music you want on it. **Do Not** create a playlist on a remote catalog.
+ * First, create a new playlist* with the music you want on it.
  * Then on the playlist details, choose to `Create channel` and configure according to the parameter list bellow:
   * *Name*: The channel name that wil be displayed on Ampache and third-party applications
   * *Description*: the channel description
@@ -28,7 +28,7 @@ channel = true
   * *Max Listeners*: maximum allowed listeners on the same time
   * *Stream type*: the stream format (= transcode output)
   * *Bitrate*: the stream bitrate
-
+* A smart playlist built on a  remote catalog is not recommended because it will lack full functionality.
 ## Start a channel
 Channels can be started and stopped from the web interface, on the *Channels* page. This could require additional web server permissions to run shell applications from php.
 
