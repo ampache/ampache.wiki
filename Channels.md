@@ -28,7 +28,8 @@ channel = true
   * *Max Listeners*: maximum allowed listeners on the same time
   * *Stream type*: the stream format (= transcode output)
   * *Bitrate*: the stream bitrate
-* A smart playlist built on a  remote catalog is not recommended because it will lack full functionality.
+
+\* A smart playlist built on a  remote catalog is not recommended because it will lack full functionality.
 ## Start a channel
 Channels can be started and stopped from the web interface, on the *Channels* page. This could require additional web server permissions to run shell applications from php.
 
