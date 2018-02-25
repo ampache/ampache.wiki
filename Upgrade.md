@@ -1,7 +1,7 @@
-# Upgrade To Release
+# Upgrade Release
 
 
-Upgrading to an Ampache release version is practically a "drop-in" replacement for an older version.
+Upgrading an Ampache release version is practically a "drop-in" replacement for an older version.
 
 Backup your database with the following command:
 
