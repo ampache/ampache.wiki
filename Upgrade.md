@@ -1,4 +1,4 @@
-# Upgrade Release
+# Upgrade From Release
 
 
 Upgrading an Ampache release version is practically a "drop-in" replacement for an older version.
