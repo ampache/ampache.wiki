@@ -25,11 +25,8 @@ Client Name | Operating Systems | Description
 [Coherence](http://coherence-project.org/) | Linux / Windows | UPnP/DLNA Server
 [Amdroid](https://play.google.com/store/apps/details?id=com.sound.ampache) | Android | Ampache player for Android
 [Power Ampache](https://play.google.com/store/apps/details?id=com.antoniotari.reactiveampacheapp) | Android | Ampache player for Android
-[Ampache.Net](https://play.google.com/store/apps/details?id=johnmooreampachenet.johnmooreampachenet) | Android | Another Ampache player for Android
-[Just Player](https://play.google.com/store/apps/details?id=jp.co.kayo.android.localplayer) | Android | Another Ampache player for Android
 [Ampdroid](https://github.com/meandor/ampdroid) | Android | Another Ampache player for Android
 [Amplify](https://play.google.com/store/apps/details?id=org.ampache.amplify) | Android | Another Ampache player for Android
-[Lullaby 4 Ampache](https://play.google.com/store/apps/details?id=com.blackspruce.lullaby) | Android | Another Ampache player for Android
 [Ampache Mobile](https://developer.palm.com/appredirect/?packageid=com.app.ampachemobile) | WebOS | Ampache player for PalmPre
 [iAmpache](http://iampache.com/) | iOS | Ampache player for iPhone
 [AmpacheX](http://ampachex.com/) | iOS | Another Ampache player for iPhone
