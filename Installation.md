@@ -125,7 +125,6 @@ server {
    }
 
    location ~ ^/.*.php {
-        try_files $uri = 404;
         fastcgi_index index.php;
 
     # sets the timeout for requests in [s] , 60s are normally enough
