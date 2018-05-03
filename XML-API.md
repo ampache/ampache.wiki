@@ -108,7 +108,7 @@ You can also pass it `limit=none` to overcome the `limit` limitation and return 
 
 ### Data Methods
   * artists
-    * filter (Value is Alpha Match for returned results, may be more then one letter/number)
+    * filter (Value is Alpha Match for returned results, may be more than one letter/number)
     * exact (Boolean, if true filter is exact rather then fuzzy)
     * add (ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results added between two dates)
     * update (ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results updated between two dates)
@@ -121,7 +121,7 @@ You can also pass it `limit=none` to overcome the `limit` limitation and return 
   * artist_albums
     * filter (UID of Artist, returns Album XML)
   * albums
-    * filter (Value is Alpha Match for returned results, may be more then one letter/number) 
+    * filter (Value is Alpha Match for returned results, may be more than one letter/number) 
     * exact (Boolean, if true filter is exact rather then fuzzy)
     * add (ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results added between two dates)
     * update (ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results updated between two dates)
@@ -132,7 +132,7 @@ You can also pass it `limit=none` to overcome the `limit` limitation and return 
   * album_songs
     * filter (UID of Album, returns song XML)
   * tags
-    * filter (Value is Alpha Match for returned results, may be more then one letter/number) 
+    * filter (Value is Alpha Match for returned results, may be more than one letter/number) 
     * exact (Boolean, if true filter is exact rather then fuzzy)
   * tag
     * filter (UID of tag, returns tag XML)
@@ -143,15 +143,15 @@ You can also pass it `limit=none` to overcome the `limit` limitation and return 
   * tag_songs
     * filter (UID of tag, returns song XML)
   * songs
-    * filter (Value is Alpha Match for returned results, may be more then one letter/number)
+    * filter (Value is Alpha Match for returned results, may be more than one letter/number)
     * add (ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results added between two dates)
-    * update (ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results updated between two dates)
+    * update (ISO 8601 Date Format assumed filter method is newer than specified date, however [START]/[END] can be specified to receive only results updated between two dates)
     * exact (Boolean, if true filter is exact rather then fuzzy)
   * song
     * filter (UID of Song, returns song XML)
   * playlists
-    * filter (Value is Alpha Match for returned results, may be more then one letter/number)
-    * exact (Boolean, if true filter is exact rather then fuzzy)
+    * filter (Value is Alpha Match for returned results, may be more than one letter/number)
+    * exact (Boolean, if true filter is exact rather than fuzzy)
   * playlist
     * filter (UID of playlist, returns playlist XML)
   * playlist_songs
@@ -170,7 +170,7 @@ You can also pass it `limit=none` to overcome the `limit` limitation and return 
   * search_songs
     * filter (Value is Alpha Match for Song Title, Artist Name, Album Name, Genre Name returns song XML)
   * videos
-    * filter (Value is Alpha Match for returned results, may be more then one letter/number)
+    * filter (Value is Alpha Match for returned results, may be more than one letter/number)
     * exact (Boolean, if true filter is exact rather then fuzzy)
   * video
     * filter (UID of video, returns video XML)
@@ -192,7 +192,7 @@ You can also pass it `limit=none` to overcome the `limit` limitation and return 
     * id (library item id)
     * rating (rating between 0-5)
   * timeline
-    * username (Username of the user for who to get the timeline)
+    * username (Username of the user for whom to get the timeline)
   * friends_timeline
 
 ### Control Methods
