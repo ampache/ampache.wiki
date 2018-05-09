@@ -215,7 +215,7 @@ All database queries should use Ampache's Dba wrapper rather than calling databa
 
 ## Version Compatibility
 
-All PHP code written should work on PHP 5.3 or any newer version. All code should be written referencing the superglobals ($_POST, $_GET, and $_SERVER) as if 'register_globals' is off.
+All PHP code written should work on PHP 5.6 or any newer version. All code should be written referencing the superglobals ($_POST, $_GET, and $_SERVER) as if 'register_globals' is off.
 
 ## File and URL Paths
 
