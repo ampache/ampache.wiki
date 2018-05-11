@@ -1,3 +1,7 @@
+### I deleted a catalog but empty albums continue to be listed.
+
+After deleting catalogs, run "Clean All" from the "Show Catalogs" page.
+
 ### I'm getting errors about memory limits being reached / out of memory?
 
 The most common cause of memory issues is a file (or files) with corrupt or malformed tags.  Enable logging to find the file causing the issue.
