@@ -25,7 +25,13 @@ Troubleshooting:
 Using Ampache over SSL is recommended for security and privacy reasons, but it can be tricky to setup on few clients. If you're using a self-signed certificate or a certificate delivered by a local authority, be sure you can configure your client to ignore invalid certificates or set the root certificate as a trusted authority (see [ubuntu](http://askubuntu.com/questions/73287/how-do-i-install-a-root-certificate) explanation example).
 
 # SubSonic API
+
 Your Ampache server can be accessed through SubSonic API but there is some prerequisite for that:
+
+**Note**:  Only username and plaintext password can be used with Ampache's Subsonic API.
+
+Example from the Subsonic API documentation:
+>http://your-server/rest/ping.view?u=joe&p=sesame&v=1.12.0&c=myapp  
 
 **Note**: Default configuration assumes your Ampache installation resides at the root of your webserver. If you are serving it from a subfolder (say `/ampache/`), you should:
 * Set
