@@ -1,6 +1,6 @@
 ## Information
 
-* [Current Release: 3.8.7](https://github.com/ampache/ampache/releases/tag/3.8.6)
+* [Current Release: 3.8.7](https://github.com/ampache/ampache/releases/tag/3.8.7)
 * Current Development: 3.8.8-develop
 * [About](wiki/About)
 * [Frequently Asked Questions](wiki/FAQ)
