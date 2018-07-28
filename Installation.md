@@ -61,10 +61,26 @@ server {
        # access_log      /var/log/ampache/access.log;
        # rewrite_log     on;
 
-    # only optional for ssl encryption enabled: Path to certificate/key
+    # Use secure SSL/TLS settings, see https://mozilla.github.io/server-side-tls/ssl-config-generator/
+    # ssl_protocols TLSv1.2;
+    # ssl_ciphers 'ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-CHACHA20-POLY1305:ECDHE-RSA-CHACHA20-POLY1305:ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-E    CDSA-AES256-SHA384:ECDHE-RSA-AES256-SHA384:ECDHE-ECDSA-AES128-SHA256:ECDHE-RSA-AES128-SHA256';
+    # ssl_prefer_server_ciphers on;
+    # add_header Strict-Transport-Security max-age=15768000;
+    # etc.
 
-        # ssl_certificate         /etc/ssl/certs/cert.crt;
-        # ssl_certificate_key     /etc/ssl/private/key.key;
+    # Use secure headers to avoid XSS and many other things
+    add_header X-Content-Type-Options nosniff;
+    add_header X-XSS-Protection "1; mode=block";
+    add_header X-Robots-Tag none;
+    add_header X-Download-Options noopen;
+    add_header X-Permitted-Cross-Domain-Policies none;
+    add_header X-Frame-Options "SAMEORIGIN" always;
+    add_header Referrer-Policy "no-referrer";
+    add_header Content-Security-Policy "script-src 'self' 'unsafe-inline' 'unsafe-eval'; frame-src 'self'; object-src 'self'";
+
+    # Avoid information leak
+    server_tokens off;
+    fastcgi_hide_header X-Powered-By;
 
     root /path/to/ampache/root/directory;
     index index.php;
