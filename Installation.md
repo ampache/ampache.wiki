@@ -1,7 +1,7 @@
 # Installation
 ## Prerequisites
 
-This document assumes that you have installed and configured all prerequisites listed in the README.
+This document assumes that you have installed and configured all prerequisites listed in the [README](https://github.com/ampache/ampache#requirements).
 
 ## Download
 
