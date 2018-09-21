@@ -7,8 +7,12 @@ Ampache ships with several scripts designed to be run from the command line whic
 
 Tool for updating catalogs. You might consider running it from `cron`.
 
-    Usage: catalog_update.inc [CATALOG NAME] [-c|-v|-a|-g|-t]
-            Default behavior is to do all
+    Usage: catalog_update.inc [-n CATALOG NAME] [-t CATALOG TYPE] [-h|-c|-v|-a|-g|-t]
+            Default behaviour is to do all on local catalog(s)
+
+    -h      This help display
+    -n      Catalog Name (Optional)
+    -t      Catalog Type (Optional)
     -c      Clean Catalogs
     -v      Verify Catalogs
     -a      Add to Catalogs
