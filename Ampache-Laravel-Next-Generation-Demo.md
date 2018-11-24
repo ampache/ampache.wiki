@@ -16,8 +16,8 @@ Current Capabilities:
 
 To build from source:
 
-1. Clone the repository.
-   `git clone https://github.com/ampache/ampache.git  --branch laravel ampache`
+1. Clone the repository or download the source from the install page.
+   - `git clone https://github.com/ampache/ampache.git  --branch laravel ampache`
 2. Run `composer install` from the ampache root folder. This "should" let you know if any PHP dependencies are missing.
 3. Run `php artisan ampache:install` from the ampache root folder.
 
