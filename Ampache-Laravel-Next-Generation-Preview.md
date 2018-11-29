@@ -14,7 +14,7 @@ Current Capabilities:
 3. Localplay, Plugin, and Catalog modules can be enabled, but only local catalog can be created. This doesn't actually process the files yet. It only affects the interface.
 4. Management of rules and permissions.
 
-To build from source:
+Setup and init:
 
 1. Clone the repository or download the source from the install page.
    - `git clone https://github.com/ampache/ampache.git  --branch laravel ampache`
@@ -25,10 +25,8 @@ Alternate web server:
 
 - The compressed file can be expanded anywhere and the command `php artisan serve --host <hostname> --port <port>` can be issued from ampache/laravel root folder. That way it can be previewed without affecting your current installation.
 
-Setup:
 
-1. The apache document root must be set to /Path/to/ampache/public.  The preview doesn't yet have the ability to redirect on responses.
-2. The first user to register will automatically get the administrator role.  Set the browser to http://localhost/ or http://localhost/register to become a user. (Replace localhost with the appropriate host and port.)
-3. Be careful if exercising roles and permissions: You can lock yourself out of Ampache. I will be implementing a warning before display those pages.
+1. The first user to register will automatically get the administrator role.  Set the browser to http://localhost/ or http://localhost/register to become a user. (Replace localhost with the appropriate host and port.)
+2. Be careful if exercising roles and permissions: You can lock yourself out of Ampache. I will be implementing a warning before display those pages.
 
 I'm sure you might have problems or questions.  I'm deciding how to keep track of issues separately from issues on the develop  version.
