@@ -21,6 +21,10 @@ To build from source:
 2. Run `composer install` from the ampache root folder. This "should" let you know if any PHP dependencies are missing.
 3. Run `php artisan ampache:install` from the ampache root folder.
 
+Alternate web server:
+
+- The compressed file can be expanded anywhere and the command `php artisan serve --host <hostname> --port <port>` can be issued from ampache/laravel root folder. That way it can be previewed without affecting your current installation.
+
 Setup:
 
 1. The apache document root must be set to /Path/to/ampache/public.  The preview doesn't yet have the ability to redirect on responses.
