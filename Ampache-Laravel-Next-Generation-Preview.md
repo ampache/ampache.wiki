@@ -16,6 +16,9 @@ Current Capabilities:
 
 Setup and init:
 
+Note: if Mysql 8.0 is installed it is necessary to modify the server config file adding the following to the [mysqld] section:
+  `default_authentication_plugin=mysql_native_password`
+
 1. Clone the repository or download the source from the install page.
    - `git clone https://github.com/ampache/ampache.git  --branch laravel ampache`
 2. Run `composer install` from the ampache root folder. This "should" let you know if any PHP dependencies are missing.
