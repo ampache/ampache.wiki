@@ -23,7 +23,6 @@ Client Name | Operating Systems | Description
 [Rhythmbox](https://github.com/lotan/rhythmbox-ampache/) | Linux | Ampache plugin for [Rhythmbox](http://projects.gnome.org/rhythmbox/)
 [Tomahawk](http://www.tomahawk-player.org/) | Linux / Windows / MAC | Another 'Connected' Music player
 [Coherence](http://coherence-project.org/) | Linux / Windows | UPnP/DLNA Server
-[Amdroid](https://play.google.com/store/apps/details?id=com.sound.ampache) | Android | Ampache player for Android
 [Power Ampache](https://play.google.com/store/apps/details?id=com.antoniotari.reactiveampacheapp) | Android | Ampache player for Android
 [Ampdroid](https://github.com/meandor/ampdroid) | Android | Another Ampache player for Android
 [Amplify](https://play.google.com/store/apps/details?id=org.ampache.amplify) | Android | Another Ampache player for Android
@@ -33,7 +32,6 @@ Client Name | Operating Systems | Description
 [iAmp-Mobile](https://github.com/bahamas10/iAmp-Mobile) | iOS | Another Ampache player for iPhone
 [Ampacheberry](https://code.google.com/p/ampacheberry/) | BlackBerry | Ampache player for BlackBerry
 [Kodi Plugin](https://github.com/lusum/ampache-xbmc-plugin) | Win Android Linux | Plugin for Kodi Media center
-[AMPlayer](https://play.google.com/store/apps/details?id=com.orphan.amplayer) | Android | Another Ampache player for Android
 
 ## Subsonic API clients
 Ampache provide Subsonic API backend. In that way, your server can also be used with Subsonic clients.
