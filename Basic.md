@@ -1,7 +1,7 @@
 # Basic Configuration
 
 ## Configuring Ampache
-Ampache strives to have sane defaults while providing the ability to change the configuration to meet a majority of peoples needs. Ampache has two main locations for its config. The Config file located at _/config/ampache.cfg.php_ and the Database preferences which are per user and modified via the web interface.
+Ampache strives to have sane defaults while providing the ability to change the configuration to meet a majority of people's needs. Ampache has two main locations for its config. The Config file located at _/config/ampache.cfg.php_ and the Database preferences which are per user and modified via the web interface.
 
 ## Web Interface Configuration Options
 This chapter will cover those in the Database as all options in the config file are well documented. You can find a current copy of the config file at [Github](https://github.com/ampache/ampache/raw/master/config/ampache.cfg.php.dist). As an admin you can change the permission level required to change any of the below preferences by modifying the _Level_ under Server Config for the preference in question. 
