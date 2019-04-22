@@ -85,10 +85,13 @@ location /rest {
  * For lighttpd following lines need to be added:
 
 ```lighttpd
-url.rewrite-once = (
-  "^/rest/(([^\?]+)\.view)(\?(.*))?" => "/rest/index.php?ssaction=$2&$4"
+url.rewrite-if-not-file += (
+  "^/rest/(([^\?]+)\.view)(\?(.*))?" => "/rest/index.php?ssaction=$2&$4",
+  "^/play/ssid/([^/]+)/type/([^/]+)/oid/([^/]+)/uid/([^/]+)/client/([^/]+)/noscrobble/([^/]+)/bitrate/([^/]+)/player/([^/]+)/name/([^/]+)(/.*)?$" => "/play/index.php?ssid=$1&type=$2&oid=$3&uid=$4&client=$5&noscrobble=$6&bitrate=$7&player=$8&name=$9"
 )
 ```
+  * which key-vaue-pairs have to be present in the second rewrite rule might depend on the client and its version used. If the above rule does not work, check your lighttpd access log for 404-Errors and adapt the second rewrite rule according to the client's requests that failed (see [#1853](https://github.com/ampache/ampache/issues/1853))
+
 In general for all kind of webservers:
  * You must enable _SubSonic Backend_ in System settings in the Web UI.
  * Access control and XML-API must be [enabled](API#enabling-use-of-the-api)
