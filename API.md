@@ -45,6 +45,7 @@ in your config.
 ## For Apache users:
  * Default configuration is for Apache web server, you have to adapt /rest/.htaccess script for your web server if you're not using Apache 
  * Url rewriting Apache mod must be enabled and your Apache configuration must allow configuration override (AllowOverride all).
+ * If not already done, you may need to copy /play/.htaccess.dist -> /play/.htaccess and /rest/.htaccess.dist -> /rest/.htaccess (and modify local paths as applicable)
 
 ## For Nginx users:
  * rewriting must be enabled (is enabled by default, just to be sure)
