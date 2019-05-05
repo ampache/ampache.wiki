@@ -1,4 +1,7 @@
 # Installation
+
+** It is recommended to avoid the release tarballs for the near future **
+
 ## Prerequisites
 
 This document assumes that you have installed and configured all prerequisites listed in the [README](https://github.com/ampache/ampache/blob/develop/README.md#requirements).
@@ -7,7 +10,17 @@ This document assumes that you have installed and configured all prerequisites l
 
 Release tarballs are available [here](https://github.com/ampache/ampache/tags). Depending on the feature and how recently it's changed, support might only be available for git HEAD.
 
-Management of your deployment can be much easier if you use a git checkout rather than a tarball: [git HEAD](https://github.com/ampache/ampache/archive/master.tar.gz).
+You can grab the latest code for each branch directly:
+
+* [git MASTER](https://github.com/ampache/ampache/archive/master.zip).
+* [git DEVELOP](https://github.com/ampache/ampache/archive/develop.zip).
+
+Management of your deployment can be much easier if you use a git checkout rather than a tarball.
+
+These commands will check out the latest ampache code without having to download or unpack a zip file:
+
+* git clone -b master https://github.com/ampache/ampache.git ampache
+* git clone -b develop https://github.com/ampache/ampache.git ampache
 
 ## Emplacement
 
