@@ -29,6 +29,7 @@ Client Name | Operating Systems | Description
 [Ampache Mobile](https://developer.palm.com/appredirect/?packageid=com.app.ampachemobile) | WebOS | Ampache player for PalmPre
 [iAmpache](http://iampache.com/) | iOS | Ampache player for iPhone
 [AmpacheX](http://ampachex.com/) | iOS | Another Ampache player for iPhone
+[Amperfy](https://github.com/BLeeEZ/amperfy) | iOS | Amperfy is an iOS app to play songs from an Ampache or Subsonic server
 [iAmp-Mobile](https://github.com/bahamas10/iAmp-Mobile) | iOS | Another Ampache player for iPhone
 [Ampacheberry](https://code.google.com/p/ampacheberry/) | BlackBerry | Ampache player for BlackBerry
 [Kodi Plugin](https://github.com/lusum/ampache-xbmc-plugin) | Win Android Linux | Plugin for Kodi Media center
