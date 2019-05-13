@@ -1,6 +1,6 @@
 # Installation
 
-** It is recommended to avoid the release tarballs for the near future **
+**It is recommended to avoid the release tarballs for the near future.**
 
 ## Prerequisites
 
@@ -19,45 +19,58 @@ Management of your deployment can be much easier if you use a git checkout rathe
 
 These commands will check out the latest ampache code without having to download or unpack a zip file:
 
-* git clone -b master https://github.com/ampache/ampache.git ampache
-* git clone -b develop https://github.com/ampache/ampache.git ampache
+* git clone -b master <https://github.com/ampache/ampache.git> ampache
+* git clone -b develop <https://github.com/ampache/ampache.git> ampache
 
 ## Emplacement
 
 Whichever method you choose, place the extracted source tree somewhere served by your webserver. The details will depend on your precise setup and desired web path; it's fairly common to put it in a folder called ampache underneath the WWW root.
 
-#### git checkout example (Gentoo)
-    cd /var/www/localhost/htdocs
-    git clone https://github.com/ampache/ampache.git
+### git checkout example (Gentoo)
 
-#### tarball example (Fedora)
-    cd /var/tmp
-    wget https://github.com/ampache/ampache/archive/master.tar.gz
-    tar -xvzf master.tar.gz
-    mv master /var/www/html/ampache
+```ShellSession
+cd /var/www/localhost/htdocs
+git clone https://github.com/ampache/ampache.git
+```
 
-#### Composer
+### tarball example (Fedora)
+
+```ShellSession
+cd /var/tmp
+wget https://github.com/ampache/ampache/archive/master.tar.gz
+tar -xvzf master.tar.gz
+mv master /var/www/html/ampache
+```
+
+## Composer
+
 Since 3.8.1, [Composer](https://getcomposer.org/) is used to manage dependencies.
 You should download it and install it (e.g: mv composer.phar /usr/local/bin/composer), then run `composer install --prefer-source --no-interaction` on Ampache directory.
 
 If you cannot use Composer, you should download the release archive *ampache-x.x.x_all.zip* which contains all dependencies.
 
 ## Web server configuration
-#### Apache
+
+### Apache
+
 Ampache is developed to work instantly with Apache without additional configuration except setting up a regular vhost.
 
 Some features requires url rewriting to work correctly. It is highly recommended to enable it.
- * Be sure mod_rewrite is enable on your Apache installation. Otherwise install/activate it and restart your Apache service
- * Check that Ampache website is allowed to override Apache settings (`AllowOverride All` in vhost config file for instance).
- * After Ampache installation, check that .htaccess files are installed properly. If not, copy the following files as bellow and edit them to match your Ampache public address (eg., `RewriteRule ^(/[^/]+|[^/]+/|/?)$ /play/index.php` become `RewriteRule ^(/[^/]+|[^/]+/|/?)$ /ampache/play/index.php` if your Ampache public url is http://localhost/ampache/).
-   * /rest/.htaccess.dist => /rest/.htaccess
-   * /play/.htaccess.dist => /play/.htaccess
-   * /channel/.htaccess.dist => /channel/.htaccess
 
-#### Nginx
+* Be sure mod_rewrite is enable on your Apache installation. Otherwise install/activate it and restart your Apache service
+* Check that Ampache website is allowed to override Apache settings (`AllowOverride All` in vhost config file for instance).
+* After Ampache installation, check that .htaccess files are installed properly. If not, copy the following files as bellow and edit them to match your Ampache public address (eg., `RewriteRule ^(/[^/]+|[^/]+/|/?)$ /play/index.php` become `RewriteRule ^(/[^/]+|[^/]+/|/?)$ /ampache/play/index.php` if your Ampache public url is `http://localhost/ampache/)`.
+
+* /rest/.htaccess.dist => /rest/.htaccess
+* /play/.htaccess.dist => /play/.htaccess
+* /channel/.htaccess.dist => /channel/.htaccess
+
+### Nginx
+
 Working Nginx configuration sample for Ampache.
 If Ampache is served behind a reverse proxy using SSL, you will have to uncomment `fastcgi_param HTTPS on;` to prevent mixed content to be served.
-```
+
+```Nginx
 server {
 
     # listen to
@@ -118,7 +131,7 @@ server {
         rewrite ^/play/ssid/(.*)/type/(.*)/oid/([0-9]+)/uid/([0-9]+)/client/(.*)/noscrobble/([0-1])/player/(.*)/name/(.*)$ /play/index.php?ssid=$1&type=$2&oid=$3&uid=$4&client=$5&noscrobble=$6&player=$7&name=$8 last;
         rewrite ^/play/ssid/(.*)/type/(.*)/oid/([0-9]+)/uid/([0-9]+)/client/(.*)/noscrobble/([0-1])/bitrate/([0-9]+)/player/(.*)/name/(.*)$ /play/index.php?ssid=$1&type=$2&oid=$3&uid=$4&client=$5&noscrobble=$6&bitrate=$7player=$8&name=$9 last;
         rewrite ^/play/ssid/(.*)/type/(.*)/oid/([0-9]+)/uid/([0-9]+)/client/(.*)/noscrobble/([0-1])/transcode_to/(w+)/bitrate/([0-9]+)/player/(.*)/name/(.*)$ /play/index.php?ssid=$1&type=$2&oid=$3&uid=$4&client=$5&noscrobble=$6&transcode_to=$7&bitrate=$8&player=$9&name=$10 last;
-    
+
     # the following line was needed for me to get downloads of single songs to work
         rewrite ^/play/ssid/(.*)/type/(.*)/oid/([0-9]+)/uid/([0-9]+)/action/(.*)/name/(.*)$ /play/index.php?ssid=$1&type=$2&oid=$3&uid=$4action=$5&name=$6 last;
         location /play {
@@ -187,8 +200,9 @@ server {
 }
 ```
 
-#### Lighttpd
-```
+### Lighttpd
+
+```ApacheConf
 $HTTP["host"] == "example.com" {
     server.document-root = "/srv/http/vhosts/example.com/public/"
     url.rewrite-if-not-file += (
@@ -205,8 +219,10 @@ $HTTP["host"] == "example.com" {
 ```
 
 ### Caddy
+
 Working caddy configuration sample for Ampache. It was converted using the nginx config.
-```
+
+```Conf
 ampache.domain.com {
     root /home/caddy/web/ampache.domain.com
 
@@ -266,7 +282,7 @@ ampache.domain.com {
         r ^/([^/]+)/([^/]+)(/.*)?$
         to /play/{3}?{1}={2}
 
-        r ^/(/[^/]+|[^/]+/|/?)$ 
+        r ^/(/[^/]+|[^/]+/|/?)$
         to /play/index.php
     }
 

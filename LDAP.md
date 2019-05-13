@@ -1,16 +1,14 @@
-LDAP
-====
+# LDAP
 
-Configuring Ampache for LDAP authentication
-------------------------------------------
+## Configuring Ampache for LDAP authentication
 
-#### Enable LDAP as an authentication method
+### Enable LDAP as an authentication method
 
 You first need to add LDAP to the authentication methods of your Ampache instance: `auth_methods = "ldap"`
 
 The above example does not include MySQL authentication support. Ampache can have multiple authentication methods at the same time. It will try them in the order they are listed until a match is found. If you would like it to try LDAP first, and then fall back on MySQL simply set `auth_methods` as follows: `auth_methods = "ldap,mysql"`
 
-#### Enable the automatic user creation
+### Enable the automatic user creation
 
 As with all others login extension methods, you need to set the `auto_create` and the `auto_user` variables.
 
@@ -18,7 +16,7 @@ The `auto_create` variable allows Ampache to create new users when they manage t
 
 The `auto_user` variable states what status one will obtain by connecting with a login extension method. The default is "guest". The other possible values are "user" and "admin".
 
-#### Configure Ampache's LDAP client
+### Configure Ampache's LDAP client
 
 You now need to set the `ldap_*` variables that will define the behaviour of Ampache against your LDAP server.
 
@@ -42,20 +40,21 @@ By default, the LDAP protocol version used is **3**. You can customize this beha
 
 If your server can use StartTLS, you may want Ampache to use it. In that case, set the `ldap_start_tls` variable to `"true"`.
 
-TIPs and Gotchas
-----------------
+## TIPs and Gotchas
 
-#### My users can't connect, how can I know what's happening?
+### My users can't connect, how can I know what is happening
 
 Enable Ampache's logging (debug mode). Look in the logs for the lines containing `(LDAP)`:
 
-    cat ampache.XXXXX.log | grep '(LDAP)'
+```ShellSession
+cat ampache.XXXXX.log | grep '(LDAP)'
+```
 
-#### When logging on, I get the message "undefined function ldap_connect()"
+### When logging on, I get the message "undefined function ldap_connect()"
 
 Make sure PHP's LDAP libraries are installed and accessible (Debian/Ubuntu: `sudo apt-get install php5-ldap`; Red Hat/Fedora: `sudo dnf install php-ldap php-mysqlnd php-pdo`).
 Once the libraries are installed, you may need to restart Apache if it is already running. (Debian/Ubuntu: `sudo service apache2 restart`; Red Hat/Fedora: `sudo systemctl restart httpd`).
 
-#### Miscellaneous
+### Miscellaneous
 
 - Specifying an `ldap_objectclass` value other than `"*"` may cause authentication to fail. Check this value if you are getting authentication failure messages from the login page.

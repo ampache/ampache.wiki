@@ -1,8 +1,10 @@
 Ampache can easily serve an [Icecast / Icecast2](http://icecast.org) server using [Ices](http://icecast.org/ices/) and *script* module.
 
 ## Ices configuration
+
 Create a regular Ices configuration file and setup the following input module parameters:
-```xml
+
+```XML
 <input>
    <param name="type">script</param>
    <param name="program">/etc/ices/get_random.sh</param>
@@ -10,7 +12,9 @@ Create a regular Ices configuration file and setup the following input module pa
 ```
 
 ## Ampache script file
+
 get_random.sh, located in this example under /etc/ices
+
 ```bash
 #!/bin/bash
 
@@ -60,8 +64,10 @@ echo $i>$ICES_TMP/ampcache_index
 ```
 
 ## Start the source
- * Create the following script start.sh
-```bash
+
+* Create the following script start.sh
+
+```Shell
 rm /tmp/ampcache_*.ogg -f
 echo '0'>/tmp/ampcache_index
 ices /etc/ices/ices.xml

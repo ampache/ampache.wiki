@@ -1,4 +1,5 @@
 # Catalog
+
 ## Creating a Catalog
 
 Catalogs are the core of Ampache. They are a logical container for all of your music files and other records. There are two main types of catalogs currently in Ampache, Remote and Local. [Remote catalogs](XML-RPC) are only for use with XML-RPC and reference other Ampache servers. Local catalogs reference a base directory on the local file system of the server. To create your first Catalog login to Ampache as an administrator and go to the Admin Menu and click on _Add a Catalog_.
@@ -7,30 +8,33 @@ Starting with 3.7.0, Ampache now support more Remote catalog type in addition to
 
 ## Local Catalog Settings
 
-  * **Path** - This is a directory located on the computer Ampache is running on this can be a NFS mount, Windows Network drive etc. This is the full path, not a relative one. 
-  * **File Pattern** - This defines the pattern that Ampache will use when attempting to read filenames for tag information, it also defines how ampache will sort/rename files in this collection 
-  * **Path Pattern** - This defines the directory structure starting from the Path of the catalog up to the filenames, again used for tag information on read and sort/rename 
-  * **Album Art** - This option defines which methods to use when collecting Album Art, some methods may require additional configuration
-  * **Build Playlists from M3u's** - This options tells Ampache to look for .m3us in your catalog and attempts to parse and create playlists based on them. 
+* **Path** - This is a directory located on the computer Ampache is running on this can be a NFS mount, Windows Network drive etc. This is the full path, not a relative one.
+* **File Pattern** - This defines the pattern that Ampache will use when attempting to read filenames for tag information, it also defines how ampache will sort/rename files in this collection.
+* **Path Pattern** - This defines the directory structure starting from the Path of the catalog up to the filenames, again used for tag information on read and sort/rename.
+* **Album Art** - This option defines which methods to use when collecting Album Art, some methods may require additional configuration
+* **Build Playlists from M3u's** - This options tells Ampache to look for .m3us in your catalog and attempts to parse and create playlists based on them.
 
 ## Maintaining a Catalog
-Any administrator can maintain their catalog through either the web interface or the command line script _/bin/catalog_update.inc_. Below are a list of operations that can be performed on an existing catalog and how they behave 
 
-  * Add -- This looks for new files under the catalogs base path
-  * Verify -- This looks at existing files only and makes sure that the tags in the files are still accurate
-  * Clean -- This removes any orphaned artists,albums etc and also removes any songs that are no longer readable by ampache
-  * Update -- This performs a clean, then verify and lastly an Add. This is useful if you would like to do everything at once.
-  * Gather Art -- This looks for album art from all of the locations in config/ampache.cfg.php
+Any administrator can maintain their catalog through either the web interface or the command line script _/bin/catalog_update.inc_. Below are a list of operations that can be performed on an existing catalog and how they behave.
+
+* Add -- This looks for new files under the catalogs base path
+* Verify -- This looks at existing files only and makes sure that the tags in the files are still accurate
+* Clean -- This removes any orphaned artists,albums etc and also removes any songs that are no longer readable by ampache
+* Update -- This performs a clean, then verify and lastly an Add. This is useful if you would like to do everything at once.
+* Gather Art -- This looks for album art from all of the locations in config/ampache.cfg.php
 
 ## catalog_update.inc
+
 You can alternatively maintain an existing catalog through the command line interface.
 `php bin/catalog_update.inc`
 The above command will take all catalogs in order and perform a full update on them.  If you specify one or more catalog names as arguments, then the update will be performed.
 
 Alternatively, you can specify different arguments if you do not want a full update to be performed.  For instance, if you've recently added another artist's songs to your database, then running an 'add' function on the database is going to be far faster.  These 3 arguments are -c, -v, and -a.  The order that this is performed in is always the same:
-  - Clean
-  - Verify
-  - Add
+
+* Clean
+* Verify
+* Add
 
 This is intentional as you don't want to run a verify on files that are going to be deleted right after and you don't want to run a verify on the files that just now got added because they're still accurate.
 
@@ -48,7 +52,7 @@ Ampache must have Read access to all the files in the catalog, and Read+Execute 
 
 `chmod -R u+rwX,go+rX /path/to/your/catalog/*`
 
-Make sure the [PHP's Open Basedir](http://php.oregonstate.edu/manual/en/features.safe-mode.php#ini.open-basedir) isn't set, or if it is it includes the directory of your music. Also make sure that there is not a specific deny listed in your IIS/Apache config prohibiting the script from opening the directory with your music.  
+Make sure the [PHP's Open Basedir](http://php.oregonstate.edu/manual/en/features.safe-mode.php#ini.open-basedir) isn't set, or if it is it includes the directory of your music. Also make sure that there is not a specific deny listed in your IIS/Apache config prohibiting the script from opening the directory with your music.
 
 For mount points you should make sure that the user / group that your webserver is running as has read access to the mount, and that the mount is using the correct character set. Something like
 
@@ -62,16 +66,16 @@ Also note that selinux may default to not allowing apache to read cifs or nfs mo
 
 Accessing shared folders and drives is possible, but requires a little work to get going. Here are the things you need to watch out for:
 
-  * Make sure that your Apache service is running as user and not SYSTEM. The user you specify must be a user that has access to the files and directories you want to add.
-    * In Windows, open the Service panel, click Start >  Settings >  Control Panel >  Administrative Tools >  Services.
-    * On the Services panel, select the Apache service, right click, and select Properties
-    * Select the Log On tab. Change This account field with your changed log on ID. If you use Windows domain or Active Directory active, change this log on to <domain>\<account>. For example, mydoman\myaccount. Enter the password is you have changed the password. Click Enable and then OK.
-  * When adding your new catalog, make sure to use UNC paths with extra slashes as shown in this example: %%\\192.168.0.1\folder\folder%%
-    * Many users have reported issues with catalogs stored on a UNC path, for this reason it is recommended that you map the network resource to a drive letter as shown in [microsoft.com](http://support.microsoft.com/kb/308582).
+* Make sure that your Apache service is running as user and not SYSTEM. The user you specify must be a user that has access to the files and directories you want to add.
+  * In Windows, open the Service panel, click Start >  Settings >  Control Panel >  Administrative Tools >  Services.
+  * On the Services panel, select the Apache service, right click, and select Properties
+  * Select the Log On tab. Change This account field with your changed log on ID. If you use Windows domain or Active Directory active, change this log on to \<domain>\\\<account>. For example, mydoman\myaccount. Enter the password is you have changed the password. Click Enable and then OK.
+* When adding your new catalog, make sure to use UNC paths with extra slashes as shown in this example: `\\192.168.0.1\folder\folder`
+  * Many users have reported issues with catalogs stored on a UNC path, for this reason it is recommended that you map the network resource to a drive letter as shown in [microsoft.com](http://support.microsoft.com/kb/308582).
 
 ### Damaged Files
 
-Getid3() should never take up more then 32MB of ram if it is working correctly, however every now and then it stumbles upon a file it can't parse correctly and uses a very large amount of Ram, and appears to hang the catalog process. The only way to solve this is to either re-encode/re-tagging the file in question or simply remove it from your collection. To figure out which file is causing the problem [enable logging](Troubleshooting#Enable-Logging) and look for the last file processed. 
+Getid3() should never take up more then 32MB of ram if it is working correctly, however every now and then it stumbles upon a file it can't parse correctly and uses a very large amount of Ram, and appears to hang the catalog process. The only way to solve this is to either re-encode/re-tagging the file in question or simply remove it from your collection. To figure out which file is causing the problem [enable logging](Troubleshooting#Enable-Logging) and look for the last file processed.
 
 You can also use a variety of external tools to automatically check and repair your files.
 
