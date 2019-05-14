@@ -16,7 +16,7 @@ Once you have that setup you will need to add an Instance of MPD. Ampache works 
 
 `Localplay --> Add instance`
 
-You will be given several options when creating an instance, such as instance name and hostname and port. Name is how Ampache will represent the instance on the sidebar. The Hostname is the IP or DNS name of your MPD instance. If MPD is non-local make sure that it is listening on the correct IP. Port is by default 6600 only change if you have modified your mpd.conf.
+You will be given several options when creating an instance, such as instance name, hostname, password and port. Name is how Ampache will represent the instance on the sidebar. The Hostname is the IP or DNS name of your MPD instance. If MPD is non-local make sure that it is listening on the correct IP. Password is the password in mpd.conf you set for your MPD instance, leave blank if you did not set a password. Port is by default 6600 only change if you have modified your mpd.conf.
 
 ### Selecting the instance
 
@@ -26,6 +26,16 @@ Once you created an instance you the name of the instance should show up under _
 
 * **Ampache can't connect to MPD but I'm sure I've got the host set correctly**: If MPD is not on the same box as your ampache instance you need to make sure that MPD is not listening on localhost, instead it will need to listen on all addresses so that it can accept the stream from Ampache.
 * **I can add songs but I can't stop or start MPD**: Most likely your [Localplay Access](Localplay#Localplay-Permission-Levels) is set to user, change it to Manager or Admin.
+
+### Sample settings in mpd.conf
+
+These settings affect your MPD localplay instance. If you have large playlists then the max settings need to be adjusted.
+
+    bind_to_address                 "any"
+    port                            "6600"
+    password                        "yourpassword@read,add,control,admin"
+    max_playlist_length             "65535"
+    max_command_list_size           "65535"
 
 ## Ampache and Mopidy
 
