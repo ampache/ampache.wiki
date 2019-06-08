@@ -49,6 +49,8 @@ You should download it and install it (e.g: mv composer.phar /usr/local/bin/comp
 
 If you cannot use Composer, you should download the release archive *ampache-x.x.x_all.zip* which contains all dependencies.
 
+For Mac users ( High Sierra & Mojave) - brew install composer
+
 ## Web server configuration
 
 ### Apache
