@@ -30,7 +30,7 @@ Using Ampache over SSL is recommended for security and privacy reasons, but it c
 
 Your Ampache server can be accessed through SubSonic API but there is some prerequisite for that:
 
-**Note**:  Only username and plaintext password can be used with Ampache's Subsonic API.
+**Note**:  Only username and plaintext or hex-encoded password can be used with Ampache's Subsonic API.  MD5 hash values for authentication tokens are not supported.
 
 Example from the Subsonic API documentation:
 >`http://your-server/rest/ping.view?u=joe&p=sesame&v=1.12.0&c=myapp`
