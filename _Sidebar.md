@@ -49,4 +49,5 @@
 * [Code Philosophy](Code-Philosophy)
 * [Localplay API](Localplay-API)
 * [XML API Documentation](XML-API)
+  * [XML API Method List](XML-methods)
 * [Translating Ampache](https://github.com/ampache/ampache/blob/master/locale/base/TRANSLATIONS.md)
