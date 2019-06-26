@@ -2,7 +2,9 @@
 
 ## Ask people for help
 
-* IRC: #ampache on [webchat.freenode.net](irc://chat.freenode.net/ampache)
+* IRC: #ampache on [webchat.freenode.net](https://webchat.freenode.net/#ampache)
+* Google Groups: [Ampache](https://groups.google.com/forum/#!forum/ampache)
+* GitHub: Submit a [new issue](https://github.com/ampache/ampache/issues/new)
 
 ## Ask Ampache for help
 
