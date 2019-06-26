@@ -12,19 +12,17 @@
 
 ## Features
 
-* [Web Player](WebPlayer) (HTML5 and/or Flash web players) (embedded or popup)
-* [Subsonic Backend](API#subsonic-api) (any subsonic client can play Ampache content transparently)
-* [Plex Backend](API#plex-api)
+* Modern HTML5 [Web Player](WebPlayer) (embedded or popup)
+* [Subsonic Backend](API#subsonic-api) - Compatibility with any Subsonic client
 * [DAAP Backend](API#daap-api)
 * [UPnP Backend](API#upnp-api)
 * [Localplay for Httpq/MPD/VLC/XBMC](Localplay), [Stream](Stream), [Democratic](Democratic)
-* Live streams/Radio
-* Subsonic remote catalog (you can import musics coming from an existing Subsonic instance)
-* Dropbox remote catalog
+* Live streams/radio
+* Subsonic remote catalog (you can import music coming from an existing Subsonic instance)
 * Soundcloud remote catalog
-* Another Ampache instance remote catalog
-* Get song lyrics from ChartLyrics and LyricsWiki
-* Import metadata from MusicBrainz
+* Second Ampache instance as a remote catalog
+* Song lyrics from ChartLyrics and LyricsWiki
+* Metadata from MusicBrainz
 * Get similar artists/biography/pictures asynchonously from Last.FM
 * Transcoding (Live transcoding fully configurable using ffmpeg, avconv, neatokeen or any other command)
 * Configurable automatic downsampling based on bandwidth useage
