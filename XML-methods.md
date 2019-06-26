@@ -1,6 +1,6 @@
 # API Class
 
-## Current Version 
+## Current Version
 
 * Master 380001
 * Develop 400001
@@ -13,9 +13,11 @@ This is a play on the browse function, it's different as we expose the filters i
 
 ### Parameters
 
-* @param string $filter
-* @param integer|string|boolean|null $value
-* @return boolean
+@param array $input
+@return boolean
+
+* $input['filter'] = (string)
+* $input['value']  = (int|string|boolean|null)
 
 ## handshake
 
@@ -25,8 +27,13 @@ This is the function that handles verifying a new handshake Takes a timestamp, a
 
 ### Parameters
 
-* @param array
-* @return boolean
+@param array $input
+@return boolean
+
+* $input['user']      = (string) $username
+* $input['auth']      = (string) $passphrase
+* $input['timestamp'] = (int) UNIXTIME()
+* $input['version']   = (string) $version
 
 ## ping
 
@@ -36,7 +43,9 @@ This can be called without being authenticated, it is useful for determining if 
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['auth'] = (string)
 
 ## artists
 
@@ -46,7 +55,14 @@ This takes a collection of inputs and returns artist objects. This function is d
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['filter']
+* $input['add']
+* $input['update']
+* $input['offset']
+* $input['limit']
+* $input['include']
 
 ## artist
 
@@ -56,7 +72,10 @@ This returns a single artist based on the UID of said artist
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['filter']
+* $input['include']
 
 ## artist_albums
 
@@ -66,7 +85,11 @@ This returns the albums of an artist
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['filter']
+* $input['offset']
+* $input['limit']
 
 ## artist_songs
 
@@ -76,7 +99,11 @@ This returns the songs of the specified artist
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['filter']
+* $input['offset']
+* $input['limit']
 
 ## albums
 
@@ -86,7 +113,15 @@ This returns albums based on the provided search filters
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['exact']
+* $input['add']
+* $input['update']
+* $input['filter']
+* $input['offset']
+* $input['limit']
+* $input['include']
 
 ## album
 
@@ -96,7 +131,10 @@ This returns a single album based on the UID provided
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['filter']
+* $input['include']
 
 ## album_songs
 
@@ -106,7 +144,11 @@ This returns the songs of a specified album
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['filter']
+* $input['offset']
+* $input['limit']
 
 ## tags
 
@@ -116,7 +158,12 @@ This returns the tags (Genres) based on the specified filter
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['exact']
+* $input['filter']
+* $input['offset']
+* $input['limit']
 
 ## tag
 
@@ -126,7 +173,9 @@ This returns a single tag based on UID
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['filter']
 
 ## tag_artists
 
@@ -136,7 +185,11 @@ This returns the artists associated with the tag in question as defined by the U
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['filter']
+* $input['offset']
+* $input['limit']
 
 ## tag_albums
 
@@ -146,7 +199,11 @@ This returns the albums associated with the tag in question
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['filter']
+* $input['offset']
+* $input['limit']
 
 ## tag_songs
 
@@ -156,7 +213,11 @@ returns the songs for this tag
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['filter']
+* $input['offset']
+* $input['limit']
 
 ## songs
 
@@ -166,7 +227,14 @@ Returns songs based on the specified filter
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['exact']
+* $input['add']
+* $input['update']
+* $input['filter']
+* $input['offset']
+* $input['limit']
 
 ## song
 
@@ -176,7 +244,9 @@ returns a single song
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['filter']
 
 ## url_to_song
 
@@ -186,7 +256,9 @@ This takes a url and returns the song object in question
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['url']
 
 ## playlists
 
@@ -196,7 +268,14 @@ This returns playlists based on the specified filter
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['exact']
+* $input['add']
+* $input['update']
+* $input['filter']
+* $input['offset']
+* $input['limit']
 
 ## playlist
 
@@ -206,7 +285,9 @@ This returns a single playlist
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['filter']
 
 ## playlist_songs
 
@@ -216,7 +297,11 @@ This returns the songs for a playlist
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['filter']
+* $input['offset']
+* $input['limit']
 
 ## playlist_create
 
@@ -226,7 +311,10 @@ This create a new playlist and return it
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['name']
+* $input['type']
 
 ## playlist_edit
 
@@ -236,37 +324,51 @@ This modifies name and type of playlist
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['name']
+* $input['type']
+* $input['filter']
 
 ## playlist_delete
 
 * MINIMUM_API_VERSION=380001
 
-This delete a playlist
+This deletes a playlist
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['filter']
 
 ## playlist_add_song
 
 * MINIMUM_API_VERSION=380001
 
-This add a song to a playlist
+This adds a song to a playlist
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['song']
+* $input['filter']
 
 ## playlist_remove_song
 
 * MINIMUM_API_VERSION=380001
+* CHANGED_IN_API_VERSION=400001
 
-This remove a song from a playlist
+This remove a song from a playlist.
+Previous versions required 'track' instead of 'song'.
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['song']
+* $input['filter']
 
 ## search_songs
 
@@ -276,7 +378,11 @@ This searches the songs and returns... songs
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['filter']
+* $input['offset']
+* $input['limit']
 
 ## advanced_search
 
@@ -286,7 +392,7 @@ Perform an advanced search given passed rules
 
 ### Parameters
 
-* @param array $input
+@param array $input
 
 ## videos
 
@@ -296,7 +402,12 @@ This returns video objects!
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['exact']
+* $input['filter']
+* $input['offset']
+* $input['limit']
 
 ## video
 
@@ -306,7 +417,9 @@ This returns a single video
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['filter']
 
 ## localplay
 
@@ -316,7 +429,9 @@ This is for controlling localplay
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['command']
 
 ## democratic
 
@@ -326,7 +441,11 @@ This is for controlling democratic play
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['method']
+* $input['action']
+* $input['oid']
 
 ## stats
 
@@ -337,12 +456,14 @@ This gets library stats for different object types. When filter is null get some
 
 ### Parameters
 
-* type     = (string) 'song'|'album'|'artist'
-* filter   = (string) 'newest'|'highest'|'frequent'|'recent'|'flagged'|null
-* offset   = (integer) //optional
-* limit    = (integer) //optional
-* user_id  = (integer) //optional
-* username = (string) DEPRECIATED 400001
+@param array $input
+
+* $input['type']     = (string) 'song'|'album'|'artist'
+* $input['filter']   = (string) 'newest'|'highest'|'frequent'|'recent'|'flagged'|null
+* $input['offset']   = (integer) //optional
+* $input['limit']    = (integer) //optional
+* $input['user_id']  = (integer) //optional
+* $input['username'] = (string) //optional
 
 ## user
 
@@ -352,7 +473,9 @@ This get an user public information
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['username']
 
 ## followers
 
@@ -362,7 +485,9 @@ This get an user followers
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['username']
 
 ## following
 
@@ -372,7 +497,9 @@ This get the user list followed by an user
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['username']
 
 ## toggle_follow
 
@@ -380,9 +507,11 @@ This get the user list followed by an user
 
 This follow/unfollow an user
 
+* $input['username']
+
 ### Parameters
 
-* @param array $input
+@param array $input
 
 ## last_shouts
 
@@ -392,7 +521,10 @@ This get the latest posted shouts
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['username']
+* $input['limit']
 
 ## rate
 
@@ -402,7 +534,11 @@ This rates a library item
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['type']
+* $input['id'];
+* $input['rating']
 
 ## flag
 
@@ -415,9 +551,11 @@ This flags a library item as a favorite
 
 ### Parameters
 
-* type = (string) 'song'|'album'|'artist'
-* id   = (int) $object_id
-* flag = (bool) 0|1)\
+@param array $input
+
+* $input['type'] = (string) 'song'|'album'|'artist'
+* $input['id']   = (int) $object_id
+* $input['flag'] = (bool) 0|1)
 
 ## record_play
 
@@ -427,9 +565,11 @@ Take a song_id and update the object_count and user_activity table with a play T
 
 ### Parameters
 
-* id     = (int) $object_id
-* user   = (int) $user_id
-* client = (string) $agent (optional))
+@param array $input
+
+* $input['id']     = (int) $object_id
+* $input['user']   = (int) $user_id
+* $input['client'] = (string) $agent (optional)
 
 ## timeline
 
@@ -439,7 +579,11 @@ This get an user timeline
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['username'] = (string)
+* $input['limit']    = (int)
+* $input['since']    = (int) UNIXTIME()
 
 ## friends_timeline
 
@@ -449,7 +593,10 @@ This get current user friends timeline
 
 ### Parameters
 
-* @param array $input
+@param array $input
+
+* $input['limit']    = (int)
+* $input['since']    = (int) UNIXTIME()
 
 ## catalog_action
 
@@ -459,5 +606,7 @@ Kick off a catalog update or clean for the selected catalog
 
 ### Parameters
 
-* task    = (string) 'add_to_catalog'|'clean_catalog'
-* catalog = (int) $catalog_id
+@param array $input
+
+* $input['task']    = (string) 'add_to_catalog'|'clean_catalog'
+* $input['catalog'] = (int) $catalog_id
