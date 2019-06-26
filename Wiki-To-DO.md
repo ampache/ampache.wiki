@@ -1,4 +1,6 @@
-# To-Do
+# Wiki To-Do
+
+This page lists current issues with this wiki that need to be resolved.
 
 ## Catalog.md
 
