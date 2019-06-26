@@ -1,5 +1,9 @@
 # Frequently Asked Questions
 
+| Table of contents |
+|:----------------- |
+| <ul><li>[I deleted a catalog but empty albums continue to be listed](#i-deleted-a-catalog-but-empty-albums-continue-to-be-listed)</li><li>[I'm getting errors about memory limits being reached / out of memory](#im-getting-errors-about-memory-limits-being-reached--out-of-memory)</li><li>[I'm getting errors about execution time-outs](#im-getting-errors-about-execution-time-outs)</li><li>[Catalog update throw Got a packet bigger than 'max_allowed_packet' bytes sometimes when I gather album arts](#catalog-update-throw-got-a-packet-bigger-than-max_allowed_packet-bytes-sometimes-when-i-gather-album-arts)</li><li>[Albums with the same title are being displayed as a single album](#albums-with-the-same-title-are-being-displayed-as-a-single-album)</li><li>[Is there any way to browse songs based on the underlying directory structure](is-there-any-way-to-browse-songs-based-on-the-underlying-directory-structure)</li><li>[I lost my admin password](#i-lost-my-admin-password)</li><li>[Unable to get transcoding working](#unable-to-get-transcoding-working)</li><li>[When using an API (Ampache, Subsonic, UPnP ...) I can browse my library but playback doesn't work whereas it is working using the web interface, how to make it work](#when-using-an-api-ampache-subsonic-upnp--i-can-browse-my-library-but-playback-doesnt-work-whereas-it-is-working-using-the-web-interface-how-to-make-it-work)</li><li>[Ampache / Ampache Doped, what is the difference](#ampache--ampache-doped-what-is-the-difference)</li></ul> |
+
 ## I deleted a catalog but empty albums continue to be listed
 
 After deleting catalogs, run "Clean All" from the "Show Catalogs" page.
@@ -63,3 +67,9 @@ If your server support ipv6, be careful that your webserver (eg. Apache) is list
 
 Today, none.
 Ampache Doped was a fork of Ampache during few months but was merged to Ampache in April 2014.
+
+## What is Ampache/Laravel
+
+Ampache Laravel is an effort to migrate Ampache to the [Laravel](https://laravel.com/) framework. Most Ampache features are missing so it is not ready yet as a replacement. It was originally going to be version 4 of Ampache, but development has slowed from the original authors and focus has shifted to updating current Ampache to fix bugs, improve the API, and generally modernize the codebase.
+
+To check out Laravel, read the available documentation: [Ampache Laravel Next Generation Preview](Ampache-Laravel-Next-Generation-Preview)
