@@ -19,7 +19,7 @@ Although Ampache uses `set_time_limit(0)` to attempt to override the PHP executi
 
 ## Catalog update throws *Got a packet bigger than 'max_allowed_packet' bytes* sometimes when I gather album art
 
-When Gathering Art, Amapche saves the file to the database. If the size is too large, the MySQL query will fail because it exceeds the maximum allowed packet size for the quuery. You will either have to decrease the size of your cover art, or increase the *max_allowed_packet* in MySQL settings.
+When Gathering Art, Amapche saves the file to the database. If the size is too large, the MySQL query will fail because it exceeds the maximum allowed packet size for the query. You will either have to decrease the size of your cover art, or increase the *max_allowed_packet* in MySQL settings.
 
 You could also avoid saving images to the database by saving them on disk. See the `album_art_store_disk` setting in ampache.cfg.php.
 
