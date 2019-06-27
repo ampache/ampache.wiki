@@ -2,11 +2,11 @@
 
 | Table of contents |
 |:----------------- |
-| <ul><li>[I deleted a catalog but empty albums continue to be listed](#i-deleted-a-catalog-but-empty-albums-continue-to-be-listed)</li><li>[I'm getting errors about memory limits being reached / out of memory](#im-getting-errors-about-memory-limits-being-reached--out-of-memory)</li><li>[I'm getting errors about execution time-outs](#im-getting-errors-about-execution-time-outs)</li><li>[Catalog update throw Got a packet bigger than 'max_allowed_packet' bytes sometimes when I gather album arts](#catalog-update-throw-got-a-packet-bigger-than-max_allowed_packet-bytes-sometimes-when-i-gather-album-arts)</li><li>[Albums with the same title are being displayed as a single album](#albums-with-the-same-title-are-being-displayed-as-a-single-album)</li><li>[Is there any way to browse songs based on the underlying directory structure](#is-there-any-way-to-browse-songs-based-on-the-underlying-directory-structure)</li><li>[I lost my admin password](#i-lost-my-admin-password)</li><li>[Unable to get transcoding working](#unable-to-get-transcoding-working)</li><li>[When using an API (Ampache, Subsonic, UPnP ...) I can browse my library but playback doesn't work whereas it is working using the web interface, how to make it work](#when-using-an-api-ampache-subsonic-upnp--i-can-browse-my-library-but-playback-doesnt-work-whereas-it-is-working-using-the-web-interface-how-to-make-it-work)</li><li>[Ampache / Ampache Doped, what is the difference](#ampache--ampache-doped-what-is-the-difference)</li><li>[What is Ampache/Laravel](#what-is-ampachelaravel)</li></ul> |
+| <ul><li>[Empty albums remain after deleting a catalog](#empty-albums-remain-after-deleting-a-catalog)</li><li>[I'm getting errors about memory limits being reached / out of memory](#im-getting-errors-about-memory-limits-being-reached--out-of-memory)</li><li>[I'm getting errors about execution time-outs](#im-getting-errors-about-execution-time-outs)</li><li>[Catalog update throws Got a packet bigger than 'max_allowed_packet' bytes sometimes when I gather album art](#catalog-update-throws-got-a-packet-bigger-than-max_allowed_packet-bytes-sometimes-when-i-gather-album-art)</li><li>[Some album art is missing](#some-album-art-is-missing)</li><li>[Albums with the same title are being displayed as a single album](#albums-with-the-same-title-are-being-displayed-as-a-single-album)</li><li>[Is there any way to browse songs based on the underlying directory structure](#is-there-any-way-to-browse-songs-based-on-the-underlying-directory-structure)</li><li>[I lost my admin password](#i-lost-my-admin-password)</li><li>[Unable to get transcoding working](#unable-to-get-transcoding-working)</li><li>[When using an API (Ampache, Subsonic, UPnP ...) I can browse my library but playback doesn't work whereas it is working using the web interface, how to make it work](#when-using-an-api-ampache-subsonic-upnp--i-can-browse-my-library-but-playback-doesnt-work-whereas-it-is-working-using-the-web-interface-how-to-make-it-work)</li><li>[Ampache / Ampache Doped, what is the difference](#ampache--ampache-doped-what-is-the-difference)</li><li>[What is Ampache/Laravel](#what-is-ampachelaravel)</li></ul> |
 
-## I deleted a catalog but empty albums continue to be listed
+## Empty albums remain after deleting a catalog
 
-After deleting catalogs, run "Clean All" from the "Show Catalogs" page.
+After deleting catalogs, run "Clean All" from "Admin" > "Catalogs" section > "Show Catalogs" page.
 
 ## I'm getting errors about memory limits being reached / out of memory
 
@@ -17,15 +17,21 @@ This could also happen because your php setting memory limit is too low. You sho
 
 Although Ampache uses `set_time_limit(0)` to attempt to override the PHP execution time limits during long-running processes such as cataloging and streaming, some PHP configurations do not allow runtime overrides. If possible you should update your PHP configuration and increase the global limits or enable run-time overrides. Don't panic if Ampache halts in the middle of a catalog action. You do not need to delete the catalog and start over, simply run the same process again and Ampache will pick up where it left off.
 
-## Catalog update throw *Got a packet bigger than 'max_allowed_packet' bytes* sometimes when I gather album arts
+## Catalog update throws *Got a packet bigger than 'max_allowed_packet' bytes* sometimes when I gather album art
 
-Ampache save cover art to the database. If your cover art has big size, MySQL query will fail because it exceed the maximal packet size allowed for query. You have to change the cover art to a smaller one, or increase *max_allowed_packet* setting in mysql settings.
+When Gathering Art, Amapche saves the file to the database. If the size is too large, the MySQL query will fail because it exceeds the maximum allowed packet size for the quuery. You will either have to decrease the size of your cover art, or increase the *max_allowed_packet* in MySQL settings.
 
-You can also avoid saving images on the database by saving them on disk, see `album_art_store_disk` setting.
+You could also avoid saving images to the database by saving them on disk. See the `album_art_store_disk` setting in ampache.cfg.php.
+
+## Some album art is missing
+
+If you have some album art that appears and some that don't, there can be a couple reasons why. One reason may be due to the filesize of your cover art. By default, Ampache allows art up to 1 MB in size. To allow larger art, simply change `max_upload_size` to something larger like 5242880 for 5 MB. Then, re-gather art from the "Show Catalogs" page.
 
 ## Albums with the same title are being displayed as a single album
 
-This is a known limitation; the alternative is for Various Artist albums to display as multiple albums, which is unacceptable. If your files are tagged with the correct "Album Artist" this will help cut down on the frequency of occurrence, but not 100%.  There is no way for Ampache to programmatically determine from the standard raw metadata whether "John Farnham, Greatest Hits, 1987" and "Richard Marx, Greatest Hits, 1987" are genuinely supposed to be separate albums. Ampache now (version >= 3.7.0) have an additional constraint based on unique IDs from MusicBrainz metadata that will split them correctly if the albums were tagged using a tagger that writes the MBIDs to the file (such as [Picard](http://musicbrainz.org/doc/PicardTagger) or [Beets](http://beets.radbox.org)).
+This is a known limitation; the alternative is for Various Artist albums to display as multiple albums, which is unacceptable. If your files are tagged with the correct "Album Artist" this will help cut down on the frequency of this occurring, but not 100%. There is no way for Ampache to programmatically determine from the standard raw metadata whether "John Farnham, Greatest Hits, 1987" and "Richard Marx, Greatest Hits, 1987" are separate albums.
+
+MusicBrainz is an open music encyclopedia that collects music metadata. Each release for any album is given its own unique MusicBrainz Identifier (MBID), providing an unambiguous form of music identifcation. Ampache now (version >= 3.7.0) has an additional constraint based on MBIDs that will split them correctly if the albums were tagged using a tagger that writes the MBIDs to the files tags (such as [Picard](https://picard.musicbrainz.org/), or [Beets](http://beets.io/)).
 
 ## Is there any way to browse songs based on the underlying directory structure
 
@@ -46,7 +52,7 @@ Another option is to create a new admin account using the [command line tools](C
 
 ## Unable to get transcoding working
 
-You can check first logs to see if there's an error you could resolve by yourself. Otherwise, you can try to execute the transcoding command manually to see if it's working outside Ampache.
+First you can check the logs to see if there is a simple error you can resolve by yourself. Otherwise, you can try to run the transcoding command manually to see if it's working outside of Ampache.
 
 Example:
 
@@ -55,21 +61,20 @@ Example:
 2015-02-07 10:27:08 [admin] (play) -> Stream ended at 0 (0) bytes out of
 ```
 
-For ubuntu, you may have to install ``sudo apt-get install ubuntu-restricted-extras`` to get proprietary codecs to work.
+For ubuntu, you may have to install the Ubuntu Restricted Extras package to get proprietary codecs to work. You can do this through the Ubuntu Software Center, or by running: ``sudo apt-get install ubuntu-restricted-extras``.
 
 ## When using an API (Ampache, Subsonic, UPnP ...) I can browse my library but playback doesn't work whereas it is working using the web interface, how to make it work
 
-For most API backend it is recommended to have php cUrl module installed and enabled. Otherwise few clients could failed the playback if they are excepting a specific url format.
+For most of the API backends, it is recommended to have the PHP cURL module installed and enabled. Otherwise playback can fail for a few clients if they are expecting a specific url format.
 
-If your server support ipv6, be careful that your webserver (eg. Apache) is listening the same way on ipv4 and ipv6. Be aware that when using cUrl with a default configuration, ipv6 will always be used by default on cUrl operations.
+If your server supports IPv6, ensure that your webserver (eg. Apache, Nginx) is listening the same way on IPv4 and IPv6. Be aware that when using cURL with the default configuration, IPv6 will always be used on cUrl operations.
 
 ## Ampache / Ampache Doped, what is the difference
 
-Today, none.
-Ampache Doped was a fork of Ampache during few months but was merged to Ampache in April 2014.
+Today, none. At one point Ampache development had somewhat stopped, and was forked in order to continue progress. Eventually after a few months, was merged back to Ampache in April 2014 where development continued on the official repository.
 
 ## What is Ampache/Laravel
 
-Ampache Laravel is an effort to migrate Ampache to the [Laravel](https://laravel.com/) framework. Most Ampache features are missing so it is not ready yet as a replacement. It was originally going to be version 4 of Ampache, but development has slowed from the original authors and focus has shifted to updating current Ampache to fix bugs, improve the API, and generally modernize the codebase.
+Ampache Laravel is an effort to migrate Ampache to the [Laravel](https://laravel.com/) framework so that the code could be improved and re-organized. Most Ampache features are missing so it is not ready yet as a replacement. It was originally going to be version 4 of Ampache, but development has slowed from the original authors and focus has shifted to updating the current Ampache to fix bugs, improve the API, and generally modernize the codebase.
 
 To check out Laravel, read the available documentation: [Ampache Laravel Next Generation Preview](Ampache-Laravel-Next-Generation-Preview)
