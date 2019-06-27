@@ -11,7 +11,7 @@ After deleting catalogs, run "Clean All" from "Admin" > "Catalogs" section > "Sh
 ## I'm getting errors about memory limits being reached / out of memory
 
 The most common cause of memory issues is a file (or files) with corrupt or malformed tags. Enable logging to find the file causing the issue.
-This could also happen because your php setting memory limit is too low. You should check your php.ini `memory_limit` setting and maybe increase its value.
+This could also happen because your PHP setting memory limit is too low. You should check your php.ini `memory_limit` setting and maybe increase its value.
 
 ## I'm getting errors about execution time-outs
 
@@ -19,7 +19,7 @@ Although Ampache uses `set_time_limit(0)` to attempt to override the PHP executi
 
 ## Catalog update throws *Got a packet bigger than 'max_allowed_packet' bytes* sometimes when I gather album art
 
-When Gathering Art, Amapche saves the file to the database. If the size is too large, the MySQL query will fail because it exceeds the maximum allowed packet size for the query. You will either have to decrease the size of your cover art, or increase the *max_allowed_packet* in MySQL settings.
+When Gathering Art, Amapche saves the file to the database. If the filesize is too large, the MySQL query will fail because it exceeds the maximum allowed packet size for the query. You will either have to decrease the filesize of your cover art, or increase the *max_allowed_packet* in MySQL settings.
 
 You could also avoid saving images to the database by saving them on disk. See the `album_art_store_disk` setting in ampache.cfg.php.
 
@@ -61,13 +61,13 @@ Example:
 2015-02-07 10:27:08 [admin] (play) -> Stream ended at 0 (0) bytes out of
 ```
 
-For ubuntu, you may have to install the Ubuntu Restricted Extras package to get proprietary codecs to work. You can do this through the Ubuntu Software Center, or by running: ``sudo apt-get install ubuntu-restricted-extras``.
+For ubuntu, you may have to install the Ubuntu Restricted Extras package to get proprietary codecs to work. You can do this through the Ubuntu Software Center, or by running: `sudo apt-get install ubuntu-restricted-extras`.
 
 ## When using an API (Ampache, Subsonic, UPnP ...) I can browse my library but playback doesn't work whereas it is working using the web interface, how to make it work
 
-For most of the API backends, it is recommended to have the PHP cURL module installed and enabled. Otherwise playback can fail for a few clients if they are expecting a specific url format.
+For most of the API backends, it is recommended to have the PHP cURL module installed and enabled. Otherwise playback can fail for a few clients if they are expecting a specific URL format.
 
-If your server supports IPv6, ensure that your webserver (eg. Apache, Nginx) is listening the same way on IPv4 and IPv6. Be aware that when using cURL with the default configuration, IPv6 will always be used on cUrl operations.
+If your server supports IPv6, ensure that your webserver (eg. Apache, Nginx) is listening the same way on IPv4 and IPv6. Be aware that when using cURL with the default configuration, IPv6 will always be used on cURL operations.
 
 ## Ampache / Ampache Doped, what is the difference
 
