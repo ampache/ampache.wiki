@@ -320,7 +320,7 @@ This create a new playlist and return it
 
 * MINIMUM_API_VERSION=400001
 
-This modifies name and type of playlist
+This modifies name and type of a playlist
 
 ### Parameters
 
@@ -561,7 +561,7 @@ This flags a library item as a favorite
 
 * MINIMUM_API_VERSION=400001
 
-Take a song_id and update the object_count and user_activity table with a play This allows other sources to record play history to ampache
+Take a song_id and update the object_count and user_activity table with a play. This allows other sources to record play history to ampache
 
 ### Parameters
 
@@ -570,6 +570,24 @@ Take a song_id and update the object_count and user_activity table with a play T
 * $input['id']     = (int) $object_id
 * $input['user']   = (int) $user_id
 * $input['client'] = (string) $agent (optional)
+
+## scrobble
+
+* MINIMUM_API_VERSION=400001
+
+Search for a song using text info and then record a play if found. This allows other sources to record play history to ampache
+
+### Parameters
+
+@param array $input
+* $input['song']       = (string) $song_name
+* $input['artist']     = (string) $artist_name
+* $input['album']      = (string) $album_name
+* $input['songmbid']   = (string) $song_mbid //optional
+* $input['artistmbid'] = (string) $artist_mbid //optional
+* $input['albummbid']  = (string) $album_mbid //optional
+* $input['date']       = (int) UNIXTIME() //optional
+* $input['client']     = (string) $agent //optional)
 
 ## timeline
 
