@@ -163,6 +163,10 @@ You can also pass it `limit=none` to overcome the `limit` limitation and return 
 * playlist_create
   * name (Playlist name)
   * type (Playlist type [public|private]. Optional)
+* playlist_edit (MINIMUM_API_VERSION=400001)
+  * name (Playlist name)
+  * type (Playlist type [public|private]. Optional)
+  * filter (UID of Playlist)
 * playlist_delete
   * filter (UID of playlist)
 * playlist_add_song
@@ -195,6 +199,25 @@ You can also pass it `limit=none` to overcome the `limit` limitation and return 
   * type (library item type, album|artist|song|video)
   * id (library item id)
   * rating (rating between 0-5)
+* flag (MINIMUM_API_VERSION=400001)
+  * type (library item type, album|artist|song|video)
+  * id (library item id)
+  * flag (bool 1|0 to flag/unflag)
+* record_play (MINIMUM_API_VERSION=400001)
+  * id (song id)
+  * user (user id)
+  * client (api client string) //optional
+* scrobble (MINIMUM_API_VERSION=400001)
+  * song (Song Name)
+  * artist (Artist Name)
+  * album (Album Name)
+  * song_mbid (Song MBID) //optional
+  * artist_mbid (Artist MBID) //optional
+  * album_mbid (Album MBID) //optional
+  * date (Epoch/Unix time) //optional
+* catalog_action (MINIMUM_API_VERSION=400001)
+  * task ('add_to_catalog'|'clean_catalog')
+  * catalog (catalog id number)
 * timeline
   * username (Username of the user for whom to get the timeline)
 * friends_timeline
