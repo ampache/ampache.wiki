@@ -14,7 +14,7 @@
 
 Besides the great list of features you will find below, there are several great reasons to use Ampache for streaming your music library.
 
-### it's Free Open Source Software
+### It's Free and Open Source Software
 
 There are some great options out there for streaming you media. However, they usually come with a catch. With a subscription or high one-time fee Plex offers access to apps, mobile sync, users, Album Art, artist bios, lyrics. Similarly, Subsonic gives access to a personal server address, Podcasts, and DLNA/UPnP with a premium subscription. Ampache already has all of those features by default, for free!
 
