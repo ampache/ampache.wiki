@@ -160,4 +160,4 @@ This is the last step, the database just needs to be updated to the current vers
 
 ## Success
 
-Congratulations! Now you have a working Ampache installation.
+Congratulations! Now you have a working Ampache installation. Now is a good time to restart your computer, as the auto updating feature may not work properly. Then you may proceed to [creating your first catalog](Catalog).
