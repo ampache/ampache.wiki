@@ -44,7 +44,7 @@ Many different settings for customization are exposed through Ampache's configur
 
 ### Active development
 
-Originally released in 2001, Ampache has maintained a somewhat small but fiercely dedicated following of users and developers nearly 20 years later. As a result, Ampache is very reliable, secure, and loved by everyone that uses it. Even though leadership of the project has changed hands several times, there is always a very passionate and capable person to take the reins. The core goals of Ampache have stayed at the forefront of development, ensuring a fantastic user exeprience.
+Originally released in 2001, Ampache has maintained a somewhat small but fiercely dedicated following of users and developers nearly 20 years later. As a result, Ampache is very reliable, secure, and loved by everyone that uses it. Even though leadership of the project has changed hands several times, there is always a very passionate and capable person to take the reins. The core goals of Ampache have stayed at the forefront of development, ensuring a fantastic user experience.
 
 ## Features
 
@@ -55,13 +55,13 @@ Originally released in 2001, Ampache has maintained a somewhat small but fiercel
 * [Localplay for Httpq/MPD/VLC/XBMC](Localplay), [Stream](Stream), [Democratic](Democratic)
 * Live streams/radio
 * Subsonic remote catalog (you can import music coming from an existing Subsonic instance)
-* Soundcloud remote catalog
+* SoundCloud remote catalog
 * Second Ampache instance as a remote catalog
 * Song lyrics from ChartLyrics and LyricsWiki
 * Metadata from MusicBrainz
-* Get similar artists/biography/pictures asynchonously from Last.FM
+* Get similar artists/biography/pictures asynchronously from Last.FM
 * Transcoding (Live transcoding fully configurable using ffmpeg, avconv, neatokeen or any other command)
-* Configurable automatic downsampling based on bandwidth useage
+* Configurable automatic downsampling based on bandwidth usage
 * Album art gathered from Amazon, a specified url, or from the filesystem
 * Dynamic playlists based on search results which update as your catalog updates
 * Per user theme preference and easy theming interface
@@ -72,4 +72,4 @@ Originally released in 2001, Ampache has maintained a somewhat small but fiercel
 
 ## Try Ampache
 
-Chcek out the sidebar for everything you need to get you started.
+Check out the sidebar for everything you need to get you started.
