@@ -2,26 +2,27 @@
 
 ## Information
 
-* [Current Release: 3.9.0](../releases/tag/3.9.0)
+* [Current release: 3.9.0](../releases/tag/3.9.0)
 * [Frequently Asked Questions](FAQ)
 * [Screenshots](https://ampache.github.io/#preview)
 * [Troubleshooting](Troubleshooting)
-* [Template for Submitting Issues](Issues)
+* [Template for submitting issues](Issues)
 
 ## Installation
 
 * [General installation](Installation)
-* [Building your first Catalog](Catalog)
+  * [Windows installation guide](Windows-Installation-Guide)
+* [Building your first catalog](Catalog)
 * [Upgrading Ampache](Upgrade)
 * [Clients list](Clients)
-* [TV Shows and Movies](TV-Shows-and-Movies)
+* [TV shows and movies](TV-Shows-and-Movies)
 
 ## Configuration
 
 * [Basic configuration](Basic)
   * [Access Control Lists](ACL)
-  * [Ampache Remote catalogs](API-RPC)
-  * [LDAP Authentication](LDAP)
+  * [Ampache remote catalogs](API-RPC)
+  * [LDAP authentication](LDAP)
   * [Using an API (Ampache, Subsonic, Plex, UPnP, DAAP, WebDAV)](API)
   * [Command Line Tools](CLI)
 * [Transcoding](Transcoding)
@@ -30,7 +31,7 @@
   * [HttpQ](HttpQ)
   * [VLC](VLC)
   * Kodi - TODO
-* [Democratic Playback](Democratic)
+* [Democratic playback](Democratic)
 * [Web player](Web-Player)
 * Missing Albums - Missing!
 * [Channels](Channels)
@@ -45,9 +46,9 @@
 
 ## Development
 
-* [Coding Standards](Coding-Standards)
-* [Code Philosophy](Code-Philosophy)
+* [Coding standards](Coding-Standards)
+* [Code philosophy](Code-Philosophy)
 * [Localplay API](Localplay-API)
-* [XML API Documentation](XML-API)
-  * [XML API Method List](XML-methods)
+* [XML API documentation](XML-API)
+  * [XML API method list](XML-methods)
 * [Translating Ampache](https://github.com/ampache/ampache/blob/master/locale/base/TRANSLATIONS.md)
