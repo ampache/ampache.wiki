@@ -1,5 +1,7 @@
 # Navigation
 
+[Home](home)
+
 ## Information
 
 * [Current release: 3.9.0](../releases/tag/3.9.0)
