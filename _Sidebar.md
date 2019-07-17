@@ -1,6 +1,6 @@
 # Navigation
 
-[Home](home)
+* [Home](home)
 
 ## Information
 
