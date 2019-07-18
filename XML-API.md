@@ -182,9 +182,10 @@ You can also pass it `limit=none` to overcome the `limit` limitation and return 
   * exact (Boolean, if true filter is exact rather then fuzzy)
 * video
   * filter (UID of video, returns video XML)
-* stats
-  * type (Type of album stats to retrieve [newest|highest|frequent|recent|flagged|random])
-  * username (Username filter, only if type is *recent* for now. Optional)
+* stats (Changed in 400001 `filter` added)
+  * type [song|album|artist]
+  * filter (Type of stats to retrieve [newest|highest|frequent|recent|flagged|random])
+  * username (Username filter, used for recent|flagged filters. Optional)
 * user
   * username (Username of the user for who to get details)
 * followers
