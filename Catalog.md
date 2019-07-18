@@ -30,15 +30,23 @@ You can alternatively maintain an existing catalog through the command line inte
 `php bin/catalog_update.inc`
 The above command will take all catalogs in order and perform a full update on them.  If you specify one or more catalog names as arguments, then the update will be performed.
 
-Alternatively, you can specify different arguments if you do not want a full update to be performed.  For instance, if you've recently added another artist's songs to your database, then running an 'add' function on the database is going to be far faster.  These 3 arguments are -c, -v, and -a.  The order that this is performed in is always the same:
+Alternatively, you can specify different arguments if you do not want a full update to be performed.  For instance, if you've recently added another artist's songs to your database, then running an 'add' function on the database is going to be far faster.  These arguments are -c, -v, -a and -g.  The order that this is performed in is always the same:
 
 * Clean
 * Verify
 * Add
+* Gather Art
 
 This is intentional as you don't want to run a verify on files that are going to be deleted right after and you don't want to run a verify on the files that just now got added because they're still accurate.
 
 It is recommended to run the command line with the user running your web server (www-data for instance).
+
+Commands can be joined into a single argument.
+This example will clean deleted files, add new ones and gather the art for these new files on a single catalog called music.
+
+``` shell
+sudo -u www-data php -f /var/www/ampache/bin/catalog_update.inc -- -n music -cag
+```
 
 ## Troubleshooting a Catalog Build
 
