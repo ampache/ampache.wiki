@@ -54,3 +54,4 @@
 * [XML API documentation](XML-API)
   * [XML API method list](XML-methods)
 * [Translating Ampache](https://github.com/ampache/ampache/blob/master/locale/base/TRANSLATIONS.md)
+* [Enhancement Requests](Enhancement-Requests)
