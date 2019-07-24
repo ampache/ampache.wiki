@@ -1,3 +1,4 @@
-# Enhancement requests
+# Where to make enhancement requests
 
 Requests are being maintained in a single issue the reduce the amount of old and open issues.
+[Ampache Enhancement Requests Issue](https://github.com/ampache/ampache/issues/1986)
