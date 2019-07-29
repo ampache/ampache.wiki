@@ -72,4 +72,10 @@ Originally released in 2001, Ampache has maintained a somewhat small but fiercel
 
 ## Try Ampache
 
-Check out the sidebar for everything you need to get you started.
+### Demo
+
+If you want to try out Ampache without installing it first, visit the [demo page](http://ampache.org/demo.html).
+
+### Installation
+
+To set Ampache up yourself, check out the [general install guide](General Installation). Or just browse the sidebar for more information.
