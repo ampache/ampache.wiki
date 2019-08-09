@@ -1,8 +1,20 @@
 # Frequently Asked Questions
 
-| Table of contents |
-|:----------------- |
-| <ul><li>[Empty albums remain after deleting a catalog](#empty-albums-remain-after-deleting-a-catalog)</li><li>[I'm getting errors about memory limits being reached / out of memory](#im-getting-errors-about-memory-limits-being-reached--out-of-memory)</li><li>[I'm getting errors about execution time-outs](#im-getting-errors-about-execution-time-outs)</li><li>[Catalog update throws Got a packet bigger than 'max_allowed_packet' bytes sometimes when I gather album art](#catalog-update-throws-got-a-packet-bigger-than-max_allowed_packet-bytes-sometimes-when-i-gather-album-art)</li><li>[Some album art is missing](#some-album-art-is-missing)</li><li>[Albums with the same title are being displayed as a single album](#albums-with-the-same-title-are-being-displayed-as-a-single-album)</li><li>[Is there any way to browse songs based on the underlying directory structure](#is-there-any-way-to-browse-songs-based-on-the-underlying-directory-structure)</li><li>[I lost my admin password](#i-lost-my-admin-password)</li><li>[Unable to get transcoding working](#unable-to-get-transcoding-working)</li><li>[When using an API (Ampache, Subsonic, UPnP ...) I can browse my library but playback doesn't work whereas it is working using the web interface, how to make it work](#when-using-an-api-ampache-subsonic-upnp--i-can-browse-my-library-but-playback-doesnt-work-whereas-it-is-working-using-the-web-interface-how-to-make-it-work)</li><li>[Ampache / Ampache Doped, what is the difference](#ampache--ampache-doped-what-is-the-difference)</li><li>[What is Ampache/Laravel](#what-is-ampachelaravel)</li></ul> |
+## Table of Contents
+
+* [Empty albums remain after deleting a catalog](#empty-albums-remain-after-deleting-a-catalog)
+* [I'm getting errors about memory limits being reached / out of memory](#im-getting-errors-about-memory-limits-being-reached--out-of-memory)
+* [I'm getting errors about execution time-outs](#im-getting-errors-about-execution-time-outs)
+* [I'm getting "Ampache Configuration Parse Error"](#im-getting-ampache-configuration-parse-error)
+* [Catalog update throws Got a packet bigger than 'max_allowed_packet' bytes sometimes when I gather album art](#catalog-update-throws-got-a-packet-bigger-than-max_allowed_packet-bytes-sometimes-when-i-gather-album-art)
+* [Some album art is missing](#some-album-art-is-missing)
+* [Albums with the same title are being displayed as a single album](#albums-with-the-same-title-are-being-displayed-as-a-single-album)
+* [Is there any way to browse songs based on the underlying directory structure](#is-there-any-way-to-browse-songs-based-on-the-underlying-directory-structure)
+* [I lost my admin password](#i-lost-my-admin-password)
+* [Unable to get transcoding working](#unable-to-get-transcoding-working)
+* [When using an API (Ampache, Subsonic, UPnP ...) I can browse my library but playback doesn't work whereas it is working using the web interface, how to make it work](#when-using-an-api-ampache-subsonic-upnp--i-can-browse-my-library-but-playback-doesnt-work-whereas-it-is-working-using-the-web-interface-how-to-make-it-work)
+* [Ampache / Ampache Doped, what is the difference](#ampache--ampache-doped-what-is-the-difference)
+* [What is Ampache/Laravel](#what-is-ampachelaravel)
 
 ## Empty albums remain after deleting a catalog
 
@@ -17,9 +29,13 @@ This could also happen because your PHP setting memory limit is too low. You sho
 
 Although Ampache uses `set_time_limit(0)` to attempt to override the PHP execution time limits during long-running processes such as cataloging and streaming, some PHP configurations do not allow runtime overrides. If possible you should update your PHP configuration and increase the global limits or enable run-time overrides. Don't panic if Ampache halts in the middle of a catalog action. You do not need to delete the catalog and start over, simply run the same process again and Ampache will pick up where it left off.
 
+## I'm getting "Ampache Configuration Parse Error"
+
+The reason you are getting this error, is because your configuration file (/config/ampache.cfg.php) is not formatted properly. Every line without a semicolon must be formatted as a key/value (i.e. `database_hostname = "localhost"`). If you're unable to determine where the problem is, it would be best to move your current configuration to another folder, then copy `/config/ampache.cfg.php.dist` to `/config/ampache.cfg.php` and replace the values from your old file.
+
 ## Catalog update throws *Got a packet bigger than 'max_allowed_packet' bytes* sometimes when I gather album art
 
-When Gathering Art, Amapche saves the file to the database. If the filesize is too large, the MySQL query will fail because it exceeds the maximum allowed packet size for the query. You will either have to decrease the filesize of your cover art, or increase the *max_allowed_packet* in MySQL settings.
+When Gathering Art, Ampache saves the file to the database. If the filesize is too large, the MySQL query will fail because it exceeds the maximum allowed packet size for the query. You will either have to decrease the filesize of your cover art, or increase the *max_allowed_packet* in MySQL settings.
 
 You could also avoid saving images to the database by saving them on disk. See the `album_art_store_disk` setting in ampache.cfg.php.
 
@@ -31,7 +47,7 @@ If you have some album art that appears and some that don't, there can be a coup
 
 This is a known limitation; the alternative is for Various Artist albums to display as multiple albums, which is unacceptable. If your files are tagged with the correct "Album Artist" this will help cut down on the frequency of this occurring, but not 100%. There is no way for Ampache to programmatically determine from the standard raw metadata whether "John Farnham, Greatest Hits, 1987" and "Richard Marx, Greatest Hits, 1987" are separate albums.
 
-MusicBrainz is an open music encyclopedia that collects music metadata. Each release for any album is given its own unique MusicBrainz Identifier (MBID), providing an unambiguous form of music identifcation. Ampache now (version >= 3.7.0) has an additional constraint based on MBIDs that will split them correctly if the albums were tagged using a tagger that writes the MBIDs to the files tags (such as [Picard](https://picard.musicbrainz.org/), or [Beets](http://beets.io/)).
+MusicBrainz is an open music encyclopedia that collects music metadata. Each release for any album is given its own unique MusicBrainz Identifier (MBID), providing an unambiguous form of music identification. Ampache now (version >= 3.7.0) has an additional constraint based on MBIDs that will split them correctly if the albums were tagged using a tagger that writes the MBIDs to the files tags (such as [Picard](https://picard.musicbrainz.org/), or [Beets](http://beets.io/)).
 
 ## Is there any way to browse songs based on the underlying directory structure
 
@@ -67,7 +83,7 @@ For ubuntu, you may have to install the Ubuntu Restricted Extras package to get 
 
 For most of the API backends, it is recommended to have the PHP cURL module installed and enabled. Otherwise playback can fail for a few clients if they are expecting a specific URL format.
 
-If your server supports IPv6, ensure that your webserver (eg. Apache, Nginx) is listening the same way on IPv4 and IPv6. Be aware that when using cURL with the default configuration, IPv6 will always be used on cURL operations.
+If your server supports IPv6, ensure that your webserver (e.g. Apache, Nginx) is listening the same way on IPv4 and IPv6. Be aware that when using cURL with the default configuration, IPv6 will always be used on cURL operations.
 
 ## Ampache / Ampache Doped, what is the difference
 
