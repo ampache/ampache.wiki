@@ -31,7 +31,7 @@ Although Ampache uses `set_time_limit(0)` to attempt to override the PHP executi
 
 ## I'm getting "Ampache Configuration Parse Error"
 
-The reason you are getting this error, is because your configuration file (/config/ampache.cfg.php) is not formatted properly. Every line without a semicolon must be formatted as a key/value (i.e. `database_hostname = "localhost"`). If you're unable to determine where the problem is, it would be best to move your current configuration to another folder, then copy `/config/ampache.cfg.php.dist` to `/config/ampache.cfg.php` and replace the values from your old file.
+The reason you are getting this error, is because your configuration file (/config/ampache.cfg.php) is not formatted properly. Every line without a semicolon must be formatted as a key/value (e.g. `database_hostname = "localhost"`). If you're unable to determine where the problem is, it would be best to move your current configuration to another folder, then copy `/config/ampache.cfg.php.dist` to `/config/ampache.cfg.php` and replace the values from your old file.
 
 ## Catalog update throws *Got a packet bigger than 'max_allowed_packet' bytes* sometimes when I gather album art
 
