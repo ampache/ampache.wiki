@@ -106,11 +106,15 @@ You can also pass it `limit=none` to overcome the `limit` limitation and return 
   * username (Required if login/password authentication)
 * ping
   * auth (Session ID is optional) returns version information and extends the session if passed
+* goodbye
+  * auth (Session ID) destroys the session if it exists
 * url_to_song
   * url (Full Ampache URL from server, translates back into a song XML)
 
 ### Data Methods
 
+* get_indexes
+  * type ('song'|'album'|'artist'|'playlist')
 * artists
   * filter (Value is Alpha Match for returned results, may be more than one letter/number)
   * exact (Boolean, if true filter is exact rather then fuzzy)
