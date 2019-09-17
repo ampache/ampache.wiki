@@ -35,6 +35,18 @@ This is the function that handles verifying a new handshake Takes a timestamp, a
 * $input['timestamp'] = (int) UNIXTIME()
 * $input['version']   = (string) $version
 
+## goodbye
+
+* MINIMUM_API_VERSION=400001
+
+Destroy a session using the auth parameter.
+
+### Parameters
+
+@param array $input
+
+* $input['auth'] = (string)
+
 ## ping
 
 * MINIMUM_API_VERSION=380001
@@ -46,6 +58,24 @@ This can be called without being authenticated, it is useful for determining if 
 @param array $input
 
 * $input['auth'] = (string)
+
+## get_indexes
+
+* MINIMUM_API_VERSION=400001
+
+This takes a collection of inputs and returns ID + name for the object type
+
+### Parameters
+
+@param array $input
+@return boolean
+
+* $input['type']     = (string) 'song'|'album'|'artist'|'playlist'
+* $input['filter']   = (string)  //optional
+* $input['add']
+* $input['update']
+* $input['offset']   = (integer) //optional
+* $input['limit']    = (integer) //optional
 
 ## artists
 
