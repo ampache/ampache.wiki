@@ -658,3 +658,16 @@ Kick off a catalog update or clean for the selected catalog
 
 * $input['task']    = (string) 'add_to_catalog'|'clean_catalog'
 * $input['catalog'] = (int) $catalog_id
+
+ ## update_from_tags
+
+* MINIMUM_API_VERSION=400001
+
+Update a single album, artist, song from the tag data
+
+### Parameters
+
+@param array $input
+
+* $input['type'] = (string) 'artist'|'album'|'song'
+* $input['id']   = (int) $artist_id, $album_id, $song_id
