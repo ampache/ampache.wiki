@@ -70,6 +70,10 @@ Originally released in 2001, Ampache has maintained a somewhat small but fiercel
 * Democratic Playback based on communal votes from your users to a single output source.
 * ... And more!
 
+## Is Ampache Right for Me?
+
+If you would like more information to make a decision, please check out the various [use cases](Ampache-Use-Cases) for the ways others are using Ampache. 
+
 ## Try Ampache
 
 ### Demo
