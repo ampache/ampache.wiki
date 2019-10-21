@@ -234,6 +234,9 @@ You can also pass it `limit=none` to overcome the `limit` limitation and return 
 * timeline
   * username (Username of the user for whom to get the timeline)
 * friends_timeline
+* update_from_tags
+  * type ('artist'|'album'|'song')
+  * id   ($artist_id, $album_id, $song_id)
 
 ### Control Methods
 
