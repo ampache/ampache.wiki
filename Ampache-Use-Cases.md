@@ -4,6 +4,11 @@ This page describes some of the various tasks that Ampache accomplish. It will d
 
 ## Table of Contents
 
+* [Store music library (music files, playlists, etc.) on a single source to access from multiple devices](#store-music-library-music-files-playlists-etc-on-a-single-source-to-access-from-multiple-devices)
+* [Manage music library (sorting, arranging playlists, play songs)](#manage-music-library-sorting-arranging-playlists-play-songs)
+* [Sync local changes with the central server](#sync-local-changes-with-the-central-server)
+* [Download music/playlists locally for offline use](#download-musicplaylists-locally-for-offline-use)
+
 ### Store music library (music files, playlists, etc.) on a single source to access from multiple devices
 
 This is what Ampache excels at. Ampache reads metadata from music files, and then stores the information in a database. If the machine that Ampache is installed on is accessible accessible to your local network and/or the internet, then you can access your entire music library from nearly any other LAN/internet connected device. This eliminates the need to copy your music to multiple devices.
@@ -20,6 +25,6 @@ The Ampache [Web Interface](Web-Interface) provides many different methods for m
 
 With Ampache, any changes made through the web interface are immediately saved to the database (and additionally written to the music's tags if desired). If you wish to make changes to music outside of Ampache with an external program or if you sync your files, then you can update the Ampache database through the web interface, or though the command line.
 
-## Download music/playlists locally for offline use
+### Download music/playlists locally for offline use
 
 You are able to download songs, albums, or playlists through the web interface as a zip file. It is not yet possible to sync music, or play music while offline. Ampache also provides several backends for different applications (Subsonic, XML-API, UPnp/DLNA) that are fully compatible, which can provide functionality such as saving music for offline play. Please visit the [Clients](Clients) page to know more.
