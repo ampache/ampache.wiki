@@ -16,8 +16,8 @@ This is a play on the browse function, it's different as we expose the filters i
 
 |Input   |Type                      |Description|Optional|
 |--------|--------------------------|-----------|-------:|
-|'filter'|string                    |           |        |
-|'value' |int, string, boolean, null|           |        |
+|'filter'|string                    |           |NO      |
+|'value' |int, string, boolean, null|           |NO      |
 
 ## handshake
 
@@ -30,10 +30,10 @@ This is the function that handles verifying a new handshake Takes a timestamp, a
 
 |Input      |Type   |Description|Optional|
 |-----------|-------|-----------|-------:|
-|'user'     |string |$username  |        |
-|'auth'     |string |$passphrase|        |
-|'timestamp'|integer|UNIXTIME() |        |
-|'version'  |string |$version   |        |
+|'user'     |string |$username  |NO      |
+|'auth'     |string |$passphrase|NO      |
+|'timestamp'|integer|UNIXTIME() |NO      |
+|'version'  |string |$version   |NO      |
 
 ## goodbye
 
@@ -45,7 +45,7 @@ Destroy a session using the auth parameter.
 
 |Input |Type  |Description|Optional|
 |------|------|-----------|-------:|
-|'auth'|string|           |        |
+|'auth'|string|           |NO      |
 
 ## ping
 
@@ -56,7 +56,7 @@ This can be called without being authenticated, it is useful for determining if 
 
 |Input |Type  |Description|Optional|
 |------|------|-----------|-------:|
-|'auth'|string|           |        |
+|'auth'|string|           |NO      |
 
 ## get_indexes
 
@@ -68,10 +68,10 @@ This takes a collection of inputs and returns ID + name for the object type
 
 |Input   |Type   |Description                          |Optional|
 |--------|-------|-------------------------------------|-------:|
-|'type'  |string |'song', 'album', 'artist', 'playlist'|        |
+|'type'  |string |'song', 'album', 'artist', 'playlist'|NO      |
 |'filter'|string |                                     |YES     |
-|'add'   |       |                                     |        |
-|'update'|       |                                     |        |
+|'add'   |       |                                     |NO      |
+|'update'|       |                                     |NO      |
 |'offset'|integer|                                     |YES     |
 |'limit' |integer|                                     |YES     |
 
@@ -84,12 +84,12 @@ This takes a collection of inputs and returns artist objects. This function is d
 
 |Input    |Type|Description|Optional|
 |---------|----|-----------|-------:|
-|'filter' |    |           |        |
-|'add'    |    |           |        |
-|'update' |    |           |        |
-|'offset' |    |           |        |
-|'limit'  |    |           |        |
-|'include'|    |           |        |
+|'filter' |    |           |NO      |
+|'add'    |    |           |NO      |
+|'update' |    |           |NO      |
+|'offset' |    |           |NO      |
+|'limit'  |    |           |NO      |
+|'include'|    |           |NO      |
 
 ## artist
 
@@ -100,8 +100,8 @@ This returns a single artist based on the UID of said artist
 
 |Input    |Type|Description|Optional|
 |---------|----|-----------|-------:|
-|'filter' |    |           |        |
-|'include'|    |           |        |
+|'filter' |    |           |NO      |
+|'include'|    |           |NO      |
 
 ## artist_albums
 
@@ -112,9 +112,9 @@ This returns the albums of an artist
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |           |        |
-|'offset'|    |           |        |
-|'limit' |    |           |        |
+|'filter'|    |           |NO      |
+|'offset'|    |           |NO      |
+|'limit' |    |           |NO      |
 
 ## artist_songs
 
@@ -125,9 +125,9 @@ This returns the songs of the specified artist
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |           |        |
-|'offset'|    |           |        |
-|'limit' |    |           |        |
+|'filter'|    |           |NO      |
+|'offset'|    |           |NO      |
+|'limit' |    |           |NO      |
 
 ## albums
 
@@ -138,13 +138,13 @@ This returns albums based on the provided search filters
 
 |Input    |Type|Description|Optional|
 |---------|----|-----------|-------:|
-|'exact'  |    |           |        |
-|'add'    |    |           |        |
-|'update' |    |           |        |
-|'filter' |    |           |        |
-|'offset' |    |           |        |
-|'limit'  |    |           |        |
-|'include'|    |           |        |
+|'exact'  |    |           |NO      |
+|'add'    |    |           |NO      |
+|'update' |    |           |NO      |
+|'filter' |    |           |NO      |
+|'offset' |    |           |NO      |
+|'limit'  |    |           |NO      |
+|'include'|    |           |NO      |
 
 ## album
 
@@ -155,8 +155,8 @@ This returns a single album based on the UID provided
 
 |Input    |Type|Description|Optional|
 |---------|----|-----------|-------:|
-|'filter' |    |           |        |
-|'include'|    |           |        |
+|'filter' |    |           |NO      |
+|'include'|    |           |NO      |
 
 ## album_songs
 
@@ -167,9 +167,9 @@ This returns the songs of a specified album
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |           |        |
-|'offset'|    |           |        |
-|'limit' |    |           |        |
+|'filter'|    |           |NO      |
+|'offset'|    |           |NO      |
+|'limit' |    |           |NO      |
 
 ## tags
 
@@ -180,10 +180,10 @@ This returns the tags (Genres) based on the specified filter
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'exact' |    |           |        |
-|'filter'|    |           |        |
-|'offset'|    |           |        |
-|'limit' |    |           |        |
+|'exact' |    |           |NO      |
+|'filter'|    |           |NO      |
+|'offset'|    |           |NO      |
+|'limit' |    |           |NO      |
 
 ## tag
 
@@ -194,7 +194,7 @@ This returns a single tag based on UID
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |           |        |
+|'filter'|    |           |NO      |
 
 ## tag_artists
 
@@ -205,9 +205,9 @@ This returns the artists associated with the tag in question as defined by the U
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |           |        |
-|'offset'|    |           |        |
-|'limit' |    |           |        |
+|'filter'|    |           |NO      |
+|'offset'|    |           |NO      |
+|'limit' |    |           |NO      |
 
 ## tag_albums
 
@@ -218,9 +218,9 @@ This returns the albums associated with the tag in question
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |           |        |
-|'offset'|    |           |        |
-|'limit' |    |           |        |
+|'filter'|    |           |NO      |
+|'offset'|    |           |NO      |
+|'limit' |    |           |NO      |
 
 ## tag_songs
 
@@ -231,9 +231,9 @@ returns the songs for this tag
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |           |        |
-|'offset'|    |           |        |
-|'limit' |    |           |        |
+|'filter'|    |           |NO      |
+|'offset'|    |           |NO      |
+|'limit' |    |           |NO      |
 
 ## songs
 
@@ -244,12 +244,12 @@ Returns songs based on the specified filter
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'exact' |    |           |        |
-|'add'   |    |           |        |
-|'update'|    |           |        |
-|'filter'|    |           |        |
-|'offset'|    |           |        |
-|'limit' |    |           |        |
+|'exact' |    |           |NO      |
+|'add'   |    |           |NO      |
+|'update'|    |           |NO      |
+|'filter'|    |           |NO      |
+|'offset'|    |           |NO      |
+|'limit' |    |           |NO      |
 
 ## song
 
@@ -260,7 +260,7 @@ returns a single song
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |           |        |
+|'filter'|    |           |NO      |
 
 ## url_to_song
 
@@ -271,7 +271,7 @@ This takes a url and returns the song object in question
 
 |Input|Type|Description|Optional|
 |-----|----|-----------|-------:|
-|'url'|    |           |        |
+|'url'|    |           |NO      |
 
 ## playlists
 
@@ -282,12 +282,12 @@ This returns playlists based on the specified filter
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'exact' |    |           |        |
-|'add'   |    |           |        |
-|'update'|    |           |        |
-|'filter'|    |           |        |
-|'offset'|    |           |        |
-|'limit' |    |           |        |
+|'exact' |    |           |NO      |
+|'add'   |    |           |NO      |
+|'update'|    |           |NO      |
+|'filter'|    |           |NO      |
+|'offset'|    |           |NO      |
+|'limit' |    |           |NO      |
 
 ## playlist
 
@@ -298,7 +298,7 @@ This returns a single playlist
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |           |        |
+|'filter'|    |           |NO      |
 
 ## playlist_songs
 
@@ -309,9 +309,9 @@ This returns the songs for a playlist
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |           |        |
-|'offset'|    |           |        |
-|'limit' |    |           |        |
+|'filter'|    |           |NO      |
+|'offset'|    |           |NO      |
+|'limit' |    |           |NO      |
 
 ## playlist_create
 
@@ -322,8 +322,8 @@ This create a new playlist and return it
 
 |Input |Type|Description|Optional|
 |------|----|-----------|-------:|
-|'name'|    |           |        |
-|'type'|    |           |        |
+|'name'|    |           |NO      |
+|'type'|    |           |NO      |
 
 ## playlist_edit
 
@@ -334,9 +334,9 @@ This modifies name and type of a playlist
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'name'  |    |           |        |
-|'type'  |    |           |        |
-|'filter'|    |           |        |
+|'name'  |    |           |NO      |
+|'type'  |    |           |NO      |
+|'filter'|    |           |NO      |
 
 ## playlist_delete
 
@@ -347,7 +347,7 @@ This deletes a playlist
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |           |        |
+|'filter'|    |           |NO      |
 
 ## playlist_add_song
 
@@ -358,8 +358,8 @@ This adds a song to a playlist
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'song'  |    |           |        |
-|'filter'|    |           |        |
+|'song'  |    |           |NO      |
+|'filter'|    |           |NO      |
 
 ## playlist_remove_song
 
@@ -372,8 +372,8 @@ Previous versions required 'track' instead of 'song'.
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'song'  |    |           |        |
-|'filter'|    |           |        |
+|'song'  |    |           |NO      |
+|'filter'|    |           |NO      |
 
 ## search_songs
 
@@ -384,9 +384,9 @@ This searches the songs and returns... songs
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |           |        |
-|'offset'|    |           |        |
-|'limit' |    |           |        |
+|'filter'|    |           |NO      |
+|'offset'|    |           |NO      |
+|'limit' |    |           |NO      |
 
 ## advanced_search
 
@@ -404,10 +404,10 @@ This returns video objects!
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'exact' |    |           |        |
-|'filter'|    |           |        |
-|'offset'|    |           |        |
-|'limit' |    |           |        |
+|'exact' |    |           |NO      |
+|'filter'|    |           |NO      |
+|'offset'|    |           |NO      |
+|'limit' |    |           |NO      |
 
 ## video
 
@@ -418,7 +418,7 @@ This returns a single video
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |           |        |
+|'filter'|    |           |NO      |
 
 ## localplay
 
@@ -429,7 +429,7 @@ This is for controlling localplay
 
 |Input    |Type|Description|Optional|
 |---------|----|-----------|-------:|
-|'command'|    |           |        |
+|'command'|    |           |NO      |
 
 ## democratic
 
@@ -440,9 +440,9 @@ This is for controlling democratic play
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'method'|    |           |        |
-|'action'|    |           |        |
-|'oid'   |    |           |        |
+|'method'|    |           |NO      |
+|'action'|    |           |NO      |
+|'oid'   |    |           |NO      |
 
 ## stats
 
@@ -454,8 +454,8 @@ This gets library stats for different object types. When filter is null get some
 
 |Input     |Type   |Description                                               |Optional|
 |----------|-------|----------------------------------------------------------|-------:|
-|'type'    |string |'song', 'album', 'artist'                                 |        |
-|'filter'  |string |'newest', 'highest', 'frequent', 'recent', 'flagged', null|        |
+|'type'    |string |'song', 'album', 'artist'                                 |NO      |
+|'filter'  |string |'newest', 'highest', 'frequent', 'recent', 'flagged', null|NO      |
 |'offset'  |integer|                                                          |YES     |
 |'limit'   |integer|                                                          |YES     |
 |'user_id' |integer|                                                          |YES     |
@@ -470,7 +470,51 @@ This get an user public information
 
 |Input     |Type|Description|Optional|
 |----------|----|-----------|-------:|
-|'username'|    |           |        |
+|'username'|    |           |NO      |
+
+## user_create
+
+* MINIMUM_API_VERSION=400001
+
+Create a new user. (Requires the username, password and email.)
+@param array $input
+
+|Input       |Type   |Description               |Optional|
+|------------|-------|--------------------------|-------:|
+|'username'  |string |$username                 |NO      |
+|'password'  |string |hash('sha256', $password))|NO      |
+|'email'     |integer|                          |NO      |
+|'fullname'  |integer|                          |YES     |
+
+## user_update
+
+* MINIMUM_API_VERSION=400001
+
+Update an existing user.
+@param array $input
+
+|Input       |Type   |Description               |Optional|
+|------------|-------|--------------------------|-------:|
+|'username'  |string |$username                 |NO      |
+|'password'  |string |hash('sha256', $password))|YES     |
+|'fullname'  |integer|                          |YES     |
+|'email'     |integer|                          |YES     |
+|'website'   |integer|                          |YES     |
+|'state'     |string |                          |YES     |
+|'city'      |string |                          |YES     |
+|'disable'   |string |'true', 'false'           |YES     |
+|'maxbitrate'|string |                          |YES     |
+
+## user_delete
+
+* MINIMUM_API_VERSION=400001
+
+Delete an existing user.
+@param array $input
+
+|Input     |Type|Description|Optional|
+|----------|----|-----------|-------:|
+|'username'|    |           |NO      |
 
 ## followers
 
@@ -481,7 +525,7 @@ This get an user followers
 
 |Input     |Type|Description|Optional|
 |----------|----|-----------|-------:|
-|'username'|    |           |        |
+|'username'|    |           |NO      |
 
 ## following
 
@@ -492,7 +536,7 @@ This get the user list followed by an user
 
 |Input     |Type|Description|Optional|
 |----------|----|-----------|-------:|
-|'username'|    |           |        |
+|'username'|    |           |NO      |
 
 ## toggle_follow
 
@@ -503,7 +547,7 @@ This follow/unfollow an user
 
 |Input     |Type|Description|Optional|
 |----------|----|-----------|-------:|
-|'username'|    |           |        |
+|'username'|    |           |NO      |
 
 ## last_shouts
 
@@ -514,8 +558,8 @@ This get the latest posted shouts
 
 |Input     |Type|Description|Optional|
 |----------|----|-----------|-------:|
-|'username'|    |           |        |
-|'limit'   |    |           |        |
+|'username'|    |           |NO      |
+|'limit'   |    |           |NO      |
 
 ## rate
 
@@ -526,9 +570,9 @@ This rates a library item
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'type'  |    |           |        |
-|'id'    |    |           |        |
-|'rating'|    |           |        |
+|'type'  |    |           |NO      |
+|'id'    |    |           |NO      |
+|'rating'|    |           |NO      |
 
 ## flag
 
@@ -542,9 +586,9 @@ This flags a library item as a favorite
 
 |Input |Type   |Description               |Optional|
 |------|-------|--------------------------|-------:|
-|'type'|string |'song', 'album', 'artist' |        |
-|'id'  |integer|$object_id                |        |
-|'flag'|bool   |0, 1                      |        |
+|'type'|string |'song', 'album', 'artist' |NO      |
+|'id'  |integer|$object_id                |NO      |
+|'flag'|bool   |0, 1                      |NO      |
 
 ## record_play
 
@@ -555,8 +599,8 @@ Take a song_id and update the object_count and user_activity table with a play. 
 
 |Input   |Type   |Description|Optional|
 |--------|-------|-----------|-------:|
-|'id'    |integer|$object_id |        |
-|'user'  |integer|$user_id   |        |
+|'id'    |integer|$object_id |NO      |
+|'user'  |integer|$user_id   |NO      |
 |'client'|string |$agent     |YES     |
 
 ## scrobble
@@ -568,9 +612,9 @@ Search for a song using text info and then record a play if found. This allows o
 
 |Input       |Type   |Description |Optional|
 |------------|-------|------------|-------:|
-|'song'      |string |$song_name  |        |
-|'artist'    |string |$artist_name|        |
-|'album'     |string |$album_name |        |
+|'song'      |string |$song_name  |NO      |
+|'artist'    |string |$artist_name|NO      |
+|'album'     |string |$album_name |NO      |
 |'songmbid'  |string |$song_mbid  |YES     |
 |'artistmbid'|string |$artist_mbid|YES     |
 |'albummbid' |string |$album_mbid |YES     |
@@ -586,9 +630,9 @@ This get an user timeline
 
 |Input     |Type   |Description|Optional|
 |----------|-------|-----------|-------:|
-|'username'|string |           |        |
-|'limit'   |integer|           |        |
-|'since'   |integer|UNIXTIME() |        |
+|'username'|string |           |NO      |
+|'limit'   |integer|           |NO      |
+|'since'   |integer|UNIXTIME() |NO      |
 
 ## friends_timeline
 
@@ -599,8 +643,8 @@ This get current user friends timeline
 
 |Input  |Type   |Description|Optional|
 |-------|-------|-----------|-------:|
-|'limit'|integer|           |        |
-|'since'|integer|UNIXTIME() |        |
+|'limit'|integer|           |NO      |
+|'since'|integer|UNIXTIME() |NO      |
 
 ## catalog_action
 
@@ -611,8 +655,8 @@ Kick off a catalog update or clean for the selected catalog
 
 |Input    |Type   |Description                      |Optional|
 |---------|-------|---------------------------------|-------:|
-|'task'   |string |'add_to_catalog', 'clean_catalog'|        |
-|'catalog'|integer|$catalog_id                      |        |
+|'task'   |string |'add_to_catalog', 'clean_catalog'|NO      |
+|'catalog'|integer|$catalog_id                      |NO      |
 
 ## update_from_tags
 
@@ -623,5 +667,72 @@ Update a single album, artist, song from the tag data
 
 |Input |Type   |Description                    |Optional|
 |------|-------|-------------------------------|-------:|
-|'type'|string |'artist', 'album', 'song'      |        |
-|'id'  |integer|$artist_id, $album_id, $song_id|        |
+|'type'|string |'artist', 'album', 'song'      |NO      |
+|'id'  |integer|$artist_id, $album_id, $song_id|NO      |
+
+## get_art
+
+* MINIMUM_API_VERSION=400001
+
+Get an art image.
+@param array $input
+
+|Input |Type   |Description                                               |Optional|
+|------|-------|----------------------------------------------------------|-------:|
+|'id'  |integer|$object_id                                                |NO      |
+|'type'|string |'song', 'artist', 'album', 'playlist', 'search', 'podcast'|NO      |
+
+## download
+
+* MINIMUM_API_VERSION=400001
+
+Downloads a given media file. set format=raw to download the full file
+@param array $input
+
+|Input   |Type   |Description             |Optional|
+|--------|-------|------------------------|-------:|
+|'id'    |integer|$object_id              |NO      |
+|'type'  |string |'song', 'podcast'       |NO      |
+|'format'|string |'mp3', 'ogg', 'raw', etc|YES     |
+
+## stream
+
+* MINIMUM_API_VERSION=400001
+
+Streams a given media file. Takes the file id in parameter with optional max bit rate, file format, time offset, size and estimate content length option.
+@param array $input
+
+|Input    |Type   |Description                |Optional|
+|---------|-------|---------------------------|-------:|
+|'id'     |integer|$object_id                 |NO      |
+|'type'   |string |'song', 'podcast'          |NO      |
+|'bitrate'|integer|max bitrate for transcoding|YES     |
+|'format' |string |'mp3', 'ogg', 'raw', etc   |YES     |
+|'offset' |integer|time offset in seconds     |YES     |
+|'length' |string |'true', 'false'            |YES     |
+
+## update_artist_info
+
+* MINIMUM_API_VERSION=400001
+
+Update artist information and fetch similar artists from last.fm
+Make sure lastfm_api_key is set in your configuration file
+@param array $input
+
+|Input    |Type   |Description                |Optional|
+|---------|-------|---------------------------|-------:|
+|'id'     |integer|$artist_id                 |NO      |
+
+## update_art
+
+* MINIMUM_API_VERSION=400001
+
+Updates a single album, artist, song running the gather_art process
+Doesn't overwrite existing art by default.
+@param array $input
+
+|Input      |Type   |Description      |Optional|
+|-----------|-------|-----------------|-------:|
+|'id'       |integer|$object_id       |NO      |
+|'type'     |string |'song', 'podcast'|NO      |
+|'overwrite'|boolean|0, 1             |YES     |
