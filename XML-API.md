@@ -105,159 +105,62 @@ All methods must be passed as `action=METHODNAME`. All methods except the `hands
 
 You can also pass it `limit=none` to overcome the `limit` limitation and return **all** the matching elements.
 
+Refer to the [XML-methods](https://github.com/ampache/ampache/wiki/XML-methods) page for further information regarding  each method
+
 ### Non-Data Methods
 
 * handshake
-  * timestamp (Timestamp used in seed of password hash. Required if login/password authentication)
-  * auth (Timestamp . Password SHA hash) OR (API Key)
-  * version (API Version that the application understands)
-  * username (Required if login/password authentication)
 * ping
-  * auth (Session ID is optional) returns version information and extends the session if passed
 * goodbye
-  * auth (Session ID) destroys the session if it exists
 * url_to_song
-  * url (Full Ampache URL from server, translates back into a song XML)
 
 ### Data Methods
 
 * get_indexes
-  * type ('song'|'album'|'artist'|'playlist')
 * artists
-  * filter (Value is Alpha Match for returned results, may be more than one letter/number)
-  * exact (Boolean, if true filter is exact rather then fuzzy)
-  * add (ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results added between two dates)
-  * update (ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results updated between two dates)
-  * include[] (Array specified using GET convention, can contain `albums` or `songs` and will include the corresponding XML nested in the artist XML)
 * artist
-  * filter (UID of Artist, returns artist XML)
-  * include[] (Array specified using GET convention, can contain `albums` or `songs` and will include the corresponding XML nested in the artist XML)
 * artist_songs
-  * filter (UID of Artist, returns song XML)
 * artist_albums
-  * filter (UID of Artist, returns Album XML)
 * albums
-  * filter (Value is Alpha Match for returned results, may be more than one letter/number)
-  * exact (Boolean, if true filter is exact rather then fuzzy)
-  * add (ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results added between two dates)
-  * update (ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results updated between two dates)
-  * include[] (Array specified using GET convention, can contain `songs` and will include the corresponding XML nested in the album XML)
 * album
-  * filter (UID of Album, returns album XML)
-  * include[] (Array specified using GET convention, can contain `songs` and will include the corresponding XML nested in the album XML)
 * album_songs
-  * filter (UID of Album, returns song XML)
 * tags
-  * filter (Value is Alpha Match for returned results, may be more than one letter/number)
-  * exact (Boolean, if true filter is exact rather then fuzzy)
 * tag
-  * filter (UID of tag, returns tag XML)
 * tag_artists
-  * filter (UID of tag, returns artist XML)
 * tag_albums
-  * filter (UID of tag, returns album XML)
 * tag_songs
-  * filter (UID of tag, returns song XML)
 * songs
-  * filter (Value is Alpha Match for returned results, may be more than one letter/number)
-  * add (ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results added between two dates)
-  * update (ISO 8601 Date Format assumed filter method is newer than specified date, however [START]/[END] can be specified to receive only results updated between two dates)
-  * exact (Boolean, if true filter is exact rather then fuzzy)
 * song
-  * filter (UID of Song, returns song XML)
 * playlists
-  * filter (Value is Alpha Match for returned results, may be more than one letter/number)
-  * exact (Boolean, if true filter is exact rather than fuzzy)
 * playlist
-  * filter (UID of playlist, returns playlist XML)
 * playlist_songs
-  * filter (UID of Playlist, returns song XML)
 * playlist_create
-  * name (Playlist name)
-  * type (Playlist type [public|private]. Optional)
 * playlist_edit (MINIMUM_API_VERSION=400001)
-  * name (Playlist name)
-  * type (Playlist type [public|private]. Optional)
-  * filter (UID of Playlist)
 * playlist_delete
-  * filter (UID of playlist)
 * playlist_add_song
-  * filter (UID of playlist)
-  * song (UID of song to add to playlist)
 * playlist_remove_song
-  * filter (UID of playlist)
-  * track (Track number to remove from playlist)
 * search_songs
-  * filter (Value is Alpha Match for Song Title, Artist Name, Album Name, Genre Name returns song XML)
 * videos
-  * filter (Value is Alpha Match for returned results, may be more than one letter/number)
-  * exact (Boolean, if true filter is exact rather then fuzzy)
 * video
-  * filter (UID of video, returns video XML)
 * stats (Changed in 400001 `filter` added)
-  * type [song|album|artist]
-  * filter (Type of stats to retrieve [newest|highest|frequent|recent|flagged|random])
-  * username (Username filter, used for recent|flagged filters. Optional)
 * user
-  * username (Username of the user for who to get details)
 * followers
-  * username (Username of the user for who to get followers list)
 * following
-  * username (Username of the user for who to get following list)
 * toggle_follow
-  * username (Username of the user to follow/unfollow)
 * last_shouts
-  * username (Username of the user for who to get latest shouts. Optional)
 * rate
-  * type (library item type, album|artist|song|video)
-  * id (library item id)
-  * rating (rating between 0-5)
 * flag (MINIMUM_API_VERSION=400001)
-  * type (library item type, album|artist|song|video)
-  * id (library item id)
-  * flag (bool 1|0 to flag/unflag)
 * record_play (MINIMUM_API_VERSION=400001)
-  * id (song id)
-  * user (user id)
-  * client (api client string) //optional
 * scrobble (MINIMUM_API_VERSION=400001)
-  * song (Song Name)
-  * artist (Artist Name)
-  * album (Album Name)
-  * song_mbid (Song MBID) //optional
-  * artist_mbid (Artist MBID) //optional
-  * album_mbid (Album MBID) //optional
-  * date (Epoch/Unix time) //optional
 * catalog_action (MINIMUM_API_VERSION=400001)
-  * task ('add_to_catalog'|'clean_catalog')
-  * catalog (catalog id number)
 * timeline
-  * username (Username of the user for whom to get the timeline)
 * friends_timeline
-  * limit (int)
-  * since (UNIXTIME)
 * update_from_tags
-  * type ('artist'|'album'|'song')
-  * id   ($artist_id, $album_id, $song_id)
 
 ### Control Methods
 
 * localplay
-  * command
-    * next (Advance to Next Localplay Item)
-    * prev (Return to Previous Localplay Item)
-    * stop (Stop Localplay Instance)
-    * play (Play Localplay Instance)
 * democratic
-  * method
-    * vote
-      * oid (Unique ID of the element you want to vote on)
-      * type (Type of object, only song is currently accepted so this is optional)
-    * devote
-      * oid (Unique ID of the element you want to vote on)
-      * type (Type of object, only song is currently accepted so this is optional)
-    * playlist (Returns an array of song items with an additional \<vote>[VOTE COUNT]\</vote> element)
-    * play (Returns the URL for playing democratic play)
 
 ## Request URL Examples
 
