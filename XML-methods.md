@@ -19,6 +19,8 @@ This is a play on the browse function, it's different as we expose the filters i
 |'filter'|string                    |           |NO      |
 |'value' |int, string, boolean, null|           |NO      |
 
+## Non-Data Methods
+
 ## handshake
 
 * MINIMUM_API_VERSION=380001
@@ -30,10 +32,21 @@ This is the function that handles verifying a new handshake Takes a timestamp, a
 
 |Input      |Type   |Description|Optional|
 |-----------|-------|-----------|-------:|
-|'user'     |string |$username  |NO      |
-|'auth'     |string |$passphrase|NO      |
-|'timestamp'|integer|UNIXTIME() |NO      |
-|'version'  |string |$version   |NO      |
+|'auth'     |string |$passphrase (Timestamp . Password SHA hash) OR (API Key)|NO      |
+|'user'     |string |$username (Required if login/password authentication)|YES     |
+|'timestamp'|integer|UNIXTIME() (Timestamp used in seed of password hash. Required if login/password authentication)|YES     |
+|'version'  |string |$version   (API Version that the application understands)|YES     |
+
+## ping
+
+* MINIMUM_API_VERSION=380001
+
+This can be called without being authenticated, it is useful for determining if what the status of the server is, and what version it is running/compatible with
+@param array $input
+
+|Input |Type  |Description|Optional|
+|------|------|-----------|-------:|
+|'auth'|string|(Session ID) destroys the session if it exists|NO      |
 
 ## goodbye
 
@@ -45,18 +58,20 @@ Destroy a session using the auth parameter.
 
 |Input |Type  |Description|Optional|
 |------|------|-----------|-------:|
-|'auth'|string|           |NO      |
+|'auth'|string|(Session ID) returns version information and extends the session if passed|YES     |
 
-## ping
+## url_to_song
 
 * MINIMUM_API_VERSION=380001
 
-This can be called without being authenticated, it is useful for determining if what the status of the server is, and what version it is running/compatible with
+This takes a url and returns the song object in question
 @param array $input
 
-|Input |Type  |Description|Optional|
-|------|------|-----------|-------:|
-|'auth'|string|           |NO      |
+|Input|Type|Description|Optional|
+|-----|----|-----------|-------:|
+|'url'|    |Full Ampache URL from server, translates back into a song XML|NO      |
+
+## Data Methods
 
 ## get_indexes
 
@@ -75,6 +90,13 @@ This takes a collection of inputs and returns ID + name for the object type
 |'offset'|integer|                                     |YES     |
 |'limit' |integer|                                     |YES     |
 
+## advanced_search
+
+* MINIMUM_API_VERSION=380001
+
+Perform an advanced search given passed rules
+@param array $input
+
 ## artists
 
 * MINIMUM_API_VERSION=380001
@@ -84,12 +106,13 @@ This takes a collection of inputs and returns artist objects. This function is d
 
 |Input    |Type|Description|Optional|
 |---------|----|-----------|-------:|
-|'filter' |    |           |NO      |
-|'add'    |    |           |NO      |
-|'update' |    |           |NO      |
+|'filter' |    |Value is Alpha Match for returned results, may be more than one letter/number|NO      |
+|'exact'  |boolean|if true filter is exact rather then fuzzy|NO      |
+|'add'    |    |ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results added between two dates|NO      |
+|'update' |    |ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results updated between two dates|NO      |
 |'offset' |    |           |NO      |
 |'limit'  |    |           |NO      |
-|'include'|    |           |NO      |
+|'include'|array|Array specified using GET convention, can contain `albums` or `songs` and will include the corresponding XML nested in the artist XML|NO      |
 
 ## artist
 
@@ -100,8 +123,8 @@ This returns a single artist based on the UID of said artist
 
 |Input    |Type|Description|Optional|
 |---------|----|-----------|-------:|
-|'filter' |    |           |NO      |
-|'include'|    |           |NO      |
+|'filter' |    |UID of Artist, returns artist XML|NO      |
+|'include'|array|Array specified using GET convention, can contain `albums` or `songs` and will include the corresponding XML nested in the artist XML|NO      |
 
 ## artist_albums
 
@@ -112,9 +135,9 @@ This returns the albums of an artist
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |           |NO      |
-|'offset'|    |           |NO      |
-|'limit' |    |           |NO      |
+|'filter'|    |UID of Artist, returns Album XML|NO      |
+|'offset'|    |           |YES     |
+|'limit' |    |           |YES     |
 
 ## artist_songs
 
@@ -125,9 +148,9 @@ This returns the songs of the specified artist
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |           |NO      |
-|'offset'|    |           |NO      |
-|'limit' |    |           |NO      |
+|'filter'|    |UID of Artist, returns Album XML|NO      |
+|'offset'|    |           |YES     |
+|'limit' |    |           |YES     |
 
 ## albums
 
@@ -138,13 +161,13 @@ This returns albums based on the provided search filters
 
 |Input    |Type|Description|Optional|
 |---------|----|-----------|-------:|
-|'exact'  |    |           |NO      |
-|'add'    |    |           |NO      |
-|'update' |    |           |NO      |
-|'filter' |    |           |NO      |
+|'filter' |string|Value is Alpha Match for returned results, may be more than one letter/number|NO      |
+|'exact'  |boolean|if true filter is exact rather then fuzzy|NO      |
+|'add'    |    |ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results added between two dates|NO      |
+|'update' |    |ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results updated between two dates|NO      |
 |'offset' |    |           |NO      |
 |'limit'  |    |           |NO      |
-|'include'|    |           |NO      |
+|'include'|array|Array specified using GET convention, can contain `songs` and will include the corresponding XML nested in the album XML|NO      |
 
 ## album
 
@@ -155,8 +178,8 @@ This returns a single album based on the UID provided
 
 |Input    |Type|Description|Optional|
 |---------|----|-----------|-------:|
-|'filter' |    |           |NO      |
-|'include'|    |           |NO      |
+|'filter' |    |UID of Album, returns album XML|NO      |
+|'include'|array|Array specified using GET convention, can contain `songs` and will include the corresponding XML nested in the album XML|NO      |
 
 ## album_songs
 
@@ -167,9 +190,9 @@ This returns the songs of a specified album
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |           |NO      |
-|'offset'|    |           |NO      |
-|'limit' |    |           |NO      |
+|'filter'|    |UID of Album, returns song XML|NO      |
+|'offset'|    |           |YES     |
+|'limit' |    |           |YES     |
 
 ## tags
 
@@ -180,10 +203,10 @@ This returns the tags (Genres) based on the specified filter
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'exact' |    |           |NO      |
-|'filter'|    |           |NO      |
-|'offset'|    |           |NO      |
-|'limit' |    |           |NO      |
+|'filter'|    |Value is Alpha Match for returned results, may be more than one letter/number|NO      |
+|'exact' |boolean|if true filter is exact rather then fuzzy|NO      |
+|'offset'|    |           |YES     |
+|'limit' |    |           |YES     |
 
 ## tag
 
@@ -194,7 +217,7 @@ This returns a single tag based on UID
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |           |NO      |
+|'filter'|    |UID of tag, returns tag XML|NO      |
 
 ## tag_artists
 
@@ -205,9 +228,9 @@ This returns the artists associated with the tag in question as defined by the U
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |           |NO      |
-|'offset'|    |           |NO      |
-|'limit' |    |           |NO      |
+|'filter'|    |UID of tag, returns artist XML|NO      |
+|'offset'|    |           |YES     |
+|'limit' |    |           |YES     |
 
 ## tag_albums
 
@@ -218,9 +241,9 @@ This returns the albums associated with the tag in question
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |           |NO      |
-|'offset'|    |           |NO      |
-|'limit' |    |           |NO      |
+|'filter'|    |UID of tag, returns album XML|NO      |
+|'offset'|    |           |YES     |
+|'limit' |    |           |YES     |
 
 ## tag_songs
 
@@ -231,9 +254,9 @@ returns the songs for this tag
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |           |NO      |
-|'offset'|    |           |NO      |
-|'limit' |    |           |NO      |
+|'filter'|    |UID of tag, returns song XML|NO      |
+|'offset'|    |           |YES     |
+|'limit' |    |           |YES     |
 
 ## songs
 
@@ -244,12 +267,12 @@ Returns songs based on the specified filter
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'exact' |    |           |NO      |
-|'add'   |    |           |NO      |
-|'update'|    |           |NO      |
-|'filter'|    |           |NO      |
-|'offset'|    |           |NO      |
-|'limit' |    |           |NO      |
+|'filter'|    |Value is Alpha Match for returned results, may be more than one letter/number|NO      |
+|'add'   |    |ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results added between two dates|NO      |
+|'update'|    |ISO 8601 Date Format assumed filter method is newer than specified date, however [START]/[END] can be specified to receive only results updated between two dates|NO      |
+|'exact' |boolean|if true filter is exact rather then fuzzy|NO      |
+|'offset'|    |           |YES     |
+|'limit' |    |           |YES     |
 
 ## song
 
@@ -260,18 +283,7 @@ returns a single song
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |           |NO      |
-
-## url_to_song
-
-* MINIMUM_API_VERSION=380001
-
-This takes a url and returns the song object in question
-@param array $input
-
-|Input|Type|Description|Optional|
-|-----|----|-----------|-------:|
-|'url'|    |           |NO      |
+|'filter'|    |UID of Song, returns song XML|NO      |
 
 ## playlists
 
@@ -282,12 +294,12 @@ This returns playlists based on the specified filter
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'exact' |    |           |NO      |
+|'filter'|    |Value is Alpha Match for returned results, may be more than one letter/number|NO      |
+|'exact' |boolean|if true filter is exact rather then fuzzy|NO      |
 |'add'   |    |           |NO      |
 |'update'|    |           |NO      |
-|'filter'|    |           |NO      |
-|'offset'|    |           |NO      |
-|'limit' |    |           |NO      |
+|'offset'|    |           |YES     |
+|'limit' |    |           |YES     |
 
 ## playlist
 
@@ -298,7 +310,7 @@ This returns a single playlist
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |           |NO      |
+|'filter'|    |UID of playlist, returns playlist XML|NO      |
 
 ## playlist_songs
 
@@ -309,9 +321,9 @@ This returns the songs for a playlist
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |           |NO      |
-|'offset'|    |           |NO      |
-|'limit' |    |           |NO      |
+|'filter'|    |UID of Playlist, returns song XML|NO      |
+|'offset'|    |           |YES     |
+|'limit' |    |           |YES     |
 
 ## playlist_create
 
@@ -322,8 +334,8 @@ This create a new playlist and return it
 
 |Input |Type|Description|Optional|
 |------|----|-----------|-------:|
-|'name'|    |           |NO      |
-|'type'|    |           |NO      |
+|'name'|    |Playlist name|NO      |
+|'type'|    |Playlist type 'public', 'private'|YES     |
 
 ## playlist_edit
 
@@ -334,9 +346,9 @@ This modifies name and type of a playlist
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'name'  |    |           |NO      |
-|'type'  |    |           |NO      |
-|'filter'|    |           |NO      |
+|'name'|    |Playlist name|NO      |
+|'type'|    |Playlist type 'public', 'private'|YES     |
+|'filter'|    |UID of Playlist|NO      |
 
 ## playlist_delete
 
@@ -347,7 +359,7 @@ This deletes a playlist
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |           |NO      |
+|'filter'|    |UID of Playlist|NO      |
 
 ## playlist_add_song
 
@@ -358,8 +370,8 @@ This adds a song to a playlist
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'song'  |    |           |NO      |
-|'filter'|    |           |NO      |
+|'song'  |    |UID of song to add to playlist|NO      |
+|'filter'|    |UID of Playlist|NO      |
 
 ## playlist_remove_song
 
@@ -372,8 +384,8 @@ Previous versions required 'track' instead of 'song'.
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'song'  |    |           |NO      |
-|'filter'|    |           |NO      |
+|'song'  |    |Track number to remove from playlist|NO      |
+|'filter'|    |UID of Playlist|NO      |
 
 ## search_songs
 
@@ -384,16 +396,9 @@ This searches the songs and returns... songs
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |           |NO      |
-|'offset'|    |           |NO      |
-|'limit' |    |           |NO      |
-
-## advanced_search
-
-* MINIMUM_API_VERSION=380001
-
-Perform an advanced search given passed rules
-@param array $input
+|'filter'|    |Value is Alpha Match for Song Title, Artist Name, Album Name, Genre Name returns song XML|NO      |
+|'offset'|    |           |YES     |
+|'limit' |    |           |YES     |
 
 ## videos
 
@@ -404,10 +409,10 @@ This returns video objects!
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'exact' |    |           |NO      |
-|'filter'|    |           |NO      |
-|'offset'|    |           |NO      |
-|'limit' |    |           |NO      |
+|'filter'|    |Value is Alpha Match for returned results, may be more than one letter/number|NO      |
+|'exact' |boolean|if true filter is exact rather then fuzzy|NO      |
+|'offset'|    |           |YES     |
+|'limit' |    |           |YES     |
 
 ## video
 
@@ -418,31 +423,7 @@ This returns a single video
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |           |NO      |
-
-## localplay
-
-* MINIMUM_API_VERSION=380001
-
-This is for controlling localplay
-@param array $input
-
-|Input    |Type|Description|Optional|
-|---------|----|-----------|-------:|
-|'command'|    |           |NO      |
-
-## democratic
-
-* MINIMUM_API_VERSION=380001
-
-This is for controlling democratic play
-@param array $input
-
-|Input   |Type|Description|Optional|
-|--------|----|-----------|-------:|
-|'method'|    |           |NO      |
-|'action'|    |           |NO      |
-|'oid'   |    |           |NO      |
+|'filter'|    |UID of video, returns video XML|NO      |
 
 ## stats
 
@@ -450,6 +431,7 @@ This is for controlling democratic play
 * CHANGED_IN_API_VERSION=400001
 
 This gets library stats for different object types. When filter is null get some random items instead
+(Changed in 400001 `filter` added)
 @param array $input
 
 |Input     |Type   |Description                                               |Optional|
@@ -470,7 +452,7 @@ This get an user public information
 
 |Input     |Type|Description|Optional|
 |----------|----|-----------|-------:|
-|'username'|    |           |NO      |
+|'username'|    |Username of the user for who to get details|NO      |
 
 ## user_create
 
@@ -525,7 +507,7 @@ This get an user followers
 
 |Input     |Type|Description|Optional|
 |----------|----|-----------|-------:|
-|'username'|    |           |NO      |
+|'username'|    |Username of the user for who to get followers list|NO      |
 
 ## following
 
@@ -536,7 +518,7 @@ This get the user list followed by an user
 
 |Input     |Type|Description|Optional|
 |----------|----|-----------|-------:|
-|'username'|    |           |NO      |
+|'username'|    |(Username of the user for who to get following list|NO      |
 
 ## toggle_follow
 
@@ -547,7 +529,7 @@ This follow/unfollow an user
 
 |Input     |Type|Description|Optional|
 |----------|----|-----------|-------:|
-|'username'|    |           |NO      |
+|'username'|    |Username of the user to follow/unfollow|NO      |
 
 ## last_shouts
 
@@ -558,8 +540,8 @@ This get the latest posted shouts
 
 |Input     |Type|Description|Optional|
 |----------|----|-----------|-------:|
-|'username'|    |           |NO      |
-|'limit'   |    |           |NO      |
+|'username'|    |Username of the user for who to get latest shouts|YES     |
+|'limit'   |    |           |YES     |
 
 ## rate
 
@@ -570,9 +552,9 @@ This rates a library item
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'type'  |    |           |NO      |
-|'id'    |    |           |NO      |
-|'rating'|    |           |NO      |
+|'type'  |    |library item type, album, artist, song, video|NO      |
+|'id'    |    |library item id|NO      |
+|'rating'|    |rating between 0-5|NO      |
 
 ## flag
 
@@ -586,7 +568,7 @@ This flags a library item as a favorite
 
 |Input |Type   |Description               |Optional|
 |------|-------|--------------------------|-------:|
-|'type'|string |'song', 'album', 'artist' |NO      |
+|'type'|string |'song', 'album', 'artist', 'video' |NO      |
 |'id'  |integer|$object_id                |NO      |
 |'flag'|bool   |0, 1                      |NO      |
 
@@ -621,31 +603,6 @@ Search for a song using text info and then record a play if found. This allows o
 |'date'      |integer|UNIXTIME()  |YES     |
 |'client'    |string |$agent      |YES     |
 
-## timeline
-
-* MINIMUM_API_VERSION=380001
-
-This get an user timeline
-@param array $input
-
-|Input     |Type   |Description|Optional|
-|----------|-------|-----------|-------:|
-|'username'|string |           |NO      |
-|'limit'   |integer|           |NO      |
-|'since'   |integer|UNIXTIME() |NO      |
-
-## friends_timeline
-
-* MINIMUM_API_VERSION=380001
-
-This get current user friends timeline
-@param array $input
-
-|Input  |Type   |Description|Optional|
-|-------|-------|-----------|-------:|
-|'limit'|integer|           |NO      |
-|'since'|integer|UNIXTIME() |NO      |
-
 ## catalog_action
 
 * MINIMUM_API_VERSION=400001
@@ -657,6 +614,31 @@ Kick off a catalog update or clean for the selected catalog
 |---------|-------|---------------------------------|-------:|
 |'task'   |string |'add_to_catalog', 'clean_catalog'|NO      |
 |'catalog'|integer|$catalog_id                      |NO      |
+
+## timeline
+
+* MINIMUM_API_VERSION=380001
+
+This get an user timeline
+@param array $input
+
+|Input     |Type   |Description|Optional|
+|----------|-------|-----------|-------:|
+|'username'|string |Username of the user for whom to get the timeline|NO      |
+|'limit'   |integer|           |YES     |
+|'since'   |integer|UNIXTIME() |NO      |
+
+## friends_timeline
+
+* MINIMUM_API_VERSION=380001
+
+This get current user friends timeline
+@param array $input
+
+|Input  |Type   |Description|Optional|
+|-------|-------|-----------|-------:|
+|'limit'|integer|           |YES     |
+|'since'|integer|UNIXTIME() |NO      |
 
 ## update_from_tags
 
@@ -670,17 +652,31 @@ Update a single album, artist, song from the tag data
 |'type'|string |'artist', 'album', 'song'      |NO      |
 |'id'  |integer|$artist_id, $album_id, $song_id|NO      |
 
-## get_art
+## update_artist_info
 
 * MINIMUM_API_VERSION=400001
 
-Get an art image.
+Update artist information and fetch similar artists from last.fm
+Make sure lastfm_api_key is set in your configuration file
 @param array $input
 
-|Input |Type   |Description                                               |Optional|
-|------|-------|----------------------------------------------------------|-------:|
-|'id'  |integer|$object_id                                                |NO      |
-|'type'|string |'song', 'artist', 'album', 'playlist', 'search', 'podcast'|NO      |
+|Input    |Type   |Description                |Optional|
+|---------|-------|---------------------------|-------:|
+|'id'     |integer|$artist_id                 |NO      |
+
+## update_art
+
+* MINIMUM_API_VERSION=400001
+
+Updates a single album, artist, song running the gather_art process
+Doesn't overwrite existing art by default.
+@param array $input
+
+|Input      |Type   |Description      |Optional|
+|-----------|-------|-----------------|-------:|
+|'id'       |integer|$object_id       |NO      |
+|'type'     |string |'song', 'podcast'|NO      |
+|'overwrite'|boolean|0, 1             |YES     |
 
 ## download
 
@@ -711,28 +707,51 @@ Streams a given media file. Takes the file id in parameter with optional max bit
 |'offset' |integer|time offset in seconds     |YES     |
 |'length' |string |'true', 'false'            |YES     |
 
-## update_artist_info
+## get_art
 
 * MINIMUM_API_VERSION=400001
 
-Update artist information and fetch similar artists from last.fm
-Make sure lastfm_api_key is set in your configuration file
+Get an art image.
 @param array $input
 
-|Input    |Type   |Description                |Optional|
-|---------|-------|---------------------------|-------:|
-|'id'     |integer|$artist_id                 |NO      |
+|Input |Type   |Description                                               |Optional|
+|------|-------|----------------------------------------------------------|-------:|
+|'id'  |integer|$object_id                                                |NO      |
+|'type'|string |'song', 'artist', 'album', 'playlist', 'search', 'podcast'|NO      |
 
-## update_art
+## Control Methods
 
-* MINIMUM_API_VERSION=400001
+## localplay
 
-Updates a single album, artist, song running the gather_art process
-Doesn't overwrite existing art by default.
+* MINIMUM_API_VERSION=380001
+
+This is for controlling localplay
 @param array $input
 
-|Input      |Type   |Description      |Optional|
-|-----------|-------|-----------------|-------:|
-|'id'       |integer|$object_id       |NO      |
-|'type'     |string |'song', 'podcast'|NO      |
-|'overwrite'|boolean|0, 1             |YES     |
+|Input    |Type|Description|Optional|
+|---------|----|-----------|-------:|
+|'command'|    |'next', 'prev', 'stop', 'play'|NO      |
+
+## democratic
+
+* MINIMUM_API_VERSION=380001
+
+This is for controlling democratic play
+@param array $input
+
+* ACTION
+  * method
+    * vote
+      * oid (Unique ID of the element you want to vote on)
+      * type (Type of object, only song is currently accepted so this is optional)
+    * devote
+      * oid (Unique ID of the element you want to vote on)
+      * type (Type of object, only song is currently accepted so this is optional)
+    * playlist (Returns an array of song items with an additional \<vote>[VOTE COUNT]\</vote> element)
+    * play (Returns the URL for playing democratic play)
+
+|Input   |Type|Description|Optional|
+|--------|----|-----------|-------:|
+|'oid'   |    |           |NO      |
+|'method'|    |           |NO      |
+|'action'|    |           |NO      |
