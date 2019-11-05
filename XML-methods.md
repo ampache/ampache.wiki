@@ -150,15 +150,15 @@ Select the type of search based on the type of data you are searching for. (song
 
 Select your operator (integer only!) based on the type or your selected search
 
-|rule_1_operator|Text               |Numeric                    |Date     |Boolean |Boolean Numeric|Boolean Subsearch|Days               |
-|:-------------:|-------------------|---------------------------|---------|--------|---------------|-----------------|-------------------|
-|0              |contains           |is greater than or equal to|before   |is true |is             |is               |before (x) days ago|
-|1              |does not contain   |is less than or equal to   |after    |is false|is not         |is not           |after (x) days ago |
-|2              |starts with        |is                         |         |        |               |                 |                   |
-|3              |ends with          |is not                     |         |        |               |                 |                   |
-|4              |is                 |is greater than            |         |        |               |                 |                   |
-|5              |sounds like        |is less than               |         |        |               |                 |                   |
-|6              |does not sound like|                           |         |        |               |                 |                   |
+|rule_1_operator|Text               |Numeric                    |Date     |Boolean |Boolean Numeric/Subsearch|Days               |
+|:-------------:|-------------------|---------------------------|---------|--------|-------------------------|-------------------|
+|0              |contains           |is greater than or equal to|before   |is true |is                       |before (x) days ago|
+|1              |does not contain   |is less than or equal to   |after    |is false|is not                   |after (x) days ago |
+|2              |starts with        |is                         |         |        |                         |                   |
+|3              |ends with          |is not                     |         |        |                         |                   |
+|4              |is                 |is greater than            |         |        |                         |                   |
+|5              |sounds like        |is less than               |         |        |                         |                   |
+|6              |does not sound like|                           |         |        |                         |                   |
 
 Send the correct input based on the type of search.
 
