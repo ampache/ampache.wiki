@@ -94,8 +94,90 @@ This takes a collection of inputs and returns ID + name for the object type
 
 * MINIMUM_API_VERSION=380001
 
-Perform an advanced search given passed rules
+Perform an advanced search given passed rules. This works in a similar way to the web/UI search pages.
+You can pass multiple rules as well as joins to create in depth search results
+
+Rules must be sent in groups of 3 using an int (starting from 1) to designate which rules are combined.
+Use operator ('and'|'or') to choose whether to join or separate each rule when searching.
+
+* Rule arrays must contain the following:
+  * rule name (e.g. rule_1, rule_2)
+  * rule operator (e.g. rule_1_operator, rule_2_operator)
+  * rule input (e.g. rule_1_input, rule_2_input)
+
+Select the type of search based on the type of data you are searching for. (songs, playlists, etc)
+
+|rule_1        |Title                |Type             |Valid Items          |Description                           |
+|--------------|---------------------|-----------------|:-------------------:|--------------------------------------|
+|anywhere      |Any searchable text  |text             |song                 |                                      |
+|title         |Title                |text             |song,album           |                                      |
+|favorite      |Favorites            |text             |song                 |                                      |
+|name          |Name                 |text             |artist,playlist,label|                                      |
+|playlist_name |Playlist Name        |text             |song                 |                                      |
+|album         |Album                |text             |song                 |                                      |
+|artist        |Artist               |text             |song,album           |                                      |
+|composer      |Composer             |text             |song                 |                                      |
+|comment       |Comment              |text             |song                 |                                      |
+|label         |Label                |text             |song                 |                                      |
+|tag           |Tag                  |text             |song,artist          |Tag/Genre                             |
+|album_tag     |Album tag            |text             |song                 |Album Tag/Genre                       |
+|filename      |Filename             |text             |song,video           |File path                             |
+|placeformed   |Place                |text             |artist               |                                      |
+|username      |Username             |text             |user                 |                                      |
+|year          |Year                 |numeric          |song,album           |                                      |
+|time          |Length (in minutes)  |numeric          |song                 |                                      |
+|rating        |Rating (Average)     |numeric          |song,album,artist    |                                      |
+|myrating      |My Rating            |numeric          |song,album,artist    |                                      |
+|artistrating  |My Rating (Artist)   |numeric          |song                 |                                      |
+|albumrating   |My Rating (Album)    |numeric          |song                 |                                      |
+|played_times  |# Played             |numeric          |song                 |Number of times object has been played|
+|bitrate       |Bitrate              |numeric          |song                 |File Bitrate                          |
+|image height  |Image Height         |numeric          |album                |                                      |
+|image width   |Image Width          |numeric          |album                |                                      |
+|yearformed    |Year                 |numeric          |artist               |                                      |
+|played        |Played               |boolean          |song                 |                                      |
+|myplayed      |Played by Me         |boolean          |song                 |                                      |
+|myplayedartist|Played by Me (Artist)|boolean          |song                 |                                      |
+|myplayedalbum |Played by Me (Album) |boolean          |song                 |                                      |
+|last_play     |My Last Play         |days             |song,album,artist    |Days since the song was played        |
+|added         |Added                |date             |song                 |                                      |
+|updated       |Updated              |date             |song                 |                                      |
+|catalog       |Catalog              |boolean_numeric  |song,album           |                                      |
+|playlist      |Playlist             |boolean_numeric  |song                 |                                      |
+|licensing     |Music License        |boolean_numeric  |song                 |                                      |
+|smartplaylist |Smart Playlist       |boolean_subsearch|song                 |                                      |
+|metadata      |Metadata             |multiple         |song                 |                                      |
+
+Select your operator (integer only!) based on the type or your selected search
+
+|rule_1_operator|Text               |Numeric                    |Date     |Boolean |Boolean Numeric|Boolean Subsearch|Days               |
+|:-------------:|-------------------|---------------------------|---------|--------|---------------|-----------------|-------------------|
+|0              |contains           |is greater than or equal to|before   |is true |is             |is               |before (x) days ago|
+|1              |does not contain   |is less than or equal to   |after    |is false|is not         |is not           |after (x) days ago |
+|2              |starts with        |is                         |         |        |               |                 |                   |
+|3              |ends with          |is not                     |         |        |               |                 |                   |
+|4              |is                 |is greater than            |         |        |               |                 |                   |
+|5              |sounds like        |is less than               |         |        |               |                 |                   |
+|6              |does not sound like|                           |         |        |               |                 |                   |
+
+Send the correct input based on the type of search.
+
+|rule_1_input|
+|------------|
+|text        |
+|integer     |
+|boolean     |
+
 @param array $input
+
+    INPUTS
+    * ampache_url = (string)
+    * ampache_api = (string)
+    * operator = (string) 'and'|'or' (whether to match one rule or all)
+    * rules = (array) = [[rule_1,rule_1_operator,rule_1_input], [rule_2,rule_2_operator,rule_2_input], [etc]]
+    * type = (string) 'song', 'album', 'artist', 'playlist', 'label', 'user', 'video'
+    * offset = (integer)
+    * limit' = (integer)
 
 ## artists
 
@@ -110,8 +192,8 @@ This takes a collection of inputs and returns artist objects. This function is d
 |'exact'  |boolean|if true filter is exact rather then fuzzy|NO      |
 |'add'    |    |ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results added between two dates|NO      |
 |'update' |    |ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results updated between two dates|NO      |
-|'offset' |    |           |NO      |
-|'limit'  |    |           |NO      |
+|'offset' |    |           |YES     |
+|'limit'  |    |           |YES     |
 |'include'|array|Array specified using GET convention, can contain `albums` or `songs` and will include the corresponding XML nested in the artist XML|NO      |
 
 ## artist
@@ -165,8 +247,8 @@ This returns albums based on the provided search filters
 |'exact'  |boolean|if true filter is exact rather then fuzzy|NO      |
 |'add'    |    |ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results added between two dates|NO      |
 |'update' |    |ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results updated between two dates|NO      |
-|'offset' |    |           |NO      |
-|'limit'  |    |           |NO      |
+|'offset' |    |           |YES     |
+|'limit'  |    |           |YES     |
 |'include'|array|Array specified using GET convention, can contain `songs` and will include the corresponding XML nested in the album XML|NO      |
 
 ## album
@@ -438,10 +520,10 @@ This gets library stats for different object types. When filter is null get some
 |----------|-------|----------------------------------------------------------|-------:|
 |'type'    |string |'song', 'album', 'artist'                                 |NO      |
 |'filter'  |string |'newest', 'highest', 'frequent', 'recent', 'flagged', null|NO      |
-|'offset'  |integer|                                                          |YES     |
-|'limit'   |integer|                                                          |YES     |
 |'user_id' |integer|                                                          |YES     |
 |'username'|string |                                                          |YES     |
+|'offset'  |integer|                                                          |YES     |
+|'limit'   |integer|                                                          |YES     |
 
 ## user
 
