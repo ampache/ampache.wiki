@@ -549,6 +549,7 @@ Create a new user. (Requires the username, password and email.)
 |'password'  |string |hash('sha256', $password))|NO      |
 |'email'     |integer|                          |NO      |
 |'fullname'  |integer|                          |YES     |
+|'disable'   |boolean|0, 1                      |YES     |
 
 ## user_update
 
@@ -566,7 +567,7 @@ Update an existing user.
 |'website'   |integer|                          |YES     |
 |'state'     |string |                          |YES     |
 |'city'      |string |                          |YES     |
-|'disable'   |string |'true', 'false'           |YES     |
+|'disable'   |boolean|0, 1                      |YES     |
 |'maxbitrate'|string |                          |YES     |
 
 ## user_delete
@@ -787,7 +788,7 @@ Streams a given media file. Takes the file id in parameter with optional max bit
 |'bitrate'|integer|max bitrate for transcoding|YES     |
 |'format' |string |'mp3', 'ogg', 'raw', etc   |YES     |
 |'offset' |integer|time offset in seconds     |YES     |
-|'length' |string |'true', 'false'            |YES     |
+|'length' |boolean|0, 1                       |YES     |
 
 ## get_art
 
