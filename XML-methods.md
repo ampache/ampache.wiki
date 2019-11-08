@@ -86,8 +86,8 @@ This takes a collection of inputs and returns ID + name for the object type
 |--------|-------|-------------------------------------|-------:|
 |'type'  |string |'song', 'album', 'artist', 'playlist'|NO      |
 |'filter'|string |                                     |YES     |
-|'add'   |       |                                     |NO      |
-|'update'|       |                                     |NO      |
+|'add'    |set_filter|ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results added between two dates|YES     |
+|'update' |set_filter|ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results updated between two dates|YES     |
 |'offset'|integer|                                     |YES     |
 |'limit' |integer|                                     |YES     |
 
@@ -191,8 +191,8 @@ This takes a collection of inputs and returns artist objects. This function is d
 |---------|----|-----------|-------:|
 |'filter' |    |Value is Alpha Match for returned results, may be more than one letter/number|NO      |
 |'exact'  |boolean|if true filter is exact rather then fuzzy|NO      |
-|'add'    |    |ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results added between two dates|NO      |
-|'update' |    |ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results updated between two dates|NO      |
+|'add'    |set_filter|ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results added between two dates|YES     |
+|'update' |set_filter|ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results updated between two dates|YES     |
 |'offset' |    |           |YES     |
 |'limit'  |    |           |YES     |
 |'include'|array|Array specified using GET convention, can contain `albums` or `songs` and will include the corresponding XML nested in the artist XML|NO      |
@@ -246,8 +246,8 @@ This returns albums based on the provided search filters
 |---------|----|-----------|-------:|
 |'filter' |string|Value is Alpha Match for returned results, may be more than one letter/number|NO      |
 |'exact'  |boolean|if true filter is exact rather then fuzzy|NO      |
-|'add'    |    |ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results added between two dates|NO      |
-|'update' |    |ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results updated between two dates|NO      |
+|'add'    |set_filter|ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results added between two dates|YES     |
+|'update' |set_filter|ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results updated between two dates|YES     |
 |'offset' |    |           |YES     |
 |'limit'  |    |           |YES     |
 |'include'|array|Array specified using GET convention, can contain `songs` and will include the corresponding XML nested in the album XML|NO      |
@@ -351,8 +351,8 @@ Returns songs based on the specified filter
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
 |'filter'|    |Value is Alpha Match for returned results, may be more than one letter/number|NO      |
-|'add'   |    |ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results added between two dates|NO      |
-|'update'|    |ISO 8601 Date Format assumed filter method is newer than specified date, however [START]/[END] can be specified to receive only results updated between two dates|NO      |
+|'add'    |set_filter|ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results added between two dates|YES     |
+|'update' |set_filter|ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results updated between two dates|YES     |
 |'exact' |boolean|if true filter is exact rather then fuzzy|NO      |
 |'offset'|    |           |YES     |
 |'limit' |    |           |YES     |
@@ -379,8 +379,8 @@ This returns playlists based on the specified filter
 |--------|----|-----------|-------:|
 |'filter'|    |Value is Alpha Match for returned results, may be more than one letter/number|NO      |
 |'exact' |boolean|if true filter is exact rather then fuzzy|NO      |
-|'add'   |    |           |NO      |
-|'update'|    |           |NO      |
+|'add'    |set_filter|ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results added between two dates|YES     |
+|'update' |set_filter|ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results updated between two dates|YES     |
 |'offset'|    |           |YES     |
 |'limit' |    |           |YES     |
 
