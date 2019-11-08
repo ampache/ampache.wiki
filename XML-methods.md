@@ -20,6 +20,22 @@ This is a play on the browse function, it's different as we expose the filters i
 |'filter'|string                    |           |NO      |
 |'value' |int, string, boolean, null|           |NO      |
 
+## check_parameter
+
+* MINIMUM_API_VERSION=400001
+
+This function checks the $input actually has the parameter. Parameters must be an array of required elements as a string
+
+@param array $input
+@param string[] $parameters
+@return boolean
+
+|Input   |Type    |Description|Optional|
+|--------|--------|-----------|-------:|
+|'input' |array   |input from the api           |NO      |
+|'parameters' |string[]|array of parameters to check           |NO      |
+
+
 ## Non-Data Methods
 
 ## handshake
@@ -47,7 +63,7 @@ This can be called without being authenticated, it is useful for determining if 
 
 |Input |Type  |Description|Optional|
 |------|------|-----------|-------:|
-|'auth'|string|(Session ID) destroys the session if it exists|NO      |
+|'auth'|string|(Session ID) destroys the session if it exists|YES      |
 
 ## goodbye
 
@@ -59,7 +75,7 @@ Destroy a session using the auth parameter.
 
 |Input |Type  |Description|Optional|
 |------|------|-----------|-------:|
-|'auth'|string|(Session ID) returns version information and extends the session if passed|YES     |
+|'auth'|string|(Session ID) returns version information and extends the session if passed|NO     |
 
 ## url_to_song
 
@@ -70,7 +86,7 @@ This takes a url and returns the song object in question
 
 |Input|Type|Description|Optional|
 |-----|----|-----------|-------:|
-|'url'|    |Full Ampache URL from server, translates back into a song XML|NO      |
+|'url'|string|Full Ampache URL from server, translates back into a song XML|NO      |
 
 ## Data Methods
 
@@ -86,8 +102,8 @@ This takes a collection of inputs and returns ID + name for the object type
 |--------|-------|-------------------------------------|-------:|
 |'type'  |string |'song', 'album', 'artist', 'playlist'|NO      |
 |'filter'|string |                                     |YES     |
-|'add'    |set_filter|ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results added between two dates|YES     |
-|'update' |set_filter|ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results updated between two dates|YES     |
+|'add'   |set_filter|ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results added between two dates|YES     |
+|'update'|set_filter|ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results updated between two dates|YES     |
 |'offset'|integer|                                     |YES     |
 |'limit' |integer|                                     |YES     |
 
@@ -184,13 +200,13 @@ Send the correct input based on the type of search.
 
 * MINIMUM_API_VERSION=380001
 
-This takes a collection of inputs and returns artist objects. This function is deprecated!
+This takes a collection of inputs and returns artist objects. This function is deprecated! (Why it's depreciated i don't know)
 @param array $input
 
 |Input    |Type|Description|Optional|
 |---------|----|-----------|-------:|
 |'filter' |    |Value is Alpha Match for returned results, may be more than one letter/number|NO      |
-|'exact'  |boolean|if true filter is exact rather then fuzzy|NO      |
+|'exact'  |boolean|if true filter is exact rather then fuzzy|YES     |
 |'add'    |set_filter|ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results added between two dates|YES     |
 |'update' |set_filter|ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results updated between two dates|YES     |
 |'offset' |    |           |YES     |
@@ -231,7 +247,7 @@ This returns the songs of the specified artist
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |UID of Artist, returns Album XML|NO      |
+|'filter'|    |UID of Artist, returns Song XML|NO      |
 |'offset'|    |           |YES     |
 |'limit' |    |           |YES     |
 
@@ -250,7 +266,7 @@ This returns albums based on the provided search filters
 |'update' |set_filter|ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results updated between two dates|YES     |
 |'offset' |    |           |YES     |
 |'limit'  |    |           |YES     |
-|'include'|array|Array specified using GET convention, can contain `songs` and will include the corresponding XML nested in the album XML|NO      |
+|'include'|array|Array specified using GET convention, can contain `songs` and will include the corresponding XML nested in the album XML|YES     |
 
 ## album
 
@@ -430,7 +446,7 @@ This modifies name and type of a playlist
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
 |'name'|    |Playlist name|NO      |
-|'type'|    |Playlist type 'public', 'private'|YES     |
+|'type'|    |Playlist type 'public', 'private'|NO      |
 |'filter'|    |UID of Playlist|NO      |
 
 ## playlist_delete
@@ -453,8 +469,8 @@ This adds a song to a playlist
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'song'  |    |UID of song to add to playlist|NO      |
 |'filter'|    |UID of Playlist|NO      |
+|'song'  |    |UID of song to add to playlist|NO      |\
 
 ## playlist_remove_song
 
@@ -467,8 +483,9 @@ Previous versions required 'track' instead of 'song'.
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'song'  |    |Track number to remove from playlist|NO      |
 |'filter'|    |UID of Playlist|NO      |
+|'song'  |    |UID of song to remove from playlist|YES     |\
+|'track'  |    |Track number to remove from playlist|YES     |\
 
 ## search_songs
 
@@ -493,7 +510,7 @@ This returns video objects!
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
 |'filter'|    |Value is Alpha Match for returned results, may be more than one letter/number|NO      |
-|'exact' |boolean|if true filter is exact rather then fuzzy|NO      |
+|'exact' |boolean|if true filter is exact rather then fuzzy|YES     |
 |'offset'|    |           |YES     |
 |'limit' |    |           |YES     |
 
@@ -654,7 +671,7 @@ This flags a library item as a favorite
 |------|-------|--------------------------|-------:|
 |'type'|string |'song', 'album', 'artist', 'video' |NO      |
 |'id'  |integer|$object_id                |NO      |
-|'flag'|bool   |0, 1                      |NO      |
+|'flag'|boolean|0, 1                      |NO      |
 
 ## record_play
 
@@ -710,7 +727,7 @@ This get an user timeline
 |----------|-------|-----------|-------:|
 |'username'|string |Username of the user for whom to get the timeline|NO      |
 |'limit'   |integer|           |YES     |
-|'since'   |integer|UNIXTIME() |NO      |
+|'since'   |integer|UNIXTIME() |YES     |
 
 ## friends_timeline
 
@@ -762,19 +779,6 @@ Doesn't overwrite existing art by default.
 |'type'     |string |'song', 'podcast'|NO      |
 |'overwrite'|boolean|0, 1             |YES     |
 
-## download
-
-* MINIMUM_API_VERSION=400001
-
-Downloads a given media file. set format=raw to download the full file
-@param array $input
-
-|Input   |Type   |Description             |Optional|
-|--------|-------|------------------------|-------:|
-|'id'    |integer|$object_id              |NO      |
-|'type'  |string |'song', 'podcast'       |NO      |
-|'format'|string |'mp3', 'ogg', 'raw', etc|YES     |
-
 ## stream
 
 * MINIMUM_API_VERSION=400001
@@ -790,6 +794,19 @@ Streams a given media file. Takes the file id in parameter with optional max bit
 |'format' |string |'mp3', 'ogg', 'raw', etc   |YES     |
 |'offset' |integer|time offset in seconds     |YES     |
 |'length' |boolean|0, 1                       |YES     |
+
+## download
+
+* MINIMUM_API_VERSION=400001
+
+Downloads a given media file. set format=raw to download the full file
+@param array $input
+
+|Input   |Type   |Description             |Optional|
+|--------|-------|------------------------|-------:|
+|'id'    |integer|$object_id              |NO      |
+|'type'  |string |'song', 'podcast'       |NO      |
+|'format'|string |'mp3', 'ogg', 'raw', etc|YES     |
 
 ## get_art
 
@@ -814,7 +831,7 @@ This is for controlling localplay
 
 |Input    |Type|Description|Optional|
 |---------|----|-----------|-------:|
-|'command'|    |'next', 'prev', 'stop', 'play'|NO      |
+|'command'|string|'next', 'prev', 'stop', 'play'|NO      |
 
 ## democratic
 
@@ -836,6 +853,6 @@ This is for controlling democratic play
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'oid'   |    |           |NO      |
-|'method'|    |           |NO      |
-|'action'|    |           |NO      |
+|'oid'   |integer|           |NO      |
+|'method'|string|           |NO      |
+|'action'|string|           |NO      |
