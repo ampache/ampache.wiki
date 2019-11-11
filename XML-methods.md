@@ -537,7 +537,7 @@ This gets library stats for different object types. When filter is null get some
 |Input     |Type   |Description                                               |Optional|
 |----------|-------|----------------------------------------------------------|-------:|
 |'type'    |string |'song', 'album', 'artist'                                 |NO      |
-|'filter'  |string |'newest', 'highest', 'frequent', 'recent', 'flagged', null|NO      |
+|'filter'  |string |'newest', 'highest', 'frequent', 'recent', 'forgotten', 'flagged', null|NO      |
 |'user_id' |integer|                                                          |YES     |
 |'username'|string |                                                          |YES     |
 |'offset'  |integer|                                                          |YES     |
