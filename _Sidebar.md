@@ -5,6 +5,7 @@
 ## Information
 
 * [Current release: 3.9.0](../releases/tag/3.9.0)
+  * [Release Documentation](release-news)
 * [Ampache Use Cases](Ampache-Use-Cases)
 * [Screenshots](https://ampache.github.io/#preview)
 * [Troubleshooting](Troubleshooting)
