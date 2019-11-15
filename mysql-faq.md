@@ -17,8 +17,8 @@ default_authentication_plugin=mysql_native_password
 And then update your root user.
 ```
 ALTER USER 'root'@'localhost'
-  IDENTIFIED WITH mysql_native_password
-  BY 'password';
+IDENTIFIED WITH mysql_native_password
+BY 'password';
 ```
 
 After you install Ampache and create a database user for the site, you can reset root to an SHA2 password.
