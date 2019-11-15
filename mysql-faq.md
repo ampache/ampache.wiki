@@ -26,4 +26,5 @@ After you install Ampache and create a database user for the site, you can reset
 ## Why do I need to do this?
 
 Until PHP 7.4 releases you won't be able to connect using caching-sha2-passwords.
+
 [PHP bugs #76243 mysql 8 - new default_authentication_plugin](https://bugs.php.net/bug.php?id=76243)
