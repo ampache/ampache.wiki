@@ -10,6 +10,7 @@
 * [Screenshots](https://ampache.github.io/#preview)
 * [Troubleshooting](Troubleshooting)
   * [Frequently Asked Questions](FAQ)
+  * [Using Oracle MySQL 8](mysql-faq)
 * [Template for submitting issues](Issues)
 
 ## Installation
