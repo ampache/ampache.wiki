@@ -174,8 +174,9 @@ Select your operator (integer only!) based on the type or your selected search
 |2              |starts with        |is                         |         |        |                   |
 |3              |ends with          |is not                     |         |        |                   |
 |4              |is                 |is greater than            |         |        |                   |
-|5              |sounds like        |is less than               |         |        |                   |
-|6              |does not sound like|                           |         |        |                   |
+|5              |is not             |is less than               |         |        |                   |
+|6              |sounds like        |                           |         |        |                   |
+|7              |does not sound like|                           |         |        |                   |
 
 Send the correct input based on the type of search.
 
