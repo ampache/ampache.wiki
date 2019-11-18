@@ -11,6 +11,7 @@
 * [Troubleshooting](Troubleshooting)
   * [Frequently Asked Questions](FAQ)
   * [Using Oracle MySQL 8](mysql-faq)
+  * [Enabling Charts and Graphs](chart-faq)
 * [Template for submitting issues](Issues)
 
 ## Installation
