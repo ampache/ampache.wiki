@@ -138,6 +138,7 @@ Select the type of search based on the type of data you are searching for. (song
 |label         |Label                |text             |song                 |                                      |
 |tag           |Tag                  |text             |song,artist          |Tag/Genre                             |
 |album_tag     |Album tag            |text             |song                 |Album Tag/Genre                       |
+|artist_tag    |Artist tag           |text             |song                 |Artist Tag/Genre                      |
 |filename      |Filename             |text             |song,video           |File path                             |
 |placeformed   |Place                |text             |artist               |                                      |
 |username      |Username             |text             |user                 |                                      |
