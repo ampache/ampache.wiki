@@ -128,7 +128,7 @@ Select the type of search based on the type of data you are searching for. (song
 |--------------|---------------------|-----------------|:-------------------:|--------------------------------------|
 |anywhere      |Any searchable text  |text             |song                 |                                      |
 |title         |Title                |text             |song,album           |                                      |
-|favorite      |Favorites            |text             |song                 |                                      |
+|favorite      |Favorites            |text             |song, album, artist  |                                      |
 |name          |Name                 |text             |artist,playlist,label|                                      |
 |playlist_name |Playlist Name        |text             |song                 |                                      |
 |album         |Album                |text             |song                 |                                      |
@@ -143,15 +143,15 @@ Select the type of search based on the type of data you are searching for. (song
 |placeformed   |Place                |text             |artist               |                                      |
 |username      |Username             |text             |user                 |                                      |
 |year          |Year                 |numeric          |song,album           |                                      |
-|time          |Length (in minutes)  |numeric          |song                 |                                      |
+|time          |Length (in minutes)  |numeric          |song,album           |                                      |
 |rating        |Rating (Average)     |numeric          |song,album,artist    |                                      |
 |myrating      |My Rating            |numeric          |song,album,artist    |                                      |
-|artistrating  |My Rating (Artist)   |numeric          |song                 |                                      |
+|artistrating  |My Rating (Artist)   |numeric          |song,album           |                                      |
 |albumrating   |My Rating (Album)    |numeric          |song                 |                                      |
-|played_times  |# Played             |numeric          |song                 |Number of times object has been played|
+|played_times  |# Played             |numeric          |song,album,artist    |Number of times object has been played|
 |bitrate       |Bitrate              |numeric          |song                 |File Bitrate                          |
-|image height  |Image Height         |numeric          |album                |                                      |
-|image width   |Image Width          |numeric          |album                |                                      |
+|image height  |Image Height         |numeric          |album,artist         |                                      |
+|image width   |Image Width          |numeric          |album,artist         |                                      |
 |yearformed    |Year                 |numeric          |artist               |                                      |
 |played        |Played               |boolean          |song                 |                                      |
 |myplayed      |Played by Me         |boolean          |song                 |                                      |
