@@ -136,9 +136,9 @@ Select the type of search based on the type of data you are searching for. (song
 |composer      |Composer             |text             |song                 |                                      |
 |comment       |Comment              |text             |song                 |                                      |
 |label         |Label                |text             |song                 |                                      |
-|tag           |Tag                  |tags             |song,album,artist    |Tag/Genre                             |
-|album_tag     |Album tag            |tags             |song                 |Album Tag/Genre                       |
-|artist_tag    |Artist tag           |tags             |song                 |Artist Tag/Genre                      |
+|tag           |Tag                  |boolean_numeric  |song,album,artist    |Tag/Genre                             |
+|album_tag     |Album tag            |boolean_numeric  |song                 |Album Tag/Genre                       |
+|artist_tag    |Artist tag           |boolean_numeric  |song                 |Artist Tag/Genre                      |
 |filename      |Filename             |text             |song,video           |File path                             |
 |placeformed   |Place                |text             |artist               |                                      |
 |username      |Username             |text             |user                 |                                      |
@@ -168,7 +168,7 @@ Select the type of search based on the type of data you are searching for. (song
 
 Select your operator (integer only!) based on the type or your selected search
 
-|rule_1_operator|Text / Tags (0-3 only)|Numeric                    |Date     |Boolean / Numeric/ Subsearch|Days|              
+|rule_1_operator|Text         |Numeric             |Date     |Boolean / Numeric/ Subsearch|Days|              
 |:-------------:|-------------------|---------------------------|---------|--------|-------------------|
 |0              |contains           |is greater than or equal to|before   |is true |before (x) days ago|
 |1              |does not contain   |is less than or equal to   |after    |is false|after (x) days ago |
