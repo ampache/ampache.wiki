@@ -128,9 +128,9 @@ Rules must be sent in groups of 3 using an int (starting from 1) to designate wh
 Use operator ('and'|'or') to choose whether to join or separate each rule when searching.
 
 * Rule arrays must contain the following:
-  * rule name (e.g. rule_1, rule_2)
-  * rule operator (e.g. rule_1_operator, rule_2_operator)
-  * rule input (e.g. rule_1_input, rule_2_input)
+  * rule name (e.g. rule_1['title'], rule_2['album'])
+  * rule operator (e.g. rule_1_operator[0], rule_2_operator[3])
+  * rule input (e.g. rule_1_input['Prodigy'], rule_2_input['Land'])
 
 Select the type of search based on the type of data you are searching for. (songs, playlists, etc)
 
