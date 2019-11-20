@@ -117,7 +117,9 @@ This takes a collection of inputs and returns ID + name for the object type
 * 'is not' has been added shifting values down the list.
   0=contains, 1=does not contain, 2=starts with, 3=ends with
   4=is, 5=is not, 6=sounds like, 7=does not sound like
-* Instead of multiple searches for the same thing rule_1'name' has been replace with 'title'
+* rule_1['name'] is depreciated. Instead of multiple searches for the same thing rule_1['name'] has been replaced with 'title' (I have put a temp workaround into the search rules to alleviate this change)
+
+### Using advanced_search
 
 Perform an advanced search given passed rules. This works in a similar way to the web/UI search pages.
 You can pass multiple rules as well as joins to create in depth search results
