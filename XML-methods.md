@@ -110,6 +110,14 @@ This takes a collection of inputs and returns ID + name for the object type
 ## advanced_search
 
 * MINIMUM_API_VERSION=380001
+* CHANGED_IN_API_VERSION=400001
+
+### Changes to text searches
+
+* 'is not' has been added shifting values down the list.
+  0=contains, 1=does not contain, 2=starts with, 3=ends with
+  4=is, 5=is not, 6=sounds like, 7=does not sound like
+* Instead of multiple searches for the same thing rule_1'name' has been replace with 'title'
 
 Perform an advanced search given passed rules. This works in a similar way to the web/UI search pages.
 You can pass multiple rules as well as joins to create in depth search results
@@ -129,7 +137,6 @@ Select the type of search based on the type of data you are searching for. (song
 |anywhere      |Any searchable text  |text             |song                 |                                      |
 |title         |Title / Name         |text             |song,album,artist,playlist,label|                           |
 |favorite      |Favorites            |text             |song, album, artist  |                                      |
-|name          |Name                 |text             |artist,playlist,label|                                      |
 |playlist_name |Playlist Name        |text             |song                 |                                      |
 |album         |Album                |text             |song                 |                                      |
 |artist        |Artist               |text             |song,album           |                                      |
