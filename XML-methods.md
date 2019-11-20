@@ -117,7 +117,7 @@ This takes a collection of inputs and returns ID + name for the object type
 * 'is not' has been added shifting values down the list.
   0=contains, 1=does not contain, 2=starts with, 3=ends with
   4=is, 5=is not, 6=sounds like, 7=does not sound like
-* rule_1['name'] is depreciated. Instead of multiple searches for the same thing rule_1['name'] has been replaced with 'title' (I have put a temp workaround into the search rules to alleviate this change)
+* rule_1['name'] is depreciated. Instead of rule_1['name'] use rule_1['title'] (I have put a temp workaround into the search rules to alleviate this change for any existing apps)
 
 ### Using advanced_search
 
