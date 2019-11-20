@@ -168,7 +168,7 @@ Select the type of search based on the type of data you are searching for. (song
 
 Select your operator (integer only!) based on the type or your selected search
 
-|rule_1_operator|Text / Tags (Excludes 6, 7)         |Numeric             |Date     |Boolean / Numeric/ Subsearch|Days|              
+|rule_1_operator|Text / Tags         |Numeric             |Date     |Boolean / Numeric/ Subsearch|Days|              
 |:-------------:|-------------------|---------------------------|---------|--------|-------------------|
 |0              |contains           |is greater than or equal to|before   |is true |before (x) days ago|
 |1              |does not contain   |is less than or equal to   |after    |is false|after (x) days ago |
@@ -176,8 +176,8 @@ Select your operator (integer only!) based on the type or your selected search
 |3              |ends with          |is not                     |         |        |                   |
 |4              |is                 |is greater than            |         |        |                   |
 |5              |is not             |is less than               |         |        |                   |
-|6              |sounds like        |                           |         |        |                   |
-|7              |does not sound like|                           |         |        |                   |
+|6              |sounds like (Text Only)|                           |         |        |                   |
+|7              |does not sound like (Text Only)|                           |         |        |                   |
 
 Send the correct input based on the type of search.
 
