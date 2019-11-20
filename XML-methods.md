@@ -127,7 +127,7 @@ Select the type of search based on the type of data you are searching for. (song
 |rule_1        |Title                |Type             |Valid Items          |Description                           |
 |--------------|---------------------|-----------------|:-------------------:|--------------------------------------|
 |anywhere      |Any searchable text  |text             |song                 |                                      |
-|title         |Title                |text             |song,album           |                                      |
+|title         |Title / Name         |text             |song,album,artist,playlist,label|                           |
 |favorite      |Favorites            |text             |song, album, artist  |                                      |
 |name          |Name                 |text             |artist,playlist,label|                                      |
 |playlist_name |Playlist Name        |text             |song                 |                                      |
