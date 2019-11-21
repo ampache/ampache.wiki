@@ -474,14 +474,16 @@ This deletes a playlist
 ## playlist_add_song
 
 * MINIMUM_API_VERSION=380001
+* CHANGED_IN_API_VERSION=400001
 
-This adds a song to a playlist
+This adds a song to a playlist. setting check=1 will not add duplicates to the playlist
 @param array $input
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |UID of Playlist|NO      |
-|'song'  |    |UID of song to add to playlist|NO      |
+|'filter'|integer|UID of Playlist|NO      |
+|'song'  |integer|UID of song to add to playlist|NO      |
+|'check' |boolean|0, 1 Whether to check and ignore duplicates (default = 0)|YES     |
 
 ## playlist_remove_song
 
