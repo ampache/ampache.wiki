@@ -481,7 +481,7 @@ This adds a song to a playlist
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
 |'filter'|    |UID of Playlist|NO      |
-|'song'  |    |UID of song to add to playlist|NO      |\
+|'song'  |    |UID of song to add to playlist|NO      |
 
 ## playlist_remove_song
 
@@ -495,8 +495,28 @@ Previous versions required 'track' instead of 'song'.
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
 |'filter'|    |UID of Playlist|NO      |
-|'song'  |    |UID of song to remove from playlist|YES     |\
-|'track'  |    |Track number to remove from playlist|YES     |\
+|'song'  |    |UID of song to remove from playlist|YES     |
+|'track' |    |Track number to remove from playlist|YES     |
+
+## playlist_generate
+
+* MINIMUM_API_VERSION=400001
+
+Get a list of song xml, indexes or is based on some simple search criteria
+'recent' will search for tracks played after 'Popular Threshold' days
+'forgotten' will search for tracks played before 'Popular Threshold' days
+@param array $input
+
+|Input   |Type   |Description|Optional|
+|--------|-------|-----------|-------:|
+|'mode'  |string |'recent', 'forgotten', 'random' (default = 'random')|YES     |
+|'filter'|string |string LIKE matched to song title|YES     |
+|'album' |integer|$album_i d |YES     |
+|'artist'|integer|$artist_id |YES     |
+|'flag'  |integer|get flagged songs only 0, 1 (default = 0)|YES     |
+|'format'|string |'song', 'index','id' (default = 'song')|YES     |
+|'offset'|integer|          |YES     |
+|'limit' |integer|          |YES     |
 
 ## search_songs
 
