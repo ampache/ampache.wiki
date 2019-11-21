@@ -502,7 +502,7 @@ Previous versions required 'track' instead of 'song'.
 
 * MINIMUM_API_VERSION=400001
 
-Get a list of song xml, indexes or is based on some simple search criteria
+Get a list of song xml, indexes or id's based on some simple search criteria
 'recent' will search for tracks played after 'Popular Threshold' days
 'forgotten' will search for tracks played before 'Popular Threshold' days
 @param array $input
