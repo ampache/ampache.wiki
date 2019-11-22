@@ -2,33 +2,46 @@
 
 ## About
 
-This page will contain all the changes an information for the upcoming 4.0.0 release. settle in as I'll be updating this as i go through the testing of this new and massive release!
+Hi! Ampache has had a lot of changes over the last year. Let's talk about what's new.
 
-## 4.0.0-develop
+## 4.0.0
 
-Current changelog to be tested
+### Security issues.
 
-### Backend
+* Resolved CVE-2019-12385 for the SQL Injection
+* Resolved CVE-2019-12386 for the persistent XSS
+* Resolved NS-18-046 Multiple Reflected Cross-site Scripting Vulnerabilities in Ampache 3.9.0
 
-* Drop PHP 5.6 support for 7.1+
-* Resolve CVE-2019-12385 for the SQL Injection
-* Resolve CVE-2019-12386 for the persistent XSS
-* Resolve NS-18-046 Multiple Reflected Cross-site Scripting Vulnerabilities in Ampache 3.9.0
-* Remove charts/graphs that use non-free graph library pchart
-* Remove all plex code
-* Remove message of the day
-* Don't allow lost password reset for Admin users
-* Don't allow emails until mail_enable is true
-* No video, no channels in new installs
-* Move some $_GET, POST, $_REQUEST calls to Core
-* JavaScript and Ajax updates
-* Code documentation and bug hunting
-* Added SVG support to the theme engine.
-* Fix - MySQL8 installation using mysql_native_password
-* Fix - Catalog Manager can now access catalog areas correctly
-* HTML5 doctype across the board. (<!DOCTYPE html>)
+### Removed all Plex code
 
-### CLI tools / Processes
+Unfortunately, Plex has become so proprietary that all the apps no longer work with Ampache. This can't be resolved and the Plex server/backend has been removed.
+
+### Removed message of the day
+
+Message of the day was not implemented in a safe way and has been removed. It will come back later as part of the messaging section.
+
+### Don't allow lost password reset for Admin users
+
+A lot of features allowed abuse of admin user accounts and this is one of them. Admin users are responsible enough to secure their own passwords.
+
+### Don't allow emails until mail_enable is true
+
+In the config is a new setting called mail_enable. Mail features and components that require a mail server are disabled until you enable this setting.
+
+### No video, no channels in new installs
+
+Due to a larger focus on the basics Ampache; video and channels are disabled by default.
+
+### Added SVG support to the theme engine.
+
+You can now add SVG images to Ampache themes. These will take priority over png images if they have the same name.
+
+###  MySQL8 installation
+
+Due to the changes in the default auth plugin for mysql there are some caveats you need to be aware of during install. These will be fixed when PHP 7.4 releases. [FAQ link](https://github.com/ampache/ampache/wiki/mysql-faq)
+
+TODO
+
 
 * Fix - import_playlist code. Do not recreate existing playlists and don't imports existing songs.
 * Fix - allow cli tools to use system settings for plugins.
@@ -36,6 +49,7 @@ Current changelog to be tested
 * Stop trying to insert art when present during catalog update
 * Extend bin/sort_files.inc & catalog patterns to handle new fields
 * Updated bin/sort_files.inc for a smoother experience that actually works
+* Add bin/clean_art_table.inc to clean art that doesn't fit your min or max dimensions.
 * Add -u to bin/catalog_update.inc This function will update the artist table with bio, image, etc as well as update similar artists.
 * Filter zip names in batch so they are named correctly by the download
 * Numerous catalog updates to allow data migration when updating file tags. 
@@ -66,7 +80,7 @@ Current changelog to be tested
 * Use a random cover for playlist art
 * Fixed setting button requiring two single clicks to open. (Thanks for this 2016 pull @AshotN)
 * Lots of code tweaks to make things more uniform and readable.
-* Add now_playing.php to allow badges for currently playing tracks. (Fall back to last played if none.)
+* Add now_playing.php to allow badges for currently track and fall back to last played if none. (thanks @Rycieos)
 * Add Now Playing icon to each user page if enabled.
 * Add year information and links to the data rows and interface
 * Default to mashup for artists and albums
@@ -79,29 +93,59 @@ Current changelog to be tested
 
 ### Ampache API
 
-* Document the Ampache API [<https://github.com/ampache/ampache/wiki/XML-methods>]
+* Documented the Ampache API [<https://github.com/ampache/ampache/wiki/XML-methods>]
 * Authentication: Require a handshake and generate unique sessions at all times
 * Authentication: allow sha256 encrypted apikey for auth
   * You must send an encrypted api key in the following fashion. (Hash key joined with username)
   * $passphrase = hash('sha256', $username . hash('sha256', $apikey));
-* Extended Method: stats allow songs|artists|albums (instead of just albums)
-* Extended Method: playlists allow return of smartlists as well as regular playlists (Only allow smartlists with an item limit)
-* New Method: flag allows flagging object by id & type
-* New Method: record_play allows recording play of object without streaming
-* New Method: catalog_action allow running add_to_catalog|clean_catalog
-* New Method: playlist_edit alow editing name and type of playlist
-* New Method: goodbye (Destroy session)
-* New Method: get_indexes (return simple index lists to allow a quicker library fill.)
-* New Method: check_parameter (error when mandatory inputs are missing)
-* New Method: stream (Raw stream of song_id)
-* New Method: download (Download, not recorded as a play)
-* New Method: get_art (Raw art file like subsonic getCoverArt)
-* New Method: user_create ('user' access level only!)
-* New Method: user_update (update user details and passwords for non-admins)
-* New Method: user_delete (you can't delete yourself or and admin account!)
-* New Method: update_from_tags (updates a single album, artist, song from the tag data instead of the entire library!)
-* New Method: update_art (updates a single album, artist, song running the gather_art process)
-* New Method: update_artist_info (Update artist information and fetch similar artists from last.fm)
+* Added artist_tag to song searches
+* CHANGED in version 400001
+  * advanced_search
+    * 'is not' has been added shifting values down the list. (0=contains, 1=does not contain, 2=starts with, 3=ends with, 4=is, 5=is not, 6=sounds like, 7=does not sound like)
+    * rule_1['name'] is depreciated. Instead of multiple searches for the same thing rule_1'name' has been replaced with 'title' (I have put a temp workaround into the search rules to alleviate this change)
+  * stats
+    * allow songs|artists|albums (instead of just albums)
+  * playlists
+    * allow return of smartlists as well as regular playlists (set a 5000 limit on unlimited smartlists)
+  * playlist_add_song
+    * Added check boolean to skip duplicate songs
+  * playlist_remove_song
+    * Allow uid of song instead of the track id from the playlist
+* NEW in verison 400001
+  * flag
+    * allows flagging object by id & type
+  * record_play
+    * allows recording play of object without streaming
+  * catalog_action
+    * allow running add_to_catalog|clean_catalog
+  * playlist_edit
+    * allow editing name and type of playlist
+  * goodbye
+    * Destroy session
+  * get_indexes
+    * return simple index lists to allow a quicker library fill.
+  * check_parameter
+    * error when mandatory inputs are missing
+  * stream
+    * Raw stream of song_id
+  * download
+    * Download, not recorded as a play
+  * get_art
+    * Raw art file like subsonic getCoverArt
+  * user_create
+    * 'user' access level only!
+  * user_update
+    * update user details and passwords for non-admins
+  * user_delete
+    * you can't delete yourself or and admin account!
+  * update_from_tags
+    * updates a single album, artist, song from the tag data instead of the entire library!
+  * update_art
+    * updates a single album, artist, song running the gather_art process
+  * update_artist_info
+    * Update artist information and fetch similar artists from last.fm
+  * playlist_generate
+    * Get a list of song xml, indexes or id's based on some simple search criteria. care of @4phun
 
 ### Subsonic Backend
 
@@ -125,4 +169,3 @@ Current changelog to be tested
 * Add: waveform_height,  waveform_width - customize waveform size
 * Add: of_the_moment - set custom amount of albums/videos in "of the moment areas"
 * Add: use_now_playing_embedded, now_playing_refresh_limit, now_playing_css_file - Show a user forum tag "Now playing / last played"
-* Remove: statistical_graphs - Graphs have been removed due to poor implementation
