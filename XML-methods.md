@@ -32,7 +32,7 @@ This function checks the $input actually has the parameter. Parameters must be a
 
 |Input   |Type    |Description|Optional|
 |--------|--------|-----------|-------:|
-|'input' |array   |input from the api           |NO      |
+|'input' |array   |input from the API           |NO      |
 |'parameters' |string[]|array of parameters to check           |NO      |
 
 
@@ -200,7 +200,7 @@ Send the correct input based on the type of search.
 
     INPUTS
     * ampache_url = (string)
-    * ampache_api = (string)
+    * ampache_API = (string)
     * operator = (string) 'and'|'or' (whether to match one rule or all)
     * rules = (array) = [[rule_1,rule_1_operator,rule_1_input], [rule_2,rule_2_operator,rule_2_input], [etc]]
     * type = (string) 'song', 'album', 'artist', 'playlist', 'label', 'user', 'video'
@@ -504,7 +504,7 @@ Previous versions required 'track' instead of 'song'.
 
 * MINIMUM_API_VERSION=400001
 
-Get a list of song xml, indexes or id's based on some simple search criteria
+Get a list of song XML, indexes or id's based on some simple search criteria
 'recent' will search for tracks played after 'Popular Threshold' days
 'forgotten' will search for tracks played before 'Popular Threshold' days
 @param array $input
@@ -791,7 +791,7 @@ Update a single album, artist, song from the tag data
 * MINIMUM_API_VERSION=400001
 
 Update artist information and fetch similar artists from last.fm
-Make sure lastfm_api_key is set in your configuration file
+Make sure lastfm_API_key is set in your configuration file
 @param array $input
 
 |Input    |Type   |Description                |Optional|
