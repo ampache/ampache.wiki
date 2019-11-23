@@ -78,7 +78,9 @@ These will be fixed when PHP 7.4 releases. [FAQ link](https://github.com/ampache
 
 ### Extend bin/sort_files.inc & catalog patterns to handle new fields
 
-sort_files was a bit all over the place, there are new settings and variables available to use for a smoother experience that actually works. chek out the catalogs tabs to see new variables.
+sort_files was a bit all over the place, there are new settings and variables available to use for a smoother experience that actually works. check out the catalogs tabs to see new variables.
+
+![Screenshot from 2019-11-23 23-50-00](https://user-images.githubusercontent.com/1305249/69479803-30125580-0e4d-11ea-87dd-d71fa276f5c0.png)
 
 ### Add bin/clean_art_table.inc
 
@@ -105,13 +107,16 @@ A search is a playlist. Unlimited lists have a 5000 track limit set but this lim
 show the currently playing track and fall back to last played if none.
 
 CONFIG use_now_playing_embedded, now_playing_refresh_limit, now_playing_css_file
+![Screenshot from 2019-11-23 23-50-53](https://user-images.githubusercontent.com/1305249/69479828-78ca0e80-0e4d-11ea-8c59-983afc789b73.png)
 
 ### Default to mashup for artists and albums
 
+You saw it above! the mashup shows a lot of good information.
+
 ### Default to album_group on new installs
 
-### Allow the main sidebar to be reordered using CSS (.sb2_music, .sb2_video, .sb2_*)
-
+![Screenshot from 2019-11-23 23-55-00](https://user-images.githubusercontent.com/1305249/69479843-a3b46280-0e4d-11ea-815f-d2592db27fa5.png)
+![Screenshot from 2019-11-23 23-55-38](https://user-images.githubusercontent.com/1305249/69479847-b3cc4200-0e4d-11ea-98a2-ab6b8fee1996.png)
 ### Documented the Ampache API
 
 Check out the new and vastly improved API!
