@@ -33,6 +33,8 @@ Mail features and components that require a mail server are disabled until you e
 ### New Config Options - rating_browse_filter, rating_browse_minimum_stars 
 
 If you enable `rating_browse_filter` this setting the get_random and browse pages will remove artists and albums that are <= to `rating_browse_minimum_stars`. It's a great way to hide things you hate without having to do more than use the rating system.
+![Screenshot from 2019-11-23 08-09-33](https://user-images.githubusercontent.com/1305249/69479581-93e74f00-0e4a-11ea-9432-2a33242a26b0.png)
+![Screenshot from 2019-11-23 08-09-59](https://user-images.githubusercontent.com/1305249/69479590-a19cd480-0e4a-11ea-8d46-1a3a0cb7dcd9.png)
 
 ### New Config Option - send_full_stream
 
@@ -76,7 +78,7 @@ These will be fixed when PHP 7.4 releases. [FAQ link](https://github.com/ampache
 
 ### Extend bin/sort_files.inc & catalog patterns to handle new fields
 
-sort_files was a bit all over the place, there are new settings and variables available to use for a smoother experience that actually works
+sort_files was a bit all over the place, there are new settings and variables available to use for a smoother experience that actually works. chek out the catalogs tabs to see new variables.
 
 ### Add bin/clean_art_table.inc
 
