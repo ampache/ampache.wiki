@@ -111,6 +111,7 @@ A search is a playlist. Unlimited lists have a 5000 track limit set but this lim
 Show the currently playing track and fall back to last played if none.
 
 This uses the config options; use_now_playing_embedded, now_playing_refresh_limit, now_playing_css_file
+
 ![Screenshot from 2019-11-23 23-50-53](https://user-images.githubusercontent.com/1305249/69479828-78ca0e80-0e4d-11ea-8c59-983afc789b73.png)
 
 ### Default to mashup for artists and albums
@@ -142,9 +143,9 @@ There have been some changes to the handling of the authentication handshake.
 * Don't ignore group settings with id3 browsing
 * New Method: updateUser
 * New Method: getTopSongs
-![Screenshot_20191122-153914_DSub](https://user-images.githubusercontent.com/1305249/69490716-e3735c80-0ed6-11ea-9ae2-e82d54cf1cd3.jpg)
+
 * Fix cover art for playlists and albums and users
-![Screenshot_1574383721](https://user-images.githubusercontent.com/1305249/69490737-2df4d900-0ed7-11ea-9db6-c60ff7d02fa8.png)
+
 * Enable getChatMessages, addMessage allowing server chat
-![Screenshot_1574383687](https://user-images.githubusercontent.com/1305249/69490721-f8e88680-0ed6-11ea-9a6d-db5fb9de9053.png)
+
 * Api fixes for podcast playback, Ultrasonic/Dsub workarounds
