@@ -144,9 +144,12 @@ There have been some changes to the handling of the authentication handshake.
 * Don't ignore group settings with id3 browsing
 * New Method: updateUser
 * New Method: getTopSongs
+
 ![Screenshot_20191122-153914_DSub](https://user-images.githubusercontent.com/1305249/69491113-60550500-0edc-11ea-8a5d-e057484e9903.jpg)
 * Fix cover art for playlists and albums and users
+
 ![Screenshot_1574383721](https://user-images.githubusercontent.com/1305249/69491118-6945d680-0edc-11ea-9b04-ae80190ef9de.png)
 * Enable getChatMessages, addMessage allowing server chat
+
 ![Screenshot_1574383687](https://user-images.githubusercontent.com/1305249/69491125-74006b80-0edc-11ea-96d1-68a9c3d3bc4f.png)
 * Api fixes for podcast playback, Ultrasonic/Dsub workarounds
