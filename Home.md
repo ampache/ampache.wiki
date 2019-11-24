@@ -82,4 +82,4 @@ If you want to try out Ampache without installing it first, visit the [demo page
 
 ### Installation
 
-To set Ampache up yourself, check out the [general install guide](General installation). Or just browse the sidebar for more information.
+To set Ampache up yourself, check out the [general install guide](https://github.com/ampache/ampache/wiki/Installation). Or just browse the sidebar for more information.
