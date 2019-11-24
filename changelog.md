@@ -76,6 +76,10 @@ There have been a lot of changes in the default theme and interface that your cu
 Due to the changes in the default auth plugin for mysql there are some caveats you need to be aware of during install.
 These will be fixed when PHP 7.4 releases. [FAQ link](https://github.com/ampache/ampache/wiki/mysql-faq)
 
+### Separation of charts from the default install
+
+If you are using charts/graphs there has been a change regarding c-pchart [chart-faq](https://github.com/ampache/ampache/wiki/chart-faq)
+
 ### Extend bin/sort_files.inc & catalog patterns to handle new fields
 
 sort_files was a bit all over the place, there are new settings and variables available to use for a smoother experience that actually works. check out the catalogs tabs to see new variables.
@@ -104,9 +108,9 @@ A search is a playlist. Unlimited lists have a 5000 track limit set but this lim
 
 ### Add now_playing.php
 
-show the currently playing track and fall back to last played if none.
+Show the currently playing track and fall back to last played if none.
 
-CONFIG use_now_playing_embedded, now_playing_refresh_limit, now_playing_css_file
+This uses the config options; use_now_playing_embedded, now_playing_refresh_limit, now_playing_css_file
 ![Screenshot from 2019-11-23 23-50-53](https://user-images.githubusercontent.com/1305249/69479828-78ca0e80-0e4d-11ea-8c59-983afc789b73.png)
 
 ### Default to mashup for artists and albums
@@ -117,10 +121,11 @@ You saw it above! the mashup shows a lot of good information.
 
 ![Screenshot from 2019-11-23 23-55-00](https://user-images.githubusercontent.com/1305249/69479843-a3b46280-0e4d-11ea-815f-d2592db27fa5.png)
 ![Screenshot from 2019-11-23 23-55-38](https://user-images.githubusercontent.com/1305249/69479847-b3cc4200-0e4d-11ea-98a2-ab6b8fee1996.png)
+
 ### Documented the Ampache API
 
 Check out the new and vastly improved API!
-[API Info](https://github.com/ampache/ampache/wiki/XML-API)
+[API Info](https://github.com/ampache/ampache/wiki/XML-API),
 [API-methods](https://github.com/ampache/ampache/wiki/XML-methods)
 
 There have been some changes to the handling of the authentication handshake.
@@ -137,6 +142,9 @@ There have been some changes to the handling of the authentication handshake.
 * Don't ignore group settings with id3 browsing
 * New Method: updateUser
 * New Method: getTopSongs
-* Fix cover art for playlists and albums
+![Screenshot_20191122-153914_DSub](https://user-images.githubusercontent.com/1305249/69490716-e3735c80-0ed6-11ea-9ae2-e82d54cf1cd3.jpg)
+* Fix cover art for playlists and albums and users
+![Screenshot_1574383721](https://user-images.githubusercontent.com/1305249/69490737-2df4d900-0ed7-11ea-9db6-c60ff7d02fa8.png)
 * Enable getChatMessages, addMessage allowing server chat
+![Screenshot_1574383687](https://user-images.githubusercontent.com/1305249/69490721-f8e88680-0ed6-11ea-9a6d-db5fb9de9053.png)
 * Api fixes for podcast playback, Ultrasonic/Dsub workarounds
