@@ -104,7 +104,7 @@ There is now no function to allow setting Artist/Allbum in the upload process. T
 
 ### Include smartlists in the API playlist calls
 
-A search is a playlist. Unlimited lists have a 5000 track limit set but this limit can be ignored by the API client.
+A search is treated the same way as a playlist. Unlimited lists have a 5000 track limit set but this limit can be ignored by the API client.
 
 ### Add now_playing.php
 
@@ -116,12 +116,13 @@ This uses the config options; use_now_playing_embedded, now_playing_refresh_limi
 
 ### Default to mashup for artists and albums
 
-You saw it above! the mashup shows a lot of good information.
+You saw it above! the mashup shows a lot of good information. Set your limit with popular_threshold.
+![Screenshot from 2019-11-24 17-00-03](https://user-images.githubusercontent.com/1305249/69491077-e4f35380-0edb-11ea-9a8a-d1a7d3e9a0e3.png)
 
 ### Default to album_group on new installs
 
 ![Screenshot from 2019-11-23 23-55-00](https://user-images.githubusercontent.com/1305249/69479843-a3b46280-0e4d-11ea-815f-d2592db27fa5.png)
-![Screenshot from 2019-11-23 23-55-38](https://user-images.githubusercontent.com/1305249/69479847-b3cc4200-0e4d-11ea-98a2-ab6b8fee1996.png)
+![Screenshot from 2019-11-23 23-55-38](https://user-images.githubusercontent.com/1305249/69491095-356ab100-0edc-11ea-8d5e-9d7293b4c4e9.png)
 
 ### Documented the Ampache API
 
@@ -143,9 +144,9 @@ There have been some changes to the handling of the authentication handshake.
 * Don't ignore group settings with id3 browsing
 * New Method: updateUser
 * New Method: getTopSongs
-
+![Screenshot_20191122-153914_DSub](https://user-images.githubusercontent.com/1305249/69491113-60550500-0edc-11ea-8a5d-e057484e9903.jpg)
 * Fix cover art for playlists and albums and users
-
+![Screenshot_1574383721](https://user-images.githubusercontent.com/1305249/69491118-6945d680-0edc-11ea-9b04-ae80190ef9de.png)
 * Enable getChatMessages, addMessage allowing server chat
-
+![Screenshot_1574383687](https://user-images.githubusercontent.com/1305249/69491125-74006b80-0edc-11ea-96d1-68a9c3d3bc4f.png)
 * Api fixes for podcast playback, Ultrasonic/Dsub workarounds
