@@ -78,7 +78,7 @@ These will be fixed when PHP 7.4 releases. [FAQ link](https://github.com/ampache
 
 ### Separation of charts from the default install
 
-If you are using charts/graphs there has been a change regarding c-pchart [chart-faq](https://github.com/ampache/ampache/wiki/chart-faq)
+If you are using charts/graphs there has been a change regarding c-pchart [FAQ link](https://github.com/ampache/ampache/wiki/chart-faq)
 
 ### Extend bin/sort_files.inc & catalog patterns to handle new fields
 
