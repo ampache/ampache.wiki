@@ -3,7 +3,7 @@
 ## Current Version
 
 * Master 400001
-* Develop 400001
+* Develop 400002
 
 ## set_filter
 
@@ -503,10 +503,13 @@ Previous versions required 'track' instead of 'song'.
 ## playlist_generate
 
 * MINIMUM_API_VERSION=400001
+* CHANGED_IN_API_VERSION=400002
 
 Get a list of song XML, indexes or id's based on some simple search criteria
 'recent' will search for tracks played after 'Popular Threshold' days
 'forgotten' will search for tracks played before 'Popular Threshold' days
+'unplayed' added in 400002 for searching unplayed tracks
+
 @param array $input
 
 |Input   |Type   |Description|Optional|
