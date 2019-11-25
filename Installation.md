@@ -1,7 +1,5 @@
 # Installation
 
-**It is recommended to avoid the release tarballs for the near future.**
-
 ## Prerequisites
 
 This document assumes that you have installed and configured all prerequisites listed in the [README](https://github.com/ampache/ampache/blob/develop/README.md#requirements).
