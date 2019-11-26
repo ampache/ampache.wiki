@@ -514,7 +514,7 @@ Get a list of song XML, indexes or id's based on some simple search criteria
 
 |Input   |Type   |Description|Optional|
 |--------|-------|-----------|-------:|
-|'mode'  |string |'recent', 'forgotten', 'random' (default = 'random')|YES     |
+|'mode'  |string |'recent', 'forgotten', 'unplayed', 'random' (default = 'random')|YES     |
 |'filter'|string |string LIKE matched to song title|YES     |
 |'album' |integer|$album_i d |YES     |
 |'artist'|integer|$artist_id |YES     |
