@@ -111,12 +111,13 @@ Refer to the [XML-methods](https://github.com/ampache/ampache/wiki/XML-methods) 
 
 * handshake
 * ping
-* goodbye
+* goodbye (MINIMUM_API_VERSION=400001)
 * url_to_song
+* check_parameter (MINIMUM_API_VERSION=400001)
 
 ### Data Methods
 
-* get_indexes
+* get_indexes (MINIMUM_API_VERSION=400001)
 * artists
 * artist
 * artist_songs
@@ -131,31 +132,41 @@ Refer to the [XML-methods](https://github.com/ampache/ampache/wiki/XML-methods) 
 * tag_songs
 * songs
 * song
+* advanced_search (CHANGED_IN_API_VERSION=400001)
+* stats (Changed in 400001 `filter` added)
 * playlists
 * playlist
 * playlist_songs
 * playlist_create
 * playlist_edit (MINIMUM_API_VERSION=400001)
 * playlist_delete
-* playlist_add_song
-* playlist_remove_song
+* playlist_add_song (CHANGED_IN_API_VERSION=400001)
+* playlist_remove_song (CHANGED_IN_API_VERSION=400001)
+* playlist_generate (MINIMUM_API_VERSION=400001)
 * search_songs
 * videos
 * video
-* stats (Changed in 400001 `filter` added)
 * user
-* followers
-* following
-* toggle_follow
-* last_shouts
+* user_create (MINIMUM_API_VERSION=400001)
+* user_update (MINIMUM_API_VERSION=400001)
+* user_delete (MINIMUM_API_VERSION=400001)
+* stream (MINIMUM_API_VERSION=400001)
+* download (MINIMUM_API_VERSION=400001)
+* get_art (MINIMUM_API_VERSION=400001)
 * rate
 * flag (MINIMUM_API_VERSION=400001)
 * record_play (MINIMUM_API_VERSION=400001)
 * scrobble (MINIMUM_API_VERSION=400001)
-* catalog_action (MINIMUM_API_VERSION=400001)
+* followers
+* following
+* toggle_follow
+* last_shouts
 * timeline
 * friends_timeline
-* update_from_tags
+* catalog_action (MINIMUM_API_VERSION=400001)
+* update_from_tags (MINIMUM_API_VERSION=400001)
+* update_artist_info (MINIMUM_API_VERSION=400001)
+* update_art (MINIMUM_API_VERSION=400001)
 
 ### Control Methods
 
