@@ -601,8 +601,8 @@ Create a new user. (Requires the username, password and email.)
 |------------|-------|--------------------------|-------:|
 |'username'  |string |$username                 |NO      |
 |'password'  |string |hash('sha256', $password))|NO      |
-|'email'     |integer|                          |NO      |
-|'fullname'  |integer|                          |YES     |
+|'email'     |string |'user@gmail.com'          |NO      |
+|'fullname'  |string |                          |YES     |
 |'disable'   |boolean|0, 1                      |YES     |
 
 ## user_update
@@ -616,9 +616,9 @@ Update an existing user.
 |------------|-------|--------------------------|-------:|
 |'username'  |string |$username                 |NO      |
 |'password'  |string |hash('sha256', $password))|YES     |
-|'fullname'  |integer|                          |YES     |
-|'email'     |integer|                          |YES     |
-|'website'   |integer|                          |YES     |
+|'fullname'  |string |                          |YES     |
+|'email'     |string |'user@gmail.com'          |YES     |
+|'website'   |string |                          |YES     |
 |'state'     |string |                          |YES     |
 |'city'      |string |                          |YES     |
 |'disable'   |boolean|0, 1                      |YES     |
@@ -633,7 +633,7 @@ Delete an existing user.
 
 |Input     |Type|Description|Optional|
 |----------|----|-----------|-------:|
-|'username'|    |           |NO      |
+|'username'|string|           |NO      |
 
 ## followers
 
@@ -644,7 +644,7 @@ This get an user followers
 
 |Input     |Type|Description|Optional|
 |----------|----|-----------|-------:|
-|'username'|    |Username of the user for who to get followers list|NO      |
+|'username'|string|Username of the user for who to get followers list|NO      |
 
 ## following
 
@@ -655,7 +655,7 @@ This get the user list followed by an user
 
 |Input     |Type|Description|Optional|
 |----------|----|-----------|-------:|
-|'username'|    |(Username of the user for who to get following list|NO      |
+|'username'|string|(Username of the user for who to get following list|NO      |
 
 ## toggle_follow
 
@@ -666,7 +666,7 @@ This follow/unfollow an user
 
 |Input     |Type|Description|Optional|
 |----------|----|-----------|-------:|
-|'username'|    |Username of the user to follow/unfollow|NO      |
+|'username'|string|Username of the user to follow/unfollow|NO      |
 
 ## last_shouts
 
