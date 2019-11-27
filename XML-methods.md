@@ -616,8 +616,8 @@ Update an existing user.
 |------------|-------|--------------------------|-------:|
 |'username'  |string |$username                 |NO      |
 |'password'  |string |hash('sha256', $password))|YES     |
-|'fullname'  |string |                          |YES     |
 |'email'     |string |'user@gmail.com'          |YES     |
+|'fullname'  |string |                          |YES     |
 |'website'   |string |                          |YES     |
 |'state'     |string |                          |YES     |
 |'city'      |string |                          |YES     |
