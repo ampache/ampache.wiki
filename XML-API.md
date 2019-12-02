@@ -79,17 +79,20 @@ Optionally, you can also provide geolocation information `&geo_latitude=$latitud
 If your authenticated User and IP match a row in the Access List the following will be returned.
 
 ```XML
+<?xml version="1.0" encoding="UTF-8" ?>
 <root>
-    <auth>AUTHENTICATION TOKEN</auth>
-    <version>APIVERSION</version>
-    <update>Last Update ISO 8601 Date</update>
-    <add>Last Add ISO 8601 Date</add>
-    <clean>Last Clean ISO 8601 Date</clean>
-    <songs>Total # of Songs</songs>
-    <artists>Total # of Artists</artists>
-    <albums>Total # of Albums</albums>
-    <tags>Total # of Tags</tags>
-    <videos>Total # of Videos</videos>
+	<auth><%AUTHENTICATION TOKEN%></auth>
+	<api><%APIVERSION%></api>
+	<session_expire><![CDATA[2019-12-03T09:36:46+10:00]]></session_expire>
+	<update><![CDATA[2019-11-26T16:35:05+10:00]]></update>
+	<add><![CDATA[2019-12-03T06:42:55+10:00]]></add>
+	<clean><![CDATA[2019-12-03T06:41:02+10:00]]></clean>
+	<songs><![CDATA[268302]]></songs>
+	<albums><![CDATA[25686]]></albums>
+	<artists><![CDATA[11055]]></artists>
+	<playlists><![CDATA[20]]></playlists>
+	<videos><![CDATA[0]]></videos>
+	<catalogs><![CDATA[4]]></catalogs>
 </root>
 ```
 
