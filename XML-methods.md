@@ -456,9 +456,9 @@ This modifies name and type of a playlist
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'name'|    |Playlist name|NO      |
-|'type'|    |Playlist type 'public', 'private'|NO      |
-|'filter'|    |UID of Playlist|NO      |
+|'filter'|    |UID of Playlist|NO     |
+|'name'|    |Playlist name|YES     |
+|'type'|    |Playlist type 'public', 'private'|YES     |
 
 ## playlist_delete
 
