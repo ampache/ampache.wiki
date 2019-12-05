@@ -3,7 +3,7 @@
 ## Current Version
 
 * Master 400002
-* Develop 400002
+* Develop 400003
 
 ## set_filter
 
@@ -450,8 +450,10 @@ This create a new playlist and return it
 ## playlist_edit
 
 * MINIMUM_API_VERSION=400001
+* CHANGED_IN_API_VERSION=400003
 
 This modifies name and type of a playlist
+Previously name and type were mandatory while filter wasn't. this has been reversed.
 @param array $input
 
 |Input   |Type|Description|Optional|
