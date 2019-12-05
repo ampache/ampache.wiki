@@ -817,6 +817,8 @@ Doesn't overwrite existing art by default.
 |'type'     |string |'song', 'podcast'|NO      |
 |'overwrite'|boolean|0, 1             |YES     |
 
+## Binary Data Methods
+
 ## stream
 
 * MINIMUM_API_VERSION=400001
