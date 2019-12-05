@@ -57,5 +57,6 @@
 * [Localplay API](Localplay-API)
 * [XML API documentation](XML-API)
   * [XML API method list](XML-methods)
+  * [Example XML Responses](https://github.com/lachlan-00/python3-ampache/tree/master/docs/xml-responses)
 * [Translating Ampache](https://github.com/ampache/ampache/blob/master/locale/base/TRANSLATIONS.md)
 * [Enhancement Requests](Enhancement-Requests)
