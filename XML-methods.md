@@ -404,8 +404,8 @@ This returns playlists based on the specified filter
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |Value is Alpha Match for returned results, may be more than one letter/number|NO      |
-|'exact' |boolean|if true filter is exact rather then fuzzy|NO      |
+|'filter'|    |Value is Alpha Match for returned results, may be more than one letter/number|YES     |
+|'exact' |boolean|if true filter is exact rather then fuzzy|YES     |
 |'add'    |set_filter|ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results added between two dates|YES     |
 |'update' |set_filter|ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results updated between two dates|YES     |
 |'offset'|    |           |YES     |
