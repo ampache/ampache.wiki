@@ -46,7 +46,7 @@ Set your correct channel (and update the PID file to match)
 
 ```
 [Unit]
-Description=My-Ampache-channel
+Description=channel7
 After=network.target remote-fs.target nss-lookup.target
 Documentation=https://github.com/ampache/ampache/wiki/channel-systemd
 
