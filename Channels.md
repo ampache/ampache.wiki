@@ -34,7 +34,7 @@ channel = true
   * *Stream type*: the stream format (= transcode output)
   * *Bitrate*: the stream bitrate
 
-\* A smart playlist built on a remote catalog is not recommended because it will lack full functionality.
+* A smart playlist built on a remote catalog is not recommended because it will lack full functionality.
 
 ## Start a channel
 
@@ -43,3 +43,8 @@ Channels can be started and stopped from the web interface, on the *Channels* pa
 You can also start the channel from your terminal using `php bin/channel_run.inc -c 1 > /dev/null &` where *1* is the channel identifier to start.
 
 If you need more help you can also [run your channel as a service](https://github.com/ampache/ampache/wiki/channel-systemd) using a systemd unit file.
+
+## Access your channel
+
+You can cheat around some of the channel limitations by adding it as a radio station
+![image](https://user-images.githubusercontent.com/1305249/70411288-7eeefa80-1a9d-11ea-9e5a-f6e4c751e9d7.png)
