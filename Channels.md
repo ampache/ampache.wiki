@@ -41,3 +41,5 @@ channel = true
 Channels can be started and stopped from the web interface, on the *Channels* page. This could require additional web server permissions to run shell applications from php.
 
 You can also start the channel from your terminal using `php bin/channel_run.inc -c 1 > /dev/null &` where *1* is the channel identifier to start.
+
+If you need more help you can also [run your channel as a service](https://github.com/ampache/ampache/wiki/channel-systemd) using a systemd unit file.
