@@ -41,6 +41,7 @@
 * [Web player](Web-Player)
 * Missing Albums - Missing!
 * [Channels](Channels)
+  * [Run Channel as a systemd service](channel-systemd)
   * [Ampache on Icecast](Ampache-on-Icecast)
 * [Broadcasts](Broadcasts)
 * [Coherence (3rd party UPnP / DLNA server)](Coherence)
