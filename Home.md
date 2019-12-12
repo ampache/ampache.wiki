@@ -2,18 +2,6 @@
 
 ## Ampache is...
 
-<details> 
-<summary>Heading</summary> 
-<ul> 
-<li> markdown list 1</li>
-<ul>
-<li> nested list 1</li>
-<li> nested list 2</li> 
-</ul> 
-<li> markdown list 2</li> 
-</ul> 
-</details>
-
 * A web based audio/video streaming application and file manager allowing you to access your music & videos from anywhere, using almost any internet enabled device.
 * A back-end for supplying the player of your choice (with http streaming support) with all of your music.
 * Both a front-end and back-end for various Localplay options meaning you can use Ampache to control mpd as well as supply mpd with the music it is to play.
