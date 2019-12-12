@@ -20,7 +20,6 @@
   * [Windows installation guide](Windows-Installation-Guide)
 * [Building your first catalog](Catalog)
 * [Upgrading Ampache](Upgrade)
-* [Clients list](Clients)
 * [TV shows and movies](TV-Shows-and-Movies)
 
 ## Configuration
@@ -46,6 +45,10 @@
 * [Broadcasts](Broadcasts)
 * [Coherence (3rd party UPnP / DLNA server)](Coherence)
 * [Podcasts](Podcasts)
+
+## Ampache Clients
+
+* [Clients list](Clients)
 
 ## Theming
 
