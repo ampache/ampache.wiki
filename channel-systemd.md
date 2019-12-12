@@ -25,7 +25,7 @@ root@web:~# systemctl status ampache-channel7
  Main PID: 24091 (php)
     Tasks: 6 (limit: 4915)
    Memory: 42.1M
-   CGroup: /system.slice/ampache-rebelradio.service
+   CGroup: /system.slice/ampache-channel7.service
            ├─24091 /usr/bin/php -f bin/channel_run.inc -- -c 7 -v
            └─24313 ffmpeg -i /mnt/music/The Grid/(1994) Evolver/105 - Rise.mp3 -vn -b:a 128K -c:a libmp3lame -f mp3 pipe:1
 
