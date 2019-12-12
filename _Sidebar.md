@@ -50,7 +50,7 @@
 
 * [Clients list](Clients)
   * [API Clients](client-api)
-  * [Subsonic Clients](client-subsonic)
+
 ## Theming
 
 * [Theming Ampache](Themes)
