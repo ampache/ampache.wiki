@@ -1,0 +1,27 @@
+## XML-API clients
+
+|                                     Client Name                                      |     Operating Systems     |                                            Description                                            |
+| :----------------------------------------------------------------------------------: | :-----------------------: | :-----------------------------------------------------------------------------------------------: |
+|[Amarok](https://amarok.kde.org/)                           |   Linux / Windows / MAC   |                A powerful cross-platfrom music player with an intuitive interface                 |
+| [Power Ampache](https://f-droid.org/en/packages/com.antoniotari.reactiveampacheapp/) |          Android          |                       Ampache player for Android featuring Material Design                        |
+|[Viridian](http://viridian.daveeddy.com/)                       |           Linux           |                         A dedicated Ampache player for Linux (Abandoned)                          |
+|[Rhythmbox](https://github.com/lotan/rhythmbox-ampache/)               |           Linux           |               Ampache plugin for [Rhythmbox](http://projects.gnome.org/rhythmbox/)                |
+|[Tomahawk](http://www.tomahawk-player.org/)                      |   Linux / Windows / MAC   | Another cross-platform music player, with a focus on streaming from external services (Abandoned) |
+|[Coherence](https://github.com/coherence-project/Coherence)              |      Linux / Windows      |                        UPnP/DLNA Server (Abandoned - seeking a maintaner)                         |
+|                   [Ampdroid](https://github.com/meandor/ampdroid)                    |          Android          |                                Another Ampache player for Android                                 |
+|     [Amplify](https://play.google.com/store/apps/details?id=org.ampache.amplify)     |          Android          |                                Another Ampache player for Android                                 |
+|                           [iAmpache](http://iampache.com/)                           |            iOS            |                           Ampache player for iPhone (Last updated 2010)                           |
+|                     [Amperfy](https://github.com/BLeeEZ/amperfy)                     |            iOS            |        An iOS app written in Swift to interact with an Ampache or Subsonic server. server         |
+|               [iAmp-Mobile](https://github.com/bahamas10/iAmp-Mobile)                |            iOS            |                           Another Ampache player for iPhone (Abandoned)                           |
+|               [Ampacheberry](https://code.google.com/p/ampacheberry/)                |        BlackBerry         |                             Ampache player for BlackBerry (Abandoned)                             |
+|             [Kodi Plugin](https://github.com/lusum/ampache-xbmc-plugin)              | Linux / Windows / Android |                                   Plugin for Kodi Media center                                    |
+
+## Tools and plugins using the API
+
+There are a lot of possibilities with the Ampache API and it's becoming very able to perform a lot of things that weren't possible previously.
+
+|Tool / Library / Plugin|Operating Systems|Description|
+| :-------: | :-------------: | :-------: |
+|[ampache-fm](https://github.com/lachlan-00/ampache-fm)|   Linux   |A Rhythmbox plugin capable of caching locally and syncing playback with Ampache in a format compatible with last.fm |
+|[ampache-scripts](https://github.com/lachlan-00/ampache-scripts)|  Linux tested (Python)   |A collection of scripts for managing Ampache|
+|[python3-ampache](https://github.com/lachlan-00/python3-ampache)|   Linux tested (Python)  |A Python3 library for integrating Ampache into your python programs |
