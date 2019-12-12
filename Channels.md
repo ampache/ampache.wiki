@@ -47,4 +47,14 @@ If you need more help you can also [run your channel as a service](https://githu
 ## Access your channel
 
 You can cheat around some of the channel limitations by adding it as a radio station
-![image](https://user-images.githubusercontent.com/1305249/70411288-7eeefa80-1a9d-11ea-9e5a-f6e4c751e9d7.png)
+![image](https://user-images.githubusercontent.com/1305249/70679985-7dfada80-1ce2-11ea-8631-0ba512ee0a09.png)
+
+## Check the status of your channel
+
+There is a generated status page while the channel is running similar to Icecast.
+
+The link to access this is:
+```
+https://%Server%/channel/%ChannelID%/status.xsl
+```
+![image](https://user-images.githubusercontent.com/1305249/70679866-34aa8b00-1ce2-11ea-99fa-a2a54e777a68.png)
