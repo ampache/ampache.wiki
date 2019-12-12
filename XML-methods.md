@@ -170,6 +170,7 @@ Select the type of search based on the type of data you are searching for. (song
 |added         |Added                |date             |song                 |                                      |
 |updated       |Updated              |date             |song                 |                                      |
 |catalog       |Catalog              |boolean_numeric  |song,album           |                                      |
+|other_user    |Another User         |user_numeric     |song                 |Search if a another user has loved or rated a song|
 |playlist      |Playlist             |boolean_numeric  |song                 |                                      |
 |licensing     |Music License        |boolean_numeric  |song                 |                                      |
 |smartplaylist |Smart Playlist       |boolean_subsearch|song                 |                                      |
@@ -177,16 +178,16 @@ Select the type of search based on the type of data you are searching for. (song
 
 Select your operator (integer only!) based on the type or your selected search
 
-|rule_1_operator|Text / Tags         |Numeric             |Date     |Boolean / Numeric/ Subsearch|Days|              
-|:-------------:|-------------------|---------------------------|---------|--------|-------------------|
-|0              |contains           |is greater than or equal to|before   |is true |before (x) days ago|
-|1              |does not contain   |is less than or equal to   |after    |is false|after (x) days ago |
-|2              |starts with        |is                         |         |        |                   |
-|3              |ends with          |is not                     |         |        |                   |
-|4              |is                 |is greater than            |         |        |                   |
-|5              |is not             |is less than               |         |        |                   |
-|6              |sounds like (Text Only)|                           |         |        |                   |
-|7              |does not sound like (Text Only)|                           |         |        |                   |
+|rule_1_operator|Text / Tags                    |Numeric / user_numeric                       |Date     |Boolean, Numeric, Subsearch / Days|        
+|:-------------:|-------------------------------|---------------------------------------------|---------|----------------------------------|
+|0              |contains                       |is greater than or equal to / has loved      |before   |is true / before (x) days ago     |
+|1              |does not contain               |is less than or equal to / has rated 5 stars |after    |is false / after (x) days ago     |
+|2              |starts with                    |is / has rated 4 stars                       |         |                                  |
+|3              |ends with                      |is not / has rated 3 stars                   |         |                                  |
+|4              |is                             |is greater than / has rated 2 stars          |         |                                  |
+|5              |is not                         |is less than / has rated 1 stars             |         |                                  |
+|6              |sounds like (Text Only)        |                                             |         |                                  |
+|7              |does not sound like (Text Only)|                                             |         |                                  |
 
 Send the correct input based on the type of search.
 
