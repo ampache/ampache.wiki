@@ -1,5 +1,9 @@
 # MySQL FAQ
 
+## PHP7.4 is out and stable
+
+I have tested installs using php7.4 and no extra requirements are needed for installs on 7.4
+
 ## Help Me Use MySQL8 with Ampache
 
 MySQL8 support currently requires a bit of manual configuration outside of Ampache to install.
