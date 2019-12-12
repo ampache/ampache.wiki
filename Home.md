@@ -4,7 +4,6 @@
 
 <details> 
 <summary> Heading </summary>
-
 + markdown list1 
     + nested list 1 
     + nested list 2 
