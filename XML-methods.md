@@ -170,7 +170,7 @@ Select the type of search based on the type of data you are searching for. (song
 |added         |Added                |date             |song                 |                                      |
 |updated       |Updated              |date             |song                 |                                      |
 |catalog       |Catalog              |boolean_numeric  |song,album           |                                      |
-|other_user    |Another User         |user_numeric     |song                 |Search if a another user has loved or rated a song|
+|other_user    |Another User         |user_numeric     |song,album,artist    |Search if a another user has loved or rated a song|
 |playlist      |Playlist             |boolean_numeric  |song                 |                                      |
 |licensing     |Music License        |boolean_numeric  |song                 |                                      |
 |smartplaylist |Smart Playlist       |boolean_subsearch|song                 |                                      |
