@@ -50,3 +50,13 @@ If Ampache reports that your config file is 'unreadable' after upgrading open yo
 #### Migrating from Ampache 3.3.x --> 3.4
 
 Ampache 3.4 Introduces a new config format. Still follow the basic instructions however when attempting to login Ampache will redirect you to a different update page telling you that your ampache.cfg.php is out of date and must be updated. Run the command line script as instructed before continuing.
+
+### Apache rewrite rules
+
+Make sure you don't forget to re-copy over the htaccess rules if you're using Apache.
+
+```
+cp ./rest/.htaccess.dist ./rest/.htaccess
+cp ./play/.htaccess.dist ./play/.htaccess
+cp ./channel/.htaccess.dist ./channel/.htaccess
+```
