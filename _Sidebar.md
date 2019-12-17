@@ -17,7 +17,7 @@
 ## Installation
 
 * [General installation](Installation)
-  * [Web server configuration](Installation#Web-server-configuration)
+  * [Web server configuration](Installation##Web-server-configuration)
   * [Windows installation guide](Windows-Installation-Guide)
 * [Building your first catalog](Catalog)
 * [Upgrading Ampache](Upgrade)
