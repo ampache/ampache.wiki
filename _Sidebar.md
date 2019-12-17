@@ -17,7 +17,6 @@
 ## Installation
 
 * [General installation](Installation)
-  * [Web server configuration](https://github.com/ampache/ampache/wiki/Installation#web-server-configuration)
   * [Windows installation guide](Windows-Installation-Guide)
 * [Building your first catalog](Catalog)
 * [Upgrading Ampache](Upgrade)
