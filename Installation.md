@@ -49,7 +49,7 @@ If you cannot use Composer, you should download the release archive *ampache-x.x
 
 For Mac users ( High Sierra & Mojave) - brew install composer
 
-##Web server configuration
+## Web server configuration
 
 ### Apache
 
