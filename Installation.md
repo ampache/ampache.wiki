@@ -1,5 +1,5 @@
 # Installation
-*  [prerequites](#prerequisites)
+* [prerequites](#prerequisites)
 * [Web Server Configuration](#web-server-configuration)
 
 ## Prerequisites
