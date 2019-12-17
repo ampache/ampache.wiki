@@ -67,3 +67,40 @@ ProtectSystem=yes
 [Install] 
 WantedBy=multi-user.target
 ```
+
+## Restart channel at 23:23:00 each night
+
+There is currently a few issues keeping channels from running continuously. an easy way around this is to just restart the channels each night using a timer and a restart service.
+
+### Timer file
+
+```
+[Unit]
+Description=restart channel_run.service
+
+[Timer]
+OnCalendar=23:23:00
+Unit=channel_restart.service
+
+[Install]
+WantedBy=timer.target
+```
+### Restart Service
+
+```
+[Unit]
+Description=restart channel_run.service
+
+[Service]
+Type=oneshot
+ExecStart=systemctl restart channel_run.service
+```
+
+To enable the service unmask the service and enable the timer
+
+```
+systemctl unmask channel_run.service
+systemctl unmask channel_run.timer
+systemctl enable channel_run.timer
+systemctl start channel_run.timer
+```
