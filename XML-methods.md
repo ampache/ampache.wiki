@@ -219,7 +219,7 @@ This takes a collection of inputs and returns artist objects. This function is d
 
 |Input    |Type|Description|Optional|
 |---------|----|-----------|-------:|
-|'filter' |    |Value is Alpha Match for returned results, may be more than one letter/number|NO      |
+|'filter' |    |Value is Alpha Match for returned results, may be more than one letter/number|YES     |
 |'exact'  |boolean|if true filter is exact rather then fuzzy|YES     |
 |'add'    |set_filter|ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results added between two dates|YES     |
 |'update' |set_filter|ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results updated between two dates|YES     |
@@ -274,7 +274,7 @@ This returns albums based on the provided search filters
 
 |Input    |Type|Description|Optional|
 |---------|----|-----------|-------:|
-|'filter' |string|Value is Alpha Match for returned results, may be more than one letter/number|NO      |
+|'filter' |string|Value is Alpha Match for returned results, may be more than one letter/number|YES     |
 |'exact'  |boolean|if true filter is exact rather then fuzzy|NO      |
 |'add'    |set_filter|ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results added between two dates|YES     |
 |'update' |set_filter|ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results updated between two dates|YES     |
