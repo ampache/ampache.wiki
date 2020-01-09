@@ -10,10 +10,10 @@ This is what I use to host my personal Ampache servers. My first Ampache server 
 
 At a very base level this is what you want to use if you want to host my way. Changing to PHP-FPM in Apache has given me a big speed boost so it's highly recommended! (That's the only advantage I see NGINX having over Apache)
 
-Servers OS: Debian Stable (https://www.debian.org)
-Web Server: Apache2
-PHP Version: 7.4-fpm (https://deb.sury.org/)
-DB Host: Mariadb 10.3
+* Servers OS: Debian Stable (https://www.debian.org)
+* Web Server: Apache2
+* PHP Version: 7.4-fpm (https://deb.sury.org/)
+* DB Host: Mariadb 10.3
 
 ## Host Configuration
 
