@@ -316,8 +316,8 @@ This returns the tags (Genres) based on the specified filter
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |Value is Alpha Match for returned results, may be more than one letter/number|NO      |
-|'exact' |boolean|if true filter is exact rather then fuzzy|NO      |
+|'filter'|    |Value is Alpha Match for returned results, may be more than one letter/number|YES     |
+|'exact' |boolean|if true filter is exact rather then fuzzy|YES     |
 |'offset'|    |           |YES     |
 |'limit' |    |           |YES     |
 
