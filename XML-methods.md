@@ -214,7 +214,8 @@ Send the correct input based on the type of search.
 
 * MINIMUM_API_VERSION=380001
 
-This takes a collection of inputs and returns artist objects. This function is deprecated! (Why it's depreciated i don't know)
+This takes a collection of inputs and returns artist objects.
+
 @param array $input
 
 |Input    |Type|Description|Optional|
