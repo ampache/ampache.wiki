@@ -15,7 +15,7 @@
 |                     [Amperfy](https://github.com/BLeeEZ/amperfy)                     |            iOS            |        An iOS app written in Swift to interact with an Ampache or Subsonic server. server         |
 |               [iAmp-Mobile](https://github.com/bahamas10/iAmp-Mobile)                |            iOS            |                           Another Ampache player for iPhone (Abandoned)                           |
 |               [Ampacheberry](https://code.google.com/p/ampacheberry/)                |        BlackBerry         |                             Ampache player for BlackBerry (Abandoned)                             |
-|             [Kodi Plugin](https://github.com/lusum/ampache-xbmc-plugin)              | Linux / Windows / Android |                                   Plugin for Kodi Media center                                    |
+|             [Kodi Plugin](https://github.com/ampache/ampache-xbmc-plugin)              | Linux / Windows / Android |                                   Plugin for Kodi Media center                                    |
 
 ## Tools and plugins using the API
 
