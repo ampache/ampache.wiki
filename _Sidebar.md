@@ -36,7 +36,7 @@
   * [MPD](MPD)
   * [HttpQ](HttpQ)
   * [VLC](VLC)
-  * [Kodi](https://github.com/lusum/ampache-xbmc-plugin)
+  * [Kodi](https://github.com/ampache/ampache-xbmc-plugin)
 * [Democratic playback](Democratic)
 * [Web player](Web-Player)
 * Missing Albums - Missing!
