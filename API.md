@@ -103,32 +103,8 @@ If you get successfully this XML message, you can now add your server on a Subso
 
 ## Plex API
 
-Your Ampache server can be accessed through Plex API but there is some prerequisite for that:
-
-* You must enable _Plex Backend_ in System settings.
-* Default configuration is for Apache web server, you have to adapt /plex/.htaccess script for your web server if you're not using Apache
-* Url rewriting Apache mod must be enabled
-* You have to setup a dedicated Virtual Host for Plex backend pointing to /plex subdirectory, and listen on port 32400 (recommended). Vhost example:
-
-```AmpacheConf
-<VirtualHost *:32400>
-    DocumentRoot /var/local/ampache/plex/
-
-    Alias /: /var/local/ampache/plex/
-
-    <Directory "/var/local/ampache/plex/">
-        Options Indexes FollowSymLinks MultiViews
-        AllowOverride all
-        Require all granted
-    </Directory>
-</VirtualHost>
-```
-
-* Access control and XML-API must be enabled
-* *http_host* and *http_port*settings in ampache.cfg.php must be configured. You should also configure *local_web_path* setting.
-* PHP cUrl mod must be installed
-* Plex users are linked to Ampache users based on e-mail address. Setup correctly your user email address or disable this feature in the following management interface.
-* Administrate and publish the server to myPlex with `http://localhost:32400/web`
+Plex has become closed source to the point that we are unable to support this backend.
+It has been removed in v4.x.x
 
 ## DAAP API
 
