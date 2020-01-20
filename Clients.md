@@ -23,9 +23,7 @@ Check out the [API Client](https://github.com/ampache/ampache/wiki/client-api) p
 
 Ampache provides a [Subsonic](http://www.subsonic.org/pages/index.jsp) API backend. This makes it compatible with any Subsonic client. Check out the official list of [Subsonic Apps](http://www.subsonic.org/pages/apps.jsp).
 
-## Plex API clients
-
-Prior to version 4.0, Ampache provided a Plex API to use with Plex clients. However it has become obsolete, and removed from Ampache.
+Refer to the [Subsonic](https://github.com/ampache/ampache/wiki/subsonic) wiki pages for information about how Ampache implements the API.
 
 ## UPnP/DLNA clients
 
