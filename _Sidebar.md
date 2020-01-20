@@ -39,6 +39,7 @@
   * [Kodi](https://github.com/ampache/ampache-xbmc-plugin)
 * [Democratic playback](Democratic)
 * [Web player](Web-Player)
+* [Subsonic](subsonic)
 * Missing Albums - Missing!
 * [Channels](Channels)
   * [Run Channel as a systemd service](channel-systemd)
