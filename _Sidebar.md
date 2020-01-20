@@ -29,7 +29,8 @@
   * [Access Control Lists](ACL)
   * [Ampache remote catalogs](API-RPC)
   * [LDAP authentication](LDAP)
-  * [Using an API (Ampache, Subsonic, Plex, UPnP, DAAP, WebDAV)](API)
+  * [Using an API (Ampache, UPnP, DAAP, WebDAV)](API)
+  * [Subsonic](subsonic)
   * [Command Line Tools](CLI)
 * [Transcoding](Transcoding)
 * [Localplay](Localplay)
@@ -39,7 +40,6 @@
   * [Kodi](https://github.com/ampache/ampache-xbmc-plugin)
 * [Democratic playback](Democratic)
 * [Web player](Web-Player)
-* [Subsonic](subsonic)
 * Missing Albums - Missing!
 * [Channels](Channels)
   * [Run Channel as a systemd service](channel-systemd)
