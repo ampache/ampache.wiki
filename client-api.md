@@ -2,7 +2,7 @@
 
 |                                     Client Name                                      |     Operating Systems     |                                            Description                                            |
 | :----------------------------------------------------------------------------------: | :-----------------------: | :-----------------------------------------------------------------------------------------------: |
-|[Amarok](https://amarok.kde.org/)                           |   Linux / Windows / MAC   |                A powerful cross-platfrom music player with an intuitive interface                 |
+|[Amarok](https://amarok.kde.org/)                           |   Linux / Windows / MAC / Android   |                A powerful cross-platfrom music player with an intuitive interface                 |
 |[Amproid](https://play.google.com/store/apps/details?id=com.pppphun.amproid&hl=en)                           |   Android   |     Android client, complete with equalizer and Android Auto support.     |
 | [Power Ampache](https://f-droid.org/en/packages/com.antoniotari.reactiveampacheapp/) |          Android          |                       Ampache player for Android featuring Material Design                        |
 |[Viridian](http://viridian.daveeddy.com/)                       |           Linux           |                         A dedicated Ampache player for Linux (Abandoned)                          |
