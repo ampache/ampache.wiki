@@ -2,12 +2,12 @@
 
 |                                     Client Name                                      |     Operating Systems     |                                            Description                                            |
 | :----------------------------------------------------------------------------------: | :-----------------------: | :-----------------------------------------------------------------------------------------------: |
-|[Amarok](https://amarok.kde.org/)                           |   Linux / Windows / MAC / Android   |                A powerful cross-platfrom music player with an intuitive interface                 |
+|[Amarok](https://amarok.kde.org/)                           |   Linux / Windows / MAC   |                A powerful cross-platfrom music player with an intuitive interface                 |
 |[Amproid](https://play.google.com/store/apps/details?id=com.pppphun.amproid&hl=en)                           |   Android   |     Android client, complete with equalizer and Android Auto support.     |
 | [Power Ampache](https://f-droid.org/en/packages/com.antoniotari.reactiveampacheapp/) |          Android          |                       Ampache player for Android featuring Material Design                        |
 |[Viridian](http://viridian.daveeddy.com/)                       |           Linux           |                         A dedicated Ampache player for Linux (Abandoned)                          |
 |[Rhythmbox](https://github.com/lotan/rhythmbox-ampache/)               |           Linux           |               Ampache plugin for [Rhythmbox](http://projects.gnome.org/rhythmbox/)                |
-|[Tomahawk](http://www.tomahawk-player.org/)                      |   Linux / Windows / MAC   | Another cross-platform music player, with a focus on streaming from external services (Abandoned) |
+|[Tomahawk](http://www.tomahawk-player.org/)                      |   Linux / Windows / MAC / Android   | Another cross-platform music player, with a focus on streaming from external services (Abandoned) |
 |[Coherence](https://github.com/coherence-project/Coherence)              |      Linux / Windows      |                        UPnP/DLNA Server (Abandoned - seeking a maintaner)                         |
 |                   [Ampdroid](https://github.com/meandor/ampdroid)                    |          Android          |                                Another Ampache player for Android                                 |
 |     [Amplify](https://play.google.com/store/apps/details?id=org.ampache.amplify)     |          Android          |                                Another Ampache player for Android                                 |
