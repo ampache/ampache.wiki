@@ -176,11 +176,11 @@ Select the type of search based on the type of data you are searching for. (song
 |playlist      |Playlist             |boolean_numeric  |song                 |                                      |
 |licensing     |Music License        |boolean_numeric  |song                 |                                      |
 |smartplaylist |Smart Playlist       |boolean_subsearch|song                 |                                      |
-|metadata      |Metadata             |multiple         |song                 |                                      |
+|metadata      |Metadata             |metadata (multiple types)|song                 |                                      |
 
 Select your operator (integer only!) based on the type or your selected search
 
-|rule_1_operator|Text / Tags                    |Numeric / user_numeric                       |Date     |Boolean, Numeric, Subsearch / Days|        
+|rule_1_operator|Text / Tags / Metadata          |Numeric / user_numeric                       |Date     |Boolean, Numeric, Subsearch / Days|        
 |:-------------:|-------------------------------|---------------------------------------------|---------|----------------------------------|
 |0              |contains                       |is greater than or equal to / has loved      |before   |is true / before (x) days ago     |
 |1              |does not contain               |is less than or equal to / has rated 5 stars |after    |is false / after (x) days ago     |
