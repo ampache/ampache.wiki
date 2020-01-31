@@ -220,11 +220,12 @@ Currently there is not a simple way to identify what metadata types you have sav
 |12 | is greater than |
 |13 |is less than |
 
-* To search a mixed type like metadata you must search using 4 rules.
+To search a mixed type like metadata you must search using 4 rules.
+* Search rule 1 for band containing 'Prodigy', Search Rule 2 for bbm > 120
   * rule name (e.g. rule_1['metadata'], rule_2['metadata'])
   * rule operator (e.g. rule_1_operator[0], rule_2_operator[12])
-  * rule input (e.g. rule_1_input['Prodigy'], rule_2_input['Land'])
-  * rule subtype (e.g. rule_1_subtype['4'], rule_2_subtype['120'])
+  * rule input (e.g. rule_1_input['Prodigy'], rule_2_input['120'])
+  * rule subtype (e.g. rule_1_subtype['4'], rule_2_subtype['9'])
 
 @param array $input
 
