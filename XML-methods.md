@@ -3,7 +3,7 @@
 ## Current Version
 
 * Master 400003
-* Develop 400003
+* Develop 400004
 
 ## set_filter
 
@@ -190,6 +190,7 @@ Select your operator (integer only!) based on the type or your selected search
 |5              |is not                         |is less than / has rated 1 stars             |         |                                  |
 |6              |sounds like (Text Only)        |                                             |         |                                  |
 |7              |does not sound like (Text Only)|                                             |         |                                  |
+
 Send the correct input based on the type of search.
 
 |rule_1_input|
@@ -224,7 +225,6 @@ Currently there is not a simple way to identify what metadata types you have sav
   * rule operator (e.g. rule_1_operator[0], rule_2_operator[12])
   * rule input (e.g. rule_1_input['Prodigy'], rule_2_input['Land'])
   * rule subtype (e.g. rule_1_subtype['4'], rule_2_subtype['120'])
-
 
 @param array $input
 
