@@ -66,7 +66,7 @@ Some features requires url rewriting to work correctly. It is highly recommended
 
 * `/rest/.htaccess.dist` => `/rest/.htaccess`
 * `/play/.htaccess.dist` => `/play/.htaccess`
-* `/channel/.htaccess.dist => /channel/.htaccess`
+* `/channel/.htaccess.dist` => `/channel/.htaccess`
 
 ### Nginx
 
