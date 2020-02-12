@@ -64,9 +64,9 @@ Some features requires url rewriting to work correctly. It is highly recommended
 * Check that Ampache website is allowed to override Apache settings (`AllowOverride All` in vhost config file for instance).
 * After Ampache installation, check that .htaccess files are installed properly. If not, copy the following files as bellow and edit them to match your Ampache public address (eg., `RewriteRule ^(/[^/]+|[^/]+/|/?)$ /play/index.php` become `RewriteRule ^(/[^/]+|[^/]+/|/?)$ /ampache/play/index.php` if your Ampache public url is `http://localhost/ampache/`).
 
-* /rest/.htaccess.dist => /rest/.htaccess
-* /play/.htaccess.dist => /play/.htaccess
-* /channel/.htaccess.dist => /channel/.htaccess
+* `/rest/.htaccess.dist` => `/rest/.htaccess`
+* `/play/.htaccess.dist` => `/play/.htaccess`
+* `/channel/.htaccess.dist => /channel/.htaccess`
 
 ### Nginx
 
