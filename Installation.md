@@ -20,8 +20,8 @@ o a tarball.
 
 These commands will check out the latest ampache code without having to download or unpack a zip file:
 
-* `git clone -b master <https://github.com/ampache/ampache.git> ampache`
-* `git clone -b develop <https://github.com/ampache/ampache.git> ampache`
+* `git clone -b master https://github.com/ampache/ampache.git ampache`
+* `git clone -b develop https://github.com/ampache/ampache.git ampache`
 
 ## Emplacement
 
