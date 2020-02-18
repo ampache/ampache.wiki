@@ -52,6 +52,7 @@
 
 * [Clients list](Clients)
   * [API Clients](client-api)
+* [Demo Server](demo-server)
 
 ## Theming
 
