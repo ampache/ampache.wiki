@@ -25,7 +25,7 @@ It's locked down to a limited set of features but is a good way of understanding
 
 * Log in
 * Stream creative commons music
-* Stream from creative commons internat radio stations
+* Stream from creative commons internet radio stations
 * Use playlists and smartlists
 * Connect using the Ampache API
 * Connect using the Subsonic API
