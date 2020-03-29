@@ -26,7 +26,7 @@ root@web:~# systemctl status ampache-channel7
     Tasks: 6 (limit: 4915)
    Memory: 42.1M
    CGroup: /system.slice/ampache-channel7.service
-           ├─24091 /usr/bin/php -f bin/channel_run.inc -- -c 7 -v
+           ├─24091 /usr/bin/php bin/channel_run.inc -- -c 7 -v
            └─24313 ffmpeg -i /mnt/music/The Grid/(1994) Evolver/105 - Rise.mp3 -vn -b:a 128K -c:a libmp3lame -f mp3 pipe:1
 
 Dec 09 15:39:34 web systemd[1]: Started rebelradio.
@@ -58,7 +58,7 @@ User=www-data
 Group=www-data
 Restart=always
 RestartSec=3
-ExecStart= php -f bin/channel_run.inc -- -c 7 -v
+ExecStart= php bin/channel_run.inc -- -c 7 -v
 PIDFile=/run/php/ampache7.pid 
 ExecReload=/bin/kill -HUP $MAINPID
 WorkingDirectory=/var/www/html
