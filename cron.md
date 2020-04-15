@@ -8,7 +8,7 @@ By default Ampache tries to do everything at once but lets do things a bit smart
 
 ## Process
 
-First up; Make sure you've enabled the memory cache in your config file.
+First up; make sure you've enabled the memory cache in your config file.
 ![image](https://user-images.githubusercontent.com/1305249/79297410-65653000-7f21-11ea-98f8-76184a7f14b5.png)
 
 Then enable the cron_cache option in the Admin settings page.
