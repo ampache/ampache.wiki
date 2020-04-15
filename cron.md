@@ -89,12 +89,3 @@ Unit=ampache_cron.service
 [Install]
 WantedBy=timer.target
 ```
-
-To enable the service unmask the service and enable the timer
-
-```
-systemctl unmask channel_run.service
-systemctl unmask channel_run.timer
-systemctl enable channel_run.timer
-systemctl start channel_run.timer
-```
