@@ -32,6 +32,7 @@
   * [Using an API (Ampache, UPnP, DAAP, WebDAV)](API)
   * [Subsonic](subsonic)
   * [Command Line Tools](CLI)
+  * [Cron and Caching](cron)
 * [Transcoding](Transcoding)
 * [Localplay](Localplay)
   * [MPD](MPD)
@@ -40,7 +41,6 @@
   * [Kodi](https://github.com/ampache/ampache-xbmc-plugin)
 * [Democratic playback](Democratic)
 * [Web player](Web-Player)
-* Missing Albums - Missing!
 * [Channels](Channels)
   * [Run Channel as a systemd service](channel-systemd)
   * [Ampache on Icecast](Ampache-on-Icecast)
@@ -65,6 +65,6 @@
 * [Localplay API](Localplay-API)
 * [XML API documentation](XML-API)
   * [XML API method list](XML-methods)
-  * [Example XML Responses](https://github.com/lachlan-00/python3-ampache/tree/master/docs/xml-responses)
+  * [Example XML Responses](https://github.com/ampache/python3-ampache/tree/master/docs/xml-responses)
 * [Translating Ampache](https://github.com/ampache/ampache/blob/master/locale/base/TRANSLATIONS.md)
 * [Enhancement Requests](Enhancement-Requests)
