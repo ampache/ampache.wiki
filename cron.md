@@ -16,7 +16,7 @@ Then enable the cron_cache option in the Admin settings page.
 
 * Copy or create the unit file and timer using the example below. (Edit to match your web path and web user.)
 ```
-sudo cp /var/www/html/docs/examples/amapche_cron.* /etc/systemd/system/
+sudo cp /var/www/html/docs/examples/ampache_cron.* /etc/systemd/system/
 ```
 * Enable the service and timer.
 ```
