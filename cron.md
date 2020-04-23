@@ -89,3 +89,68 @@ Unit=ampache_cron.service
 [Install]
 WantedBy=timer.target
 ```
+
+## Scheduled Task for Windows (ampache_cron.xml)
+
+For Windows servers you can do the same thing just using the inbuilt Windows [task scheduler](https://docs.microsoft.com/en-au/windows/win32/taskschd/task-scheduler-start-page?redirectedfrom=MSDN)
+
+This example files uses the same path as the [Windows Installation Guide](https://github.com/ampache/ampache/wiki/Windows-Installation-Guide) make sure you update the file after importing to match your environment.
+
+```
+<?xml version="1.0" encoding="UTF-16"?>
+<Task version="1.2" xmlns="http://schemas.microsoft.com/windows/2004/02/mit/task">
+  <RegistrationInfo>
+    <Date>2020-04-23T15:03:41.4222785</Date>
+    <Author>DESKTOP-AVHVJ8Q\user</Author>
+    <URI>\Ampache_Cron</URI>
+  </RegistrationInfo>
+  <Triggers>
+    <CalendarTrigger>
+      <Repetition>
+        <Interval>PT1H</Interval>
+        <Duration>P1D</Duration>
+        <StopAtDurationEnd>false</StopAtDurationEnd>
+      </Repetition>
+      <StartBoundary>2020-04-23T03:00:00</StartBoundary>
+      <ExecutionTimeLimit>PT30M</ExecutionTimeLimit>
+      <Enabled>true</Enabled>
+      <ScheduleByDay>
+        <DaysInterval>1</DaysInterval>
+      </ScheduleByDay>
+    </CalendarTrigger>
+  </Triggers>
+  <Principals>
+    <Principal id="Author">
+      <UserId>S-1-5-21-265541621-1343530117-3658157868-1001</UserId>
+      <LogonType>S4U</LogonType>
+      <RunLevel>LeastPrivilege</RunLevel>
+    </Principal>
+  </Principals>
+  <Settings>
+    <MultipleInstancesPolicy>IgnoreNew</MultipleInstancesPolicy>
+    <DisallowStartIfOnBatteries>true</DisallowStartIfOnBatteries>
+    <StopIfGoingOnBatteries>true</StopIfGoingOnBatteries>
+    <AllowHardTerminate>true</AllowHardTerminate>
+    <StartWhenAvailable>false</StartWhenAvailable>
+    <RunOnlyIfNetworkAvailable>false</RunOnlyIfNetworkAvailable>
+    <IdleSettings>
+      <StopOnIdleEnd>true</StopOnIdleEnd>
+      <RestartOnIdle>false</RestartOnIdle>
+    </IdleSettings>
+    <AllowStartOnDemand>true</AllowStartOnDemand>
+    <Enabled>true</Enabled>
+    <Hidden>false</Hidden>
+    <RunOnlyIfIdle>false</RunOnlyIfIdle>
+    <WakeToRun>false</WakeToRun>
+    <ExecutionTimeLimit>PT72H</ExecutionTimeLimit>
+    <Priority>7</Priority>
+  </Settings>
+  <Actions Context="Author">
+    <Exec>
+      <Command>C:\Bitnami\wampstack-7.3.6-2\php\php.exe</Command>
+      <Arguments>bin\cron.inc</Arguments>
+      <WorkingDirectory>C:\Bitnami\wampstack-7.3.6-2\apache2\htdocs</WorkingDirectory>
+    </Exec>
+  </Actions>
+</Task>
+```
