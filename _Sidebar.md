@@ -66,8 +66,6 @@
 * [Ampache API](Ampache-API)
   * [API method list](API-methods)
   * [XML documentation](XML-methods)
-  * [XML Responses](https://github.com/ampache/python3-ampache/tree/master/docs/xml-responses)
   * [JSON documentation](JSON-methods)
-  * [JSON Responses](https://github.com/ampache/python3-ampache/tree/master/docs/json-responses)
 * [Translating Ampache](https://github.com/ampache/ampache/blob/master/locale/base/TRANSLATIONS.md)
 * [Enhancement Requests](Enhancement-Requests)
