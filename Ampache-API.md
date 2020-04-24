@@ -1,6 +1,9 @@
 # Ampache's XML (& JSON!) API
 
-Draft API docs are being migrated to Ampache.org [here](http://ampache.org/api.html)
+Draft API docs are being migrated to Ampache.org
+
+* [xml here](http://ampache.org/api-xml.html)
+* [json here](http://ampache.org/api-json.html)
 
 **Compatible Versions:** _>= 350001_
 
