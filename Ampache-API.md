@@ -1,4 +1,4 @@
-# Ampache's XML API
+# Ampache's XML (& JSON!) API
 
 Draft API docs are being migrated to Ampache.org [here](http://ampache.org/api.html)
 
