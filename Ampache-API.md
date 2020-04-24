@@ -2,6 +2,7 @@
 
 Draft API docs are being migrated to Ampache.org
 
+* [This page here](http://ampache.org/api.html)
 * [xml here](http://ampache.org/api-xml.html)
 * [json here](http://ampache.org/api-json.html)
 
