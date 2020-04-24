@@ -1,5 +1,9 @@
 # XML Methods
 
+Lets go through come calls and examples that you can do for each XML method.
+
+Remember that Binary data methods will not return xml; just the file/data you have requested.
+
 ## Non-Data Methods
 
 ## handshake
