@@ -64,7 +64,7 @@
 * [Code philosophy](Code-Philosophy)
 * [Localplay API](Localplay-API)
 * [XML API documentation](XML-API)
-  * [API method list](XML-methods)
+  * [API method list](API-methods)
   * [XML Responses](https://github.com/ampache/python3-ampache/tree/master/docs/xml-responses)
   * [JSON Responses](https://github.com/ampache/python3-ampache/tree/master/docs/json-responses)
 * [Translating Ampache](https://github.com/ampache/ampache/blob/master/locale/base/TRANSLATIONS.md)
