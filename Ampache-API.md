@@ -129,7 +129,10 @@ All methods must be passed as `action=METHODNAME`. All methods except the `hands
 
 You can also pass it `limit=none` to overcome the `limit` limitation and return **all** the matching elements.
 
-Refer to the [XML-methods](https://github.com/ampache/ampache/wiki/XML-methods) page for further information regarding  each method
+For more in depth information regarding the different api servers you can view the following documentation pages.
+
+* [XML Documentation](XML-methods) page.
+* [JSON Documentation](JSON-methods) page.
 
 ### Non-Data Methods
 
@@ -204,21 +207,23 @@ For the purpose of this example the Ampache host is 'localhost' and the path to 
 ### Requesting all genres whose name starts with Rock
 
 XML
-`http://localhost/ampache/server/xml.server.php?action=tags&auth=1234567890123456789012345678901&filter=Rock`
+```
+http://localhost/ampache/server/xml.server.php?action=tags&auth=1234567890123456789012345678901&filter=Rock
+```
 
 JSON
-`http://localhost/ampache/server/json.server.php?action=tags&auth=1234567890123456789012345678901&filter=Rock`
+```
+http://localhost/ampache/server/json.server.php?action=tags&auth=1234567890123456789012345678901&filter=Rock
+```
 
 ### Requesting all song titles, with an offset of 5000
 
 XML
-`http://localhost/ampache/server/xml.server.php?action=songs&auth=12345678901234567890123456789012&offset=5000`
+```
+http://localhost/ampache/server/xml.server.php?action=songs&auth=12345678901234567890123456789012&offset=5000
+```
 
 JSON
-`http://localhost/ampache/server/json.server.php?action=songs&auth=12345678901234567890123456789012&offset=5000`
-
-## API Documentation and Examples
-
-For XML api clients check out the [XML Documentation](XML-methods) page.
-
-For JSON api clients check out the [JSON Documentation](JSON-methods) page.
+```
+http://localhost/ampache/server/json.server.php?action=songs&auth=12345678901234567890123456789012&offset=5000
+```
