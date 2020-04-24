@@ -80,6 +80,7 @@ Optionally, you can also provide geolocation information `&geo_latitude=$latitud
 
 If your authenticated User and IP match a row in the Access List the following will be returned.
 
+For XML
 ```XML
 <?xml version="1.0" encoding="UTF-8" ?>
 <root>
@@ -96,6 +97,24 @@ If your authenticated User and IP match a row in the Access List the following w
 	<videos><![CDATA[0]]></videos>
 	<catalogs><![CDATA[4]]></catalogs>
 </root>
+```
+
+For JSON
+```JSON
+{
+    "auth": "%AUTHENTICATION TOKEN%",
+    "api": "%APIVERSION%",
+    "session_expire": "2020-01-28T13:59:24+10:00",
+    "update": "2020-01-24T19:29:35+10:00",
+    "add": "2020-01-28T04:49:18+10:00",
+    "clean": "2020-01-28T04:47:28+10:00",
+    "songs": "274209",
+    "albums": "26275",
+    "artists": "11275",
+    "playlists": 31,
+    "videos": "0",
+    "catalogs": "4"
+}
 ```
 
 All future interactions with the Ampache API must include the `AUTHENTICATION_TOKEN` as a `GET` variable named `auth`.
@@ -184,11 +203,19 @@ For the purpose of this example the Ampache host is 'localhost' and the path to 
 
 ### Requesting all genres whose name starts with Rock
 
+XML
 `http://localhost/ampache/server/xml.server.php?action=tags&auth=1234567890123456789012345678901&filter=Rock`
+
+JSON
+`http://localhost/ampache/server/json.server.php?action=tags&auth=1234567890123456789012345678901&filter=Rock`
 
 ### Requesting all song titles, with an offset of 5000
 
-`localhost/ampache/server/xml.server.php?action=songs&auth=12345678901234567890123456789012&offset=5000`
+XML
+`http://localhost/ampache/server/xml.server.php?action=songs&auth=12345678901234567890123456789012&offset=5000`
+
+JSON
+`http://localhost/ampache/server/json.server.php?action=songs&auth=12345678901234567890123456789012&offset=5000`
 
 ## XML Document Examples
 
