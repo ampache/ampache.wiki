@@ -63,7 +63,7 @@
 * [Coding standards](Coding-Standards)
 * [Code philosophy](Code-Philosophy)
 * [Localplay API](Localplay-API)
-* [Ampache API documentation](Ampache-API)
+* [Ampache API](Ampache-API)
   * [API method list](API-methods)
   * [XML documentation](XML-methods)
   * [JSON documentation](JSON-methods)
