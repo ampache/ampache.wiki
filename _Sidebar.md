@@ -64,7 +64,6 @@
 * [Code philosophy](Code-Philosophy)
 * [Localplay API](Localplay-API)
 * [Ampache API](Ampache-API)
-  * [API method list](API-methods)
   * [XML documentation](XML-methods)
   * [JSON documentation](JSON-methods)
 * [Translating Ampache](https://github.com/ampache/ampache/blob/master/locale/base/TRANSLATIONS.md)
