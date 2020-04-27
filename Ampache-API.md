@@ -174,6 +174,9 @@ For more in depth information regarding the different api servers you can view t
 * playlist_add_song (CHANGED_IN_API_VERSION=400001)
 * playlist_remove_song (CHANGED_IN_API_VERSION=400001)
 * playlist_generate (MINIMUM_API_VERSION=400001)
+* shares (MINIMUM_API_VERSION=400005)
+* share (MINIMUM_API_VERSION=400005)
+* get_similar (MINIMUM_API_VERSION=400005)
 * search_songs
 * videos
 * video
