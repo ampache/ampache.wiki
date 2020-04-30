@@ -3753,7 +3753,8 @@ This searches the shares and returns... shares
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |Value is Alpha Match for Song Title, Artist Name, Album Name, Genre Name returns song XML|NO      |
+|'filter'|    |Value is Alpha Match for Song Title, Artist Name, Album Name, Genre Name returns song XML|YES     |
+|'exact' |    |0, 1 boolean to match the exact filter string|YES     |
 |'offset'|    |           |YES     |
 |'limit' |    |           |YES     |
 
