@@ -2,7 +2,7 @@
 
 Lets go through come calls and examples that you can do for each JSON method.
 
-Remember that Binary data methods will not return xml; just the file/data you have requested.
+Remember that Binary data methods will not return JSON; just the file/data you have requested.
 
 ## Non-Data Methods
 
