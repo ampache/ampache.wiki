@@ -87,7 +87,7 @@ OnCalendar=*:0/15
 Unit=ampache_cron.service
 
 [Install]
-WantedBy=timer.target
+WantedBy=timers.target
 ```
 
 ## Scheduled Task for Windows (ampache_cron.xml)
