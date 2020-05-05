@@ -145,6 +145,7 @@ For more in depth information regarding the different api servers you can view t
 * goodbye (MINIMUM_API_VERSION=400001)
 * url_to_song
 * check_parameter (MINIMUM_API_VERSION=400001)
+* message (MINIMUM_API_VERSION=410001)
 
 ### Data Methods
 
@@ -164,7 +165,7 @@ For more in depth information regarding the different api servers you can view t
 * songs
 * song
 * advanced_search (CHANGED_IN_API_VERSION=400001)
-* stats (Changed in 400001 `filter` added)
+* stats (CHANGED_IN_API_VERSION=400001 `filter` added)
 * playlists
 * playlist
 * playlist_songs
@@ -174,9 +175,22 @@ For more in depth information regarding the different api servers you can view t
 * playlist_add_song (CHANGED_IN_API_VERSION=400001)
 * playlist_remove_song (CHANGED_IN_API_VERSION=400001)
 * playlist_generate (MINIMUM_API_VERSION=400001)
-* shares (MINIMUM_API_VERSION=400005)
-* share (MINIMUM_API_VERSION=400005)
-* get_similar (MINIMUM_API_VERSION=400005)
+* shares (MINIMUM_API_VERSION=410001)
+* share (MINIMUM_API_VERSION=410001)
+* share_create (MINIMUM_API_VERSION=410001)
+* share_edit (MINIMUM_API_VERSION=410001)
+* share_delete (MINIMUM_API_VERSION=410001)
+* get_similar (MINIMUM_API_VERSION=410001)
+* podcasts (MINIMUM_API_VERSION=410001)
+* podcast (MINIMUM_API_VERSION=410001)
+* podcast_create (MINIMUM_API_VERSION=410001)
+* podcast_edit (MINIMUM_API_VERSION=410001)
+* podcast_delete (MINIMUM_API_VERSION=410001)
+* podcast_episodes (MINIMUM_API_VERSION=410001)
+* podcast_episode (MINIMUM_API_VERSION=410001)
+* podcast_episode_delete (MINIMUM_API_VERSION=410001)
+* catalog (MINIMUM_API_VERSION=410001)
+* catalogs (MINIMUM_API_VERSION=410001)
 * search_songs
 * videos
 * video
@@ -201,6 +215,7 @@ For more in depth information regarding the different api servers you can view t
 * update_from_tags (MINIMUM_API_VERSION=400001)
 * update_artist_info (MINIMUM_API_VERSION=400001)
 * update_art (MINIMUM_API_VERSION=400001)
+* update_podcast (MINIMUM_API_VERSION=410001)
 
 ### Control Methods
 
