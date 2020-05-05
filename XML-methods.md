@@ -3704,7 +3704,7 @@ ID
 
 ## shares
 
-* MINIMUM_API_VERSION=400005
+* MINIMUM_API_VERSION=410001
 
 This searches the shares and returns... shares
 @param array $input
@@ -3741,14 +3741,14 @@ This searches the shares and returns... shares
 
 ## share
 
-* (MINIMUM_API_VERSION=400005
+* MINIMUM_API_VERSION=410001
 
 Return shares by UID
 @param array $input
 
 |Input   |Type|Description|Optional|
 |--------|----|-----------|-------:|
-|'filter'|    |UID of Share, returns song JSON 	NO|NO      |
+|'filter'|    |UID of Share, returns song XML|NO      |
 
 ```XML
 <?xml version="1.0" encoding="UTF-8" ?>
@@ -3773,9 +3773,60 @@ Return shares by UID
 </root>
 ```
 
+## share_create
+
+* MINIMUM_API_VERSION=410001
+
+Create a public url that can be used by anyone to stream media.
+Takes the file id with optional description and expires parameters.
+
+@param array $input
+|Input   |Type|Description|Optional|
+|--------|----|-----------|-------:|
+|'filter'|    |UID of object you are sharing| NO      |
+|'type'  |string|object_type|NO|
+|'description'|string|description (will be filled for you if empty)|YES|
+|'expires'|integer|days to keep active|YES|
+
+```XML
+```
+
+## share_edit
+
+* MINIMUM_API_VERSION=410001
+
+Update the description and/or expiration date for an existing share.
+Takes the share id to update with optional description and expires parameters.
+
+@param array $input
+|Input   |Type|Description|Optional|
+|--------|----|-----------|-------:|
+|'filter'|string|Alpha-numeric search term| NO      |
+|'stream'|boolean|0, 1|YES|
+|'download'|boolean|0, 1|YES|
+|'expires'|integer|number of whole days before expiry|YES|
+|'description'|string|update description|YES|
+
+```XML
+```
+
+## share_delete
+
+* MINIMUM_API_VERSION=410001
+
+Delete an existing share.
+
+@param array $input
+|Input   |Type|Description|Optional|
+|--------|----|-----------|-------:|
+|'filter'|    |UID of Share to delete|NO      |
+
+```XML
+```
+
 ## get_similar
 
-* MINIMUM_API_VERSION=400005
+* MINIMUM_API_VERSION=410001
 
 Return similar artist id's or similar song ids compared to the input filter
 @param array $input
@@ -4139,6 +4190,121 @@ ALBUM
 </album>
 </root>
 ```
+
+## podcasts
+
+* MINIMUM_API_VERSION=410001
+
+Get information about podcasts
+@param array $input
+
+|Input  |Type|Description|Optional|
+|-------|----|-----------|-------:|
+|''     |    |           |NO      |
+
+```XML
+```
+
+## podcast
+
+* MINIMUM_API_VERSION=410001
+
+Get the podcast from it's id.
+@param array $input
+
+|Input  |Type|Description|Optional|
+|-------|----|-----------|-------:|
+|''     |    |           |NO      |
+
+```XML
+```
+
+## podcast_create
+
+* MINIMUM_API_VERSION=410001
+
+Create a podcast that can be used by anyone to stream media.
+Takes the url and catalog parameters.
+@param array $input
+
+|Input  |Type|Description|Optional|
+|-------|----|-----------|-------:|
+|''     |    |           |NO      |
+
+```XML
+```
+
+## podcast_edit
+
+* MINIMUM_API_VERSION=410001
+
+Update the description and/or expiration date for an existing podcast.
+Takes the podcast id to update with optional description and expires parameters.
+@param array $input
+
+|Input  |Type|Description|Optional|
+|-------|----|-----------|-------:|
+|''     |    |           |NO      |
+
+```XML
+```
+
+## podcast_delete
+
+* MINIMUM_API_VERSION=410001
+
+Delete an existing podcast.
+@param array $input
+
+|Input  |Type|Description|Optional|
+|-------|----|-----------|-------:|
+|''     |    |           |NO      |
+
+```XML
+```
+
+## podcast_episodes
+
+* MINIMUM_API_VERSION=410001
+
+This returns the episodes for a podcast
+@param array $input
+
+|Input  |Type|Description|Optional|
+|-------|----|-----------|-------:|
+|''     |    |           |NO      |
+
+```XML
+```
+
+## podcast_episode
+
+* MINIMUM_API_VERSION=410001
+
+Get the podcast_episode from it's id.
+@param array $input
+
+|Input  |Type|Description|Optional|
+|-------|----|-----------|-------:|
+|''     |    |           |NO      |
+
+```XML
+```
+
+## podcast_episode_delete
+
+* MINIMUM_API_VERSION=410001
+
+Delete an existing podcast_episode.
+@param array $input
+
+|Input  |Type|Description|Optional|
+|-------|----|-----------|-------:|
+|''     |    |           |NO      |
+
+```XML
+```
+
 ## user
 
 * MINIMUM_API_VERSION=380001
@@ -4413,6 +4579,35 @@ Search for a song using text info and then record a play if found. This allows o
 </root>
 ```
 
+## catalogs
+
+* MINIMUM_API_VERSION=410001
+
+This searches the catalogs and returns... catalogs
+@param array $input
+
+|Input   |Type|Description|Optional|
+|--------|----|-----------|-------:|
+|'filter'|    |Catalog type music, clip, tvshow, movie, personal_video, podcast|YES     |
+
+```XML
+```
+
+## catalog
+
+* MINIMUM_API_VERSION=410001
+
+Return catalog by UID
+@param array $input
+
+|Input   |Type|Description|Optional|
+|--------|----|-----------|-------:|
+|'filter'|    |UID of Catalog|NO      |
+
+```XML
+
+```
+
 ## catalog_action
 
 * MINIMUM_API_VERSION=400001
@@ -4624,6 +4819,21 @@ Doesn't overwrite existing art by default.
 |'id'       |integer|$object_id       |NO      |
 |'type'     |string |'song', 'podcast'|NO      |
 |'overwrite'|boolean|0, 1             |YES     |
+
+```XML
+TBC
+```
+
+## update_podcast
+
+* MINIMUM_API_VERSION=410005
+
+Sync and download new podcast episodes
+@param array $input
+
+|Input      |Type   |Description      |Optional|
+|-----------|-------|-----------------|-------:|
+|'id'       |integer|$object_id       |NO      |
 
 ```XML
 TBC
