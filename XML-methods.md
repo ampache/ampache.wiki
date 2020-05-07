@@ -4591,6 +4591,46 @@ This searches the catalogs and returns... catalogs
 |'filter'|    |Catalog type music, clip, tvshow, movie, personal_video, podcast|YES     |
 
 ```XML
+<?xml version="1.0" encoding="UTF-8" ?>
+<root>
+<total_count>3</total_count>
+<catalog id="6">
+	<name><![CDATA[boots]]></name>
+	<type><![CDATA[local]]></type>
+	<gather_types><![CDATA[music]]></gather_types>
+	<enabled>1</enabled>
+	<last_add><![CDATA[2019/09/25 11:44PM]]></last_add>
+	<last_clean><![CDATA[2019/10/16 03:19PM]]></last_clean>
+	<last_update><![CDATA[2019/10/09 06:25PM]]></last_update>
+	<path><![CDATA[/mnt/files-music/boots]]></path>
+	<rename_pattern><![CDATA[%o%T - %t]]></rename_pattern>
+	<sort_pattern><![CDATA[%a/%A]]></sort_pattern>
+</catalog>
+<catalog id="2">
+	<name><![CDATA[music]]></name>
+	<type><![CDATA[local]]></type>
+	<gather_types><![CDATA[music]]></gather_types>
+	<enabled>1</enabled>
+	<last_add><![CDATA[2020/05/05 08:04AM]]></last_add>
+	<last_clean><![CDATA[2020/05/05 08:03AM]]></last_clean>
+	<last_update><![CDATA[2020/01/30 03:49PM]]></last_update>
+	<path><![CDATA[/mnt/music]]></path>
+	<rename_pattern><![CDATA[%d%T - %t]]></rename_pattern>
+	<sort_pattern><![CDATA[%a/(%y) %A [%C]]]></sort_pattern>
+</catalog>
+<catalog id="7">
+	<name><![CDATA[podcast]]></name>
+	<type><![CDATA[local]]></type>
+	<gather_types><![CDATA[podcast]]></gather_types>
+	<enabled>1</enabled>
+	<last_add><![CDATA[2020/03/24 04:38AM]]></last_add>
+	<last_clean><![CDATA[2020/04/15 05:12PM]]></last_clean>
+	<last_update><![CDATA[2019/04/17 08:04AM]]></last_update>
+	<path><![CDATA[/mnt/files-music/Podcast]]></path>
+	<rename_pattern><![CDATA[%T - %t]]></rename_pattern>
+	<sort_pattern><![CDATA[%a]]></sort_pattern>
+</catalog>
+</root>
 ```
 
 ## catalog
@@ -4605,7 +4645,22 @@ Return catalog by UID
 |'filter'|    |UID of Catalog|NO      |
 
 ```XML
-
+<?xml version="1.0" encoding="UTF-8" ?>
+<root>
+<total_count>1</total_count>
+<catalog id="2">
+	<name><![CDATA[music]]></name>
+	<type><![CDATA[local]]></type>
+	<gather_types><![CDATA[music]]></gather_types>
+	<enabled>1</enabled>
+	<last_add><![CDATA[2020/05/05 08:04AM]]></last_add>
+	<last_clean><![CDATA[2020/05/05 08:03AM]]></last_clean>
+	<last_update><![CDATA[2020/01/30 03:49PM]]></last_update>
+	<path><![CDATA[/mnt/music]]></path>
+	<rename_pattern><![CDATA[%d%T - %t]]></rename_pattern>
+	<sort_pattern><![CDATA[%a/(%y) %A [%C]]]></sort_pattern>
+</catalog>
+</root>
 ```
 
 ## catalog_action
@@ -4626,8 +4681,6 @@ Kick off a catalog update or clean for the selected catalog
 	<success code="1"><![CDATA[successfully started: add_to_catalog]]></success>
 </root>
 ```
-```XML
-```
 
 ## catalog_file
 
@@ -4642,7 +4695,7 @@ Make sure you remember to urlencode those file names!
 |Input    |Type   |Description            |Optional|
 |---------|-------|-----------------------|-------:|
 |'file'   |string |FULL path to local file|NO      |
-|'task'   |string |'add'|'clean'|'verify' |NO      |
+|'task'   |string |'add','clean','verify' |NO      |
 |'catalog'|integer|$catalog_id            |NO      |
 
 
@@ -4651,7 +4704,6 @@ Make sure you remember to urlencode those file names!
 <root>
 	<success code="1"><![CDATA[successfully started: verify for /mnt/music/Jäger 90/(2013) Wir Bitten Zum Tanz/108 - Glücklich & Schön (Roh Variante).mp3]]></success>
 </root>
-
 ```
 
 ## timeline
