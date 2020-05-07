@@ -4626,6 +4626,33 @@ Kick off a catalog update or clean for the selected catalog
 	<success code="1"><![CDATA[successfully started: add_to_catalog]]></success>
 </root>
 ```
+```XML
+```
+
+## catalog_file
+
+* MINIMUM_API_VERSION=410001
+
+Perform actions on local catalog files.
+Single file versions of catalog add, clean and verify.
+Make sure you remember to urlencode those file names!
+
+@param array $input
+
+|Input    |Type   |Description            |Optional|
+|---------|-------|-----------------------|-------:|
+|'file'   |string |FULL path to local file|NO      |
+|'task'   |string |'add'|'clean'|'verify' |NO      |
+|'catalog'|integer|$catalog_id            |NO      |
+
+
+```XML
+<?xml version="1.0" encoding="UTF-8" ?>
+<root>
+	<success code="1"><![CDATA[successfully started: verify for /mnt/music/Jäger 90/(2013) Wir Bitten Zum Tanz/108 - Glücklich & Schön (Roh Variante).mp3]]></success>
+</root>
+
+```
 
 ## timeline
 
