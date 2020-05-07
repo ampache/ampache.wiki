@@ -4476,7 +4476,7 @@ Make sure you remember to urlencode those file names!
 |Input    |Type   |Description            |Optional|
 |---------|-------|-----------------------|-------:|
 |'file'   |string |FULL path to local file|NO      |
-|'task'   |string |'add'|'clean'|'verify' |NO      |
+|'task'   |string |'add','clean','verify' |NO      |
 |'catalog'|integer|$catalog_id            |NO      |
 
 
