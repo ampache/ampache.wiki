@@ -189,8 +189,9 @@ For more in depth information regarding the different api servers you can view t
 * podcast_episodes (MINIMUM_API_VERSION=410001)
 * podcast_episode (MINIMUM_API_VERSION=410001)
 * podcast_episode_delete (MINIMUM_API_VERSION=410001)
-* catalog (MINIMUM_API_VERSION=410001)
 * catalogs (MINIMUM_API_VERSION=410001)
+* catalog (MINIMUM_API_VERSION=410001)
+* catalog_file (MINIMUM_API_VERSION=410001)
 * search_songs
 * videos
 * video
