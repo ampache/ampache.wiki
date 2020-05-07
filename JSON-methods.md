@@ -4552,7 +4552,7 @@ Kick off a catalog update or clean for the selected catalog
 * MINIMUM_API_VERSION=410001
 
 Perform actions on local catalog files.
-Single file versions of catalog add, clean and verify.
+Single file versions of catalog add, clean, verify and remove (delete)
 Make sure you remember to urlencode those file names!
 
 @param array $input
@@ -4560,7 +4560,7 @@ Make sure you remember to urlencode those file names!
 |Input    |Type   |Description            |Optional|
 |---------|-------|-----------------------|-------:|
 |'file'   |string |FULL path to local file|NO      |
-|'task'   |string |'add','clean','verify' |NO      |
+|'task'   |string |'add','clean','verify','remove' |NO      |
 |'catalog'|integer|$catalog_id            |NO      |
 
 
