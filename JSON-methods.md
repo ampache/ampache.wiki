@@ -4463,6 +4463,29 @@ Kick off a catalog update or clean for the selected catalog
 }
 ```
 
+## catalog_file
+
+* MINIMUM_API_VERSION=410001
+
+Perform actions on local catalog files.
+Single file versions of catalog add, clean and verify.
+Make sure you remember to urlencode those file names!
+
+@param array $input
+
+|Input    |Type   |Description            |Optional|
+|---------|-------|-----------------------|-------:|
+|'file'   |string |FULL path to local file|NO      |
+|'task'   |string |'add'|'clean'|'verify' |NO      |
+|'catalog'|integer|$catalog_id            |NO      |
+
+
+```JSON
+{
+    "success": "successfully started: verify for \/mnt\/music\/J\u00e4ger 90\/(2013) Wir Bitten Zum Tanz\/108 - Gl\u00fccklich & Sch\u00f6n (Roh Variante).mp3"
+}
+```
+
 ## timeline
 
 * MINIMUM_API_VERSION=380001
