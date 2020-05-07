@@ -4443,6 +4443,90 @@ Search for a song using text info and then record a play if found. This allows o
 }
 ```
 
+## catalogs
+
+* MINIMUM_API_VERSION=410001
+
+This searches the catalogs and returns... catalogs
+@param array $input
+
+|Input   |Type|Description|Optional|
+|--------|----|-----------|-------:|
+|'filter'|    |Catalog type music, clip, tvshow, movie, personal_video, podcast|YES     |
+
+```JSON
+[
+    {
+        "id": "6",
+        "name": "boots",
+        "type": "local",
+        "gather_types": "music",
+        "last_add": "1",
+        "allow_download": "2019\/09\/25 11:44PM",
+        "last_clean": "2019\/10\/16 03:19PM",
+        "last_update": "2019\/10\/09 06:25PM",
+        "path": "\/mnt\/files-music\/boots",
+        "rename_pattern": "%o%T - %t",
+        "sort_pattern": "%a\/%A"
+    },
+    {
+        "id": "2",
+        "name": "music",
+        "type": "local",
+        "gather_types": "music",
+        "last_add": "1",
+        "allow_download": "2020\/05\/05 08:04AM",
+        "last_clean": "2020\/05\/05 08:03AM",
+        "last_update": "2020\/01\/30 03:49PM",
+        "path": "\/mnt\/music",
+        "rename_pattern": "%d%T - %t",
+        "sort_pattern": "%a\/(%y) %A [%C]"
+    },
+    {
+        "id": "7",
+        "name": "podcast",
+        "type": "local",
+        "gather_types": "podcast",
+        "last_add": "1",
+        "allow_download": "2020\/03\/24 04:38AM",
+        "last_clean": "2020\/04\/15 05:12PM",
+        "last_update": "2019\/04\/17 08:04AM",
+        "path": "\/mnt\/files-music\/Podcast",
+        "rename_pattern": "%T - %t",
+        "sort_pattern": "%a"
+    }
+]
+```
+
+## catalog
+
+* MINIMUM_API_VERSION=410001
+
+Return catalog by UID
+@param array $input
+
+|Input   |Type|Description|Optional|
+|--------|----|-----------|-------:|
+|'filter'|    |UID of Catalog|NO      |
+
+```JSON
+[
+    {
+        "id": 2,
+        "name": "music",
+        "type": "local",
+        "gather_types": "music",
+        "last_add": "1",
+        "allow_download": "2020\/05\/05 08:04AM",
+        "last_clean": "2020\/05\/05 08:03AM",
+        "last_update": "2020\/01\/30 03:49PM",
+        "path": "\/mnt\/music",
+        "rename_pattern": "%d%T - %t",
+        "sort_pattern": "%a\/(%y) %A [%C]"
+    }
+]
+```
+
 ## catalog_action
 
 * MINIMUM_API_VERSION=400001
