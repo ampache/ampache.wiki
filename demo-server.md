@@ -11,7 +11,7 @@ We would like to acknowledge their contribution as well as their support to free
 
 Log in as follows:
 
-* Link: [demo.ampache.dev](demo.ampache.dev)
+* Link: [demo.ampache.dev](http://demo.ampache.dev)
 * User: demo
 * Pass: demodemo
 
