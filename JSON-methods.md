@@ -524,6 +524,7 @@ Select the type of search based on the type of data you are searching for. (song
 |composer      |Composer             |text             |song                 |                                      |
 |comment       |Comment              |text             |song                 |                                      |
 |label         |Label                |text             |song                 |                                      |
+|lyrics        |Lyrics               |text             |song                 |                                      |
 |tag           |Tag                  |tags             |song,album,artist    |Tag/Genre                             |
 |album_tag     |Album tag            |tags             |song                 |Album Tag/Genre                       |
 |artist_tag    |Artist tag           |tags             |song                 |Artist Tag/Genre                      |
@@ -569,6 +570,8 @@ Select your operator (integer only!) based on the type or your selected search
 |5              |is not                         |is less than / has rated 1 stars             |         |                                  |
 |6              |sounds like (Text Only)        |                                             |         |                                  |
 |7              |does not sound like (Text Only)|                                             |         |                                  |
+|8              |matches regular expression (Text Only)       |                                             |         |                                  |
+|9              |does not match regular expression (Text Only)|                                             |         |                                  |
 
 Send the correct input based on the type of search.
 
@@ -583,21 +586,23 @@ Operators for metadata are using the text/tag types **AND** numeric types in a s
 Currently there is not a simple way to identify what metadata types you have saved. New methods will be created for this.
 
 |rule_1_operator | Metadata |
-|-- | -- |
-|0 | contains | 
-|1 | does not contain |
-|2 | starts with |
-|3 | ends with | 
-|4 | is |
-|5 | is not |
-|6 | sounds like (Text Only) |
-|7 | does not sound like (Text Only)|
-|8 | is greater than or equal to|
-|9 | is less than or equal to|
-|10 | is |
-|11 | is not |
-|12 | is greater than |
-|13 |is less than |
+|--| -- |
+|0 |contains | 
+|1 |does not contain |
+|2 |starts with |
+|3 |ends with | 
+|4 |is |
+|5 |is not |
+|6 |sounds like (Text Only) |
+|7 |does not sound like (Text Only)|
+|8 |matches regular expression (Text Only)       |
+|9 |does not match regular expression (Text Only)|
+|10|is greater than or equal to|
+|11|is less than or equal to|
+|12|is |
+|13|is not |
+|14|is greater than |
+|15|is less than |
 
 To search a mixed type like metadata you must search using 4 rules.
 * Search rule 1 for band containing 'Prodigy', Search Rule 2 for bbm > 120
