@@ -86,8 +86,8 @@ Select your operator (integer only!) based on the type or your selected search
 |:-------------:|-------------------------------|---------------------------------------------|---------|----------------------------------|
 |0              |contains                       |is greater than or equal to / has loved      |before   |is true / before (x) days ago     |
 |1              |does not contain               |is less than or equal to / has rated 5 stars |after    |is false / after (x) days ago     |
-|2              |starts with                    |is / has rated 4 stars                       |         |                                  |
-|3              |ends with                      |is not / has rated 3 stars                   |         |                                  |
+|2              |starts with                    |equals / has rated 4 stars                       |         |                                  |
+|3              |ends with                      |does not equal / has rated 3 stars                   |         |                                  |
 |4              |is                             |is greater than / has rated 2 stars          |         |                                  |
 |5              |is not                         |is less than / has rated 1 stars             |         |                                  |
 |6              |sounds like (Text Only)        |                                             |         |                                  |
