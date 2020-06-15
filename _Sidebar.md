@@ -66,5 +66,6 @@
 * [Ampache API](Ampache-API)
   * [XML documentation](XML-methods)
   * [JSON documentation](JSON-methods)
+  * [Advanced Search](advanced-search)
 * [Translating Ampache](https://github.com/ampache/ampache/blob/master/locale/base/TRANSLATIONS.md)
 * [Enhancement Requests](Enhancement-Requests)
