@@ -33,50 +33,50 @@ Use operator ('and'|'or') to choose whether to join or separate each rule when s
 
 Select the type of search based on the type of data you are searching for. (songs, playlists, etc)
 
-|rule_1        |Title                |Type             |Valid Items          |Description                           |
-|--------------|---------------------|-----------------|:-------------------:|--------------------------------------|
-|anywhere      |Any searchable text  |text             |song                 |                                      |
-|title         |Title / Name         |text             |song,album,artist,playlist,label|                           |
-|favorite      |Favorites            |text             |song, album, artist  |                                      |
-|playlist_name |Playlist Name        |text             |song                 |                                      |
-|album         |Album                |text             |song                 |                                      |
-|artist        |Artist               |text             |song,album           |                                      |
-|composer      |Composer             |text             |song                 |                                      |
-|comment       |Comment              |text             |song                 |                                      |
-|label         |Label                |text             |song                 |                                      |
-|lyrics        |Lyrics               |text             |song                 |                                      |
-|tag           |Tag                  |tags             |song,album,artist    |Tag/Genre                             |
-|album_tag     |Album tag            |tags             |song                 |Album Tag/Genre                       |
-|artist_tag    |Artist tag           |tags             |song                 |Artist Tag/Genre                      |
-|filename      |Filename             |text             |song,video           |File path                             |
-|placeformed   |Place                |text             |artist               |                                      |
-|username      |Username             |text             |user                 |                                      |
-|year          |Year                 |numeric          |song,album           |                                      |
-|time          |Length (in minutes)  |numeric          |song,album           |                                      |
-|rating        |Rating (Average)     |numeric          |song,album,artist    |                                      |
-|myrating      |My Rating            |numeric          |song,album,artist    |                                      |
-|artistrating  |My Rating (Artist)   |numeric          |song,album           |                                      |
-|albumrating   |My Rating (Album)    |numeric          |song                 |                                      |
-|played_times  |# Played             |numeric          |song,album,artist    |Number of times object has been played|
-|bitrate       |Bitrate              |numeric          |song                 |File Bitrate                          |
-|image height  |Image Height         |numeric          |album,artist         |                                      |
-|image width   |Image Width          |numeric          |album,artist         |                                      |
-|yearformed    |Year                 |numeric          |artist               |                                      |
-|played        |Played               |boolean          |song                 |                                      |
-|myplayed      |Played by Me         |boolean          |song                 |                                      |
-|myplayedartist|Played by Me (Artist)|boolean          |song                 |                                      |
-|myplayedalbum |Played by Me (Album) |boolean          |song                 |                                      |
-|last_play     |My Last Play         |days             |song,album,artist    |Days since the song was played        |
-|added         |Added                |date             |song                 |                                      |
-|updated       |Updated              |date             |song                 |                                      |
-|catalog       |Catalog              |boolean_numeric  |song,album           |                                      |
-|other_user    |Another User         |user_numeric     |song,album,artist    |Search if a another user has loved or rated a song|
-|other_user_album|Another User       |user_numeric     |song    |Search if a another user has loved or rated an album|
-|other_user_artist|Another User      |user_numeric     |song    |Search if a another user has loved or rated an artist|
-|playlist      |Playlist             |boolean_numeric  |song                 |                                      |
-|licensing     |Music License        |boolean_numeric  |song                 |                                      |
-|smartplaylist |Smart Playlist       |boolean_subsearch|song                 |                                      |
-|metadata      |Metadata             |metadata (multiple types)|song                 |                                      |
+|rule_1        |Title                |Type             |Valid Items          |
+|--------------|---------------------|-----------------|:-------------------:|
+|anywhere      |Any searchable text  |text             |song                 |
+|title         |Title / Name         |text             |song,album,artist,playlist,label|
+|favorite      |Favorites            |text             |song, album, artist  |
+|playlist_name |Playlist Name        |text             |song                 |
+|album         |Album                |text             |song                 |
+|artist        |Artist               |text             |song,album           |
+|composer      |Composer             |text             |song                 |
+|comment       |Comment              |text             |song                 |
+|label         |Label                |text             |song                 |
+|lyrics        |Lyrics               |text             |song                 |
+|tag           |Tag                  |tags             |song,album,artist    |
+|album_tag     |Album tag            |tags             |song                 |
+|artist_tag    |Artist tag           |tags             |song                 |
+|filename      |Filename             |text             |song,video           |
+|placeformed   |Place                |text             |artist               |
+|username      |Username             |text             |user                 |
+|year          |Year                 |numeric          |song,album           |
+|time          |Length (in minutes)  |numeric          |song,album           |
+|rating        |Rating (Average)     |numeric          |song,album,artist    |
+|myrating      |My Rating            |numeric          |song,album,artist    |
+|artistrating  |My Rating (Artist)   |numeric          |song,album           |
+|albumrating   |My Rating (Album)    |numeric          |song                 |
+|played_times  |# Played             |numeric          |song,album,artist    |
+|bitrate       |Bitrate              |numeric          |song                 |
+|image height  |Image Height         |numeric          |album,artist         |
+|image width   |Image Width          |numeric          |album,artist         |
+|yearformed    |Year                 |numeric          |artist               |
+|played        |Played               |boolean          |song                 |
+|myplayed      |Played by Me         |boolean          |song                 |
+|myplayedartist|Played by Me (Artist)|boolean          |song                 |
+|myplayedalbum |Played by Me (Album) |boolean          |song                 |
+|last_play     |My Last Play         |days             |song,album,artist    |
+|added         |Added                |date             |song                 |
+|updated       |Updated              |date             |song                 |
+|catalog       |Catalog              |boolean_numeric  |song,album           |
+|other_user    |Another User         |user_numeric     |song,album,artist    |
+|other_user_album|Another User       |user_numeric     |song    |
+|other_user_artist|Another User      |user_numeric     |song    |
+|playlist      |Playlist             |boolean_numeric  |song                 |
+|licensing     |Music License        |boolean_numeric  |song                 |
+|smartplaylist |Smart Playlist       |boolean_subsearch|song                 |
+|metadata      |Metadata             |metadata (multiple types)|song                 |
 
 #### Available search operators
 
