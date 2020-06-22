@@ -1247,7 +1247,7 @@ This returns the songs of a specified album
 
 * MINIMUM_API_VERSION=410001
 
-This returns the licenses (Genres) based on the specified filter
+This returns the licenses based on the specified filter
 @param array $input
 
 |Input   |Type|Description|Optional|
