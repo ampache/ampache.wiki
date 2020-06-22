@@ -1243,6 +1243,37 @@ This returns the songs of a specified album
 </root>
 ```
 
+## licenses
+
+* MINIMUM_API_VERSION=410001
+
+This returns the licenses (Genres) based on the specified filter
+@param array $input
+
+|Input   |Type|Description|Optional|
+|--------|----|-----------|-------:|
+|'filter'|    |Value is Alpha Match for returned results, may be more than one letter/number|YES     |
+|'exact' |boolean|if true filter is exact rather then fuzzy|YES     |
+|'offset'|    |           |YES     |
+|'limit' |    |           |YES     |
+
+```XML
+```
+
+## license
+
+* MINIMUM_API_VERSION=410001
+
+This returns a single license based on UID
+@param array $input
+
+|Input   |Type|Description|Optional|
+|--------|----|-----------|-------:|
+|'filter'|    |UID of license, returns license XML|NO      |
+
+```XML
+```
+
 ## tags
 
 * MINIMUM_API_VERSION=380001
