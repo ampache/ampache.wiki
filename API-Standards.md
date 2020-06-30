@@ -2,6 +2,8 @@
 
 Here I will be documenting standards that all Ampache API's should follow.
 
+There will be inconsistencies between the current API's and we will be working on merging to a clear set of standards.
+
 ## Rules regarding objects and data
 
 For now I've just written down a few rules that i will be following:
