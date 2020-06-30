@@ -64,6 +64,7 @@
 * [Code philosophy](Code-Philosophy)
 * [Localplay API](Localplay-API)
 * [Ampache API](Ampache-API)
+  * [API Standards](API-Standards)
   * [XML documentation](XML-methods)
   * [JSON documentation](JSON-methods)
   * [Advanced Search](advanced-search)
