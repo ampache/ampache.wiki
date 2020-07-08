@@ -208,6 +208,9 @@ For more in depth information regarding the different api servers you can view t
 * flag (MINIMUM_API_VERSION=400001)
 * record_play (MINIMUM_API_VERSION=400001)
 * scrobble (MINIMUM_API_VERSION=400001)
+* licenses (MINIMUM_API_VERSION=410001)
+* license (MINIMUM_API_VERSION=410001)
+* license_songs (MINIMUM_API_VERSION=410001)
 * followers
 * following
 * toggle_follow
