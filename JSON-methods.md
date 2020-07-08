@@ -4208,6 +4208,58 @@ Delete an existing user.
 }
 ```
 
+## licenses
+
+* MINIMUM_API_VERSION=410001
+
+This returns licenses based on the specified filter
+@param array $input
+
+|Input   |Type|Description|Optional|
+|--------|----|-----------|-------:|
+|'filter'|    |Value is Alpha Match for returned results, may be more than one letter/number|YES     |
+|'exact' |boolean|if true filter is exact rather then fuzzy|YES     |
+|'add'    |set_filter|ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results added between two dates|YES     |
+|'update' |set_filter|ISO 8601 Date Format assumed filter method is newer then specified date, however [START]/[END] can be specified to receive only results updated between two dates|YES     |
+|'offset'|    |           |YES     |
+|'limit' |    |           |YES     |
+
+```JSON
+
+```
+
+## license
+
+* MINIMUM_API_VERSION=410001
+
+This returns a single license
+@param array $input
+
+|Input   |Type|Description|Optional|
+|--------|----|-----------|-------:|
+|'filter'|    |UID of license, returns license JSON|NO      |
+
+```JSON
+
+```
+
+## license_songs
+
+* MINIMUM_API_VERSION=410001
+
+This returns the songs for a license
+@param array $input
+
+|Input   |Type|Description|Optional|
+|--------|----|-----------|-------:|
+|'filter'|    |UID of license, returns song JSON|NO      |
+|'offset'|    |           |YES     |
+|'limit' |    |           |YES     |
+
+```JSON
+
+```
+
 ## followers
 
 * MINIMUM_API_VERSION=380001
