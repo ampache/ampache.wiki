@@ -87,21 +87,21 @@ This takes a collection of inputs and returns ID + name for the object type
 
 SONGS
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/get_indexes (songs).xml)
+[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/get_indexes%20(songs).xml)
 
 ARTIST
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/get_indexes (artists).xml)
+[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/get_indexes%20(artists).xml)
 
 
 ALBUM
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/get_indexes (albums).xml)
+[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/get_indexes%20(albums).xml)
 
 
 PLAYLIST
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/get_indexes (playlists).xml)
+[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/get_indexes%20(playlists).xml)
 
 ## advanced_search
 
@@ -138,15 +138,15 @@ Refer to the [Advanced Search](advanced-search) page for details about creating 
 
 SONG
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/advanced_search (song).xml)
+[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/advanced_search%20(song).xml)
 
 ARTIST
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/advanced_search (artist).xml)
+[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/advanced_search%20(artist).xml)
 
 ALBUM
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/advanced_search (album).xml)
+[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/advanced_search%20(album).xml)
 
 ## artists
 
@@ -543,15 +543,15 @@ Get a list of song XML, indexes or id's based on some simple search criteria
 
 SONG
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/playlist_generate (song).xml)
+[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/playlist_generate%20(song).xml)
 
 INDEX
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/playlist_generate (index).xml)
+[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/playlist_generate%20(index).xml)
 
 ID
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/playlist_generate(id).xml)
+[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/playlist_generate%20(id).xml)
 
 ## shares
 
@@ -712,15 +712,15 @@ This method has partial backwards compatibility with older api versions but shou
 
 SONG
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/stats (song).xml)
+[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/stats%20(song).xml)
 
 ARTIST
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/stats (artist).xml)
+[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/stats%20(artist).xml)
 
 ALBUM
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/stats (album).xml)
+[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/stats%20(album).xml)
 
 ## podcasts
 
@@ -1097,9 +1097,9 @@ Kick off a catalog update or clean for the selected catalog
 |'task'   |string |'add_to_catalog', 'clean_catalog'|NO      |
 |'catalog'|integer|$catalog_id                      |NO      |
 
-[Example: clean_catalog](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/catalog_action (clean_catalog).xml)
+[Example: clean_catalog](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/catalog_action%20(clean_catalog.xml))
 
-[Example: add_to_catalog](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/catalog_action (add_to_catalog).xml)
+[Example: add_to_catalog](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/catalog_action%20(add_to_catalog.xml))
 
 ## catalog_file
 
