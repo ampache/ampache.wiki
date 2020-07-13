@@ -22,7 +22,7 @@ This is the function that handles verifying a new handshake Takes a timestamp, a
 |'timestamp'|integer|UNIXTIME() (Timestamp used in seed of password hash. Required if login/password authentication)|YES     |
 |'version'  |string |$version (API Version that the application understands)|YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/handshake.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/handshake.json)
 
 ## ping
 
@@ -35,7 +35,7 @@ This can be called without being authenticated, it is useful for determining if 
 |------|------|-----------|-------:|
 |'auth'|string|(Session ID) destroys the session if it exists|YES      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/ping.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/ping.json)
 
 ## goodbye
 
@@ -49,7 +49,7 @@ Destroy a session using the auth parameter.
 |------|------|-----------|-------:|
 |'auth'|string|(Session ID) returns version information and extends the session if passed|NO     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/goodbye.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/goodbye.json)
 
 ## url_to_song
 
@@ -62,7 +62,7 @@ This takes a url and returns the song object in question
 |-----|----|-----------|-------:|
 |'url'|string|Full Ampache URL from server, translates back into a song JSON|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/url_to_song.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/url_to_song.json)
 
 ## Data Methods
 
@@ -85,19 +85,19 @@ This takes a collection of inputs and returns ID + name for the object type
 
 SONGS
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/get_indexes%20(song).json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/get_indexes%20(song).json)
 
 ARTIST
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/get_indexes%20(artist).json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/get_indexes%20(artist).json)
 
 ALBUM
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/get_indexes%20(album).json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/get_indexes%20(album).json)
 
 PLAYLIST
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/get_indexes%20(playlist).json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/get_indexes%20(playlist).json)
 
 ## advanced_search
 
@@ -136,15 +136,15 @@ Refer to the [Advanced Search](advanced-search) page for details about creating 
 
 SONG
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/advanced_search%20(song).json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/advanced_search%20(song).json)
 
 ARTIST
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/advanced_search%20(artist).json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/advanced_search%20(artist).json)
 
 ALBUM
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/advanced_search%20(album).json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/advanced_search%20(album).json)
 
 ## artists
 
@@ -165,7 +165,7 @@ This takes a collection of inputs and returns artist objects.
 |'include'|array|Array specified using GET convention, can contain `albums` or `songs` and will include the corresponding JSON nested in the artist JSON|NO      |
 
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/artists.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/artists.json)
 
 ## artist
 
@@ -179,7 +179,7 @@ This returns a single artist based on the UID of said artist
 |'filter' |    |UID of Artist, returns artist JSON|NO      |
 |'include'|array|Array specified using GET convention, can contain `albums` or `songs` and will include the corresponding JSON nested in the artist JSON|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/artist.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/artist.json)
 
 ## artist_albums
 
@@ -195,7 +195,7 @@ This returns the albums of an artist
 |'limit' |    |           |YES     |
 
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/artist_albums.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/artist_albums.json)
 
 ## artist_songs
 
@@ -211,7 +211,7 @@ This returns the songs of the specified artist
 |'limit' |    |           |YES     |
 
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/artist_songs.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/artist_songs.json)
 
 ## albums
 
@@ -231,7 +231,7 @@ This returns albums based on the provided search filters
 |'include'|array|Array specified using GET convention, can contain `songs` and will include the corresponding JSON nested in the album JSON|YES     |
 
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/albums.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/albums.json)
 
 ## album
 
@@ -246,7 +246,7 @@ This returns a single album based on the UID provided
 |'include'|array|Array specified using GET convention, can contain `songs` and will include the corresponding JSON nested in the album JSON|NO      |
 
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/album.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/album.json)
 
 ## album_songs
 
@@ -262,7 +262,7 @@ This returns the songs of a specified album
 |'limit' |    |           |YES     |
 
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/album_songs.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/album_songs.json)
 
 ## licenses
 
@@ -278,7 +278,7 @@ This returns the licenses based on the specified filter
 |'offset'|    |           |YES     |
 |'limit' |    |           |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/licenses.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/licenses.json)
 
 ## license
 
@@ -291,7 +291,7 @@ This returns a single license based on UID
 |--------|----|-----------|-------:|
 |'filter'|    |UID of license, returns license JSON|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/license.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/license.json)
 
 ## tags
 
@@ -307,7 +307,7 @@ This returns the tags (Genres) based on the specified filter
 |'offset'|    |           |YES     |
 |'limit' |    |           |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/tags.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/tags.json)
 
 ## tag
 
@@ -320,7 +320,7 @@ This returns a single tag based on UID
 |--------|----|-----------|-------:|
 |'filter'|    |UID of tag, returns tag JSON|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/tag.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/tag.json)
 
 ## tag_artists
 
@@ -335,7 +335,7 @@ This returns the artists associated with the tag in question as defined by the U
 |'offset'|    |           |YES     |
 |'limit' |    |           |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/tag_artists.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/tag_artists.json)
 
 ## tag_albums
 
@@ -350,7 +350,7 @@ This returns the albums associated with the tag in question
 |'offset'|    |           |YES     |
 |'limit' |    |           |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/tag_albums.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/tag_albums.json)
 
 ## tag_songs
 
@@ -365,7 +365,7 @@ returns the songs for this tag
 |'offset'|    |           |YES     |
 |'limit' |    |           |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/tag_songs.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/tag_songs.json)
 
 ## songs
 
@@ -384,7 +384,7 @@ Returns songs based on the specified filter
 |'limit' |    |           |YES     |
 
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/songs.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/songs.json)
 
 ## song
 
@@ -398,7 +398,7 @@ returns a single song
 |'filter'|    |UID of Song, returns song JSON|NO      |
 
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/song.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/song.json)
 
 ## playlists
 
@@ -417,7 +417,7 @@ This returns playlists based on the specified filter
 |'limit' |    |           |YES     |
 
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/playlists.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/playlists.json)
 
 ## playlist
 
@@ -431,7 +431,7 @@ This returns a single playlist
 |'filter'|    |UID of playlist, returns playlist JSON|NO      |
 
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/playlist.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/playlist.json)
 
 ## playlist_songs
 
@@ -447,7 +447,7 @@ This returns the songs for a playlist
 |'limit' |    |           |YES     |
 
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/playlist_songs.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/playlist_songs.json)
 
 ## playlist_create
 
@@ -461,7 +461,7 @@ This create a new playlist and return it
 |'name'|    |Playlist name|NO      |
 |'type'|    |Playlist type 'public', 'private'|YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/playlist_create.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/playlist_create.json)
 
 ## playlist_edit
 
@@ -478,7 +478,7 @@ Previously name and type were mandatory while filter wasn't. this has been rever
 |'name'|    |Playlist name|YES     |
 |'type'|    |Playlist type 'public', 'private'|YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/playlist_edit.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/playlist_edit.json)
 
 ## playlist_delete
 
@@ -491,7 +491,7 @@ This deletes a playlist
 |--------|----|-----------|-------:|
 |'filter'|    |UID of Playlist|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/playlist_delete.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/playlist_delete.json)
 
 ## playlist_add_song
 
@@ -507,7 +507,7 @@ This adds a song to a playlist. setting check=1 will not add duplicates to the p
 |'song'  |integer|UID of song to add to playlist|NO      |
 |'check' |boolean|0, 1 Whether to check and ignore duplicates (default = 0)|YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/playlist_add_song.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/playlist_add_song.json)
 
 ## playlist_remove_song
 
@@ -524,7 +524,7 @@ Previous versions required 'track' instead of 'song'.
 |'song'  |    |UID of song to remove from playlist|YES     |
 |'track' |    |Track number to remove from playlist|YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/playlist_remove_song.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/playlist_remove_song.json)
 
 ## playlist_generate
 
@@ -551,15 +551,15 @@ Get a list of song JSON, indexes or id's based on some simple search criteria
 
 SONG
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/playlist_generate%20(song).json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/playlist_generate%20(song).json)
 
 INDEX
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/playlist_generate%20(index).json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/playlist_generate%20(index).json)
 
 ID
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/playlist_generate%20(id).json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/playlist_generate%20(id).json)
 
 
 ## shares
@@ -576,7 +576,7 @@ This searches the shares and returns... shares
 |'offset'|    |           |YES     |
 |'limit' |    |           |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/shares.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/shares.json)
 
 ## share
 
@@ -589,7 +589,7 @@ Return shares by UID
 |--------|----|-----------|-------:|
 |'filter'|    |UID of Share, returns song JSON 	NO|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/share.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/share.json)
 
 ## share_create
 
@@ -606,7 +606,7 @@ Takes the file id with optional description and expires parameters.
 |'description'|string|description (will be filled for you if empty)|YES|
 |'expires'|integer|days to keep active|YES|
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/share_create.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/share_create.json)
 
 ## share_edit
 
@@ -624,7 +624,7 @@ Takes the share id to update with optional description and expires parameters.
 |'expires'|integer|number of whole days before expiry|YES|
 |'description'|string|update description|YES|
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/share_edit.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/share_edit.json)
 
 ## share_delete
 
@@ -637,7 +637,7 @@ Delete an existing share.
 |--------|----|-----------|-------:|
 |'filter'|    |UID of Share to delete|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/share_delete.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/share_delete.json)
 
 ## get_similar
 
@@ -653,7 +653,7 @@ Return similar artist id's or similar song ids compared to the input filter
 |'offset'|integer|                |YES|
 |'limit' |integer|                |YES|
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/get_similar.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/get_similar.json)
 
 ## search_songs
 
@@ -669,7 +669,7 @@ This searches the songs and returns... songs
 |'limit' |    |           |YES     |
 
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/search_songs.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/search_songs.json)
 
 ## videos
 
@@ -685,7 +685,7 @@ This returns video objects!
 |'offset'|    |           |YES     |
 |'limit' |    |           |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/videos.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/videos.json)
 
 ## video
 
@@ -698,7 +698,7 @@ This returns a single video
 |--------|----|-----------|-------:|
 |'filter'|    |UID of video, returns video JSON|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/video.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/video.json)
 
 ## podcasts
 
@@ -711,7 +711,7 @@ Get information about podcasts
 |-------|----|-----------|-------:|
 |''     |    |           |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/podcasts.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/podcasts.json)
 
 ## podcast
 
@@ -724,7 +724,7 @@ Get the podcast from it's id.
 |-------|----|-----------|-------:|
 |''     |    |           |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/podcast.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/podcast.json)
 
 ## podcast_create
 
@@ -738,7 +738,7 @@ Takes the url and catalog parameters.
 |-------|----|-----------|-------:|
 |''     |    |           |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/podcast_create.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/podcast_create.json)
 
 ## podcast_edit
 
@@ -752,7 +752,7 @@ Takes the podcast id to update with optional description and expires parameters.
 |-------|----|-----------|-------:|
 |''     |    |           |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/podcast_edit.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/podcast_edit.json)
 
 ## podcast_delete
 
@@ -765,7 +765,7 @@ Delete an existing podcast.
 |-------|----|-----------|-------:|
 |''     |    |           |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/podcast_delete.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/podcast_delete.json)
 
 ## podcast_episodes
 
@@ -778,7 +778,7 @@ This returns the episodes for a podcast
 |-------|----|-----------|-------:|
 |''     |    |           |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/podcast_episodes.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/podcast_episodes.json)
 
 ## podcast_episode
 
@@ -791,7 +791,7 @@ Get the podcast_episode from it's id.
 |-------|----|-----------|-------:|
 |''     |    |           |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/podcast_episode.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/podcast_episode.json)
 
 ## podcast_episode_delete
 
@@ -804,7 +804,7 @@ Delete an existing podcast_episode.
 |-------|----|-----------|-------:|
 |''     |    |           |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/podcast_episode_delete.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/podcast_episode_delete.json)
 
 ## stats
 
@@ -826,15 +826,15 @@ This method has partial backwards compatibility with older api versions but shou
 |'limit'   |integer|                                                          |YES     |
 
 SONG
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/stats%20(song).json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/stats%20(song).json)
 
 ARTIST
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/stats%20(artist).json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/stats%20(artist).json)
 
 ALBUM
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/stats%20(album).json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/stats%20(album).json)
 
 ## user
 
@@ -847,7 +847,7 @@ This get an user public information
 |----------|----|-----------|-------:|
 |'username'|    |Username of the user for who to get details|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/user.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/user.json)
 
 ## user_create
 
@@ -864,7 +864,7 @@ Create a new user. (Requires the username, password and email.)
 |'fullname'  |string |                          |YES     |
 |'disable'   |boolean|0, 1                      |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/user_create.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/user_create.json)
 
 ## user_update
 
@@ -885,7 +885,7 @@ Update an existing user.
 |'disable'   |boolean|0, 1                      |YES     |
 |'maxbitrate'|string |                          |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/user_update.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/user_update.json)
 
 ## user_delete
 
@@ -898,7 +898,7 @@ Delete an existing user.
 |----------|----|-----------|-------:|
 |'username'|string|           |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/user_update.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/user_update.json)
 
 ## licenses
 
@@ -916,7 +916,7 @@ This returns licenses based on the specified filter
 |'offset'|    |           |YES     |
 |'limit' |    |           |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/licenses.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/licenses.json)
 
 ## license
 
@@ -929,7 +929,7 @@ This returns a single license
 |--------|----|-----------|-------:|
 |'filter'|    |UID of license, returns license JSON|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/license.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/license.json)
 
 ## license_songs
 
@@ -944,7 +944,7 @@ This returns the songs for a license
 |'offset'|    |           |YES     |
 |'limit' |    |           |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/license_songs.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/license_songs.json)
 
 ## followers
 
@@ -957,7 +957,7 @@ This get an user followers
 |----------|----|-----------|-------:|
 |'username'|string|Username of the user for who to get followers list|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/followers.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/followers.json)
 
 ## following
 
@@ -970,7 +970,7 @@ This get the user list followed by an user
 |----------|----|-----------|-------:|
 |'username'|string|(Username of the user for who to get following list|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/following.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/following.json)
 
 ## toggle_follow
 
@@ -983,7 +983,7 @@ This follow/unfollow an user
 |----------|----|-----------|-------:|
 |'username'|string|Username of the user to follow/unfollow|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/toggle_follow.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/toggle_follow.json)
 
 ## last_shouts
 
@@ -997,7 +997,7 @@ This get the latest posted shouts
 |'username'|    |Username of the user for who to get latest shouts|YES     |
 |'limit'   |    |           |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/last_shouts.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/last_shouts.json)
 
 ## rate
 
@@ -1012,7 +1012,7 @@ This rates a library item
 |'id'    |    |library item id|NO      |
 |'rating'|    |rating between 0-5|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/rate.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/rate.json)
 
 ## flag
 
@@ -1030,7 +1030,7 @@ This flags a library item as a favorite
 |'id'  |integer|$object_id                |NO      |
 |'flag'|boolean|0, 1                      |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/flag.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/flag.json)
 
 ## record_play
 
@@ -1045,7 +1045,7 @@ Take a song_id and update the object_count and user_activity table with a play. 
 |'user'  |integer|$user_id   |NO      |
 |'client'|string |$agent     |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/record_play.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/record_play.json)
 
 ## scrobble
 
@@ -1065,7 +1065,7 @@ Search for a song using text info and then record a play if found. This allows o
 |'date'      |integer|UNIXTIME()  |YES     |
 |'client'    |string |$agent      |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/scrobble.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/scrobble.json)
 
 ## catalogs
 
@@ -1078,7 +1078,7 @@ This searches the catalogs and returns... catalogs
 |--------|----|-----------|-------:|
 |'filter'|    |Catalog type music, clip, tvshow, movie, personal_video, podcast|YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/catalogs.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/catalogs.json)
 
 ## catalog
 
@@ -1091,7 +1091,7 @@ Return catalog by UID
 |--------|----|-----------|-------:|
 |'filter'|    |UID of Catalog|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/catalog.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/catalog.json)
 
 ## catalog_action
 
@@ -1105,7 +1105,7 @@ Kick off a catalog update or clean for the selected catalog
 |'task'   |string |'add_to_catalog', 'clean_catalog'|NO      |
 |'catalog'|integer|$catalog_id                      |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/catalog_action%20(clean_catalog).json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/catalog_action%20(clean_catalog).json)
 
 ## catalog_file
 
@@ -1123,7 +1123,7 @@ Make sure you remember to urlencode those file names!
 |'task'   |string |'add','clean','verify','remove' |NO      |
 |'catalog'|integer|$catalog_id            |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/catalog_file.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/catalog_file.json)
 
 ## timeline
 
@@ -1138,7 +1138,7 @@ This get an user timeline
 |'limit'   |integer|           |YES     |
 |'since'   |integer|UNIXTIME() |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/timeline.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/timeline.json)
 
 ## friends_timeline
 
@@ -1152,7 +1152,7 @@ This get current user friends timeline
 |'limit'|integer|           |YES     |
 |'since'|integer|UNIXTIME() |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/friends_timeline.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/friends_timeline.json)
 
 ## update_from_tags
 
@@ -1166,7 +1166,7 @@ Update a single album, artist, song from the tag data
 |'type'|string |'artist', 'album', 'song'      |NO      |
 |'id'  |integer|$artist_id, $album_id, $song_id|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/update_from_tags.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/update_from_tags.json)
 
 ## update_artist_info
 
@@ -1180,7 +1180,7 @@ Make sure lastfm_API_key is set in your configuration file
 |---------|-------|---------------------------|-------:|
 |'id'     |integer|$artist_id                 |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/update_artist_info.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/update_artist_info.json)
 
 ## update_art
 
@@ -1196,7 +1196,7 @@ Doesn't overwrite existing art by default.
 |'type'     |string |'song', 'podcast'|NO      |
 |'overwrite'|boolean|0, 1             |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/update_art.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/update_art.json)
 
 ## update_podcast
 
@@ -1209,7 +1209,7 @@ Sync and download new podcast episodes
 |-----------|-------|-----------------|-------:|
 |'id'       |integer|$object_id       |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/update_podcast.json)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/update_podcast.json)
 
 ## Binary Data Methods
 
