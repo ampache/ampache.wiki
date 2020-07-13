@@ -22,7 +22,7 @@ This is the function that handles verifying a new handshake Takes a timestamp, a
 |'timestamp'|integer|UNIXTIME() (Timestamp used in seed of password hash. Required if login/password authentication)|YES     |
 |'version'  |string |$version (API Version that the application understands)|YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/handshake.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/handshake.xml)
 
 ## ping
 
@@ -35,7 +35,7 @@ This can be called without being authenticated, it is useful for determining if 
 |------|------|-----------|-------:|
 |'auth'|string|(Session ID) destroys the session if it exists|YES      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/ping.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/ping.xml)
 
 ## goodbye
 
@@ -50,7 +50,7 @@ Destroy a session using the auth parameter.
 |'auth'|string|(Session ID) returns version information and extends the session if passed|NO     |
 
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/goodbye.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/goodbye.xml)
 
 
 ## url_to_song
@@ -64,7 +64,7 @@ This takes a url and returns the song object in question
 |-----|----|-----------|-------:|
 |'url'|string|Full Ampache URL from server, translates back into a song XML|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/url_to_song.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/url_to_song.xml)
 
 ## Data Methods
 
@@ -87,21 +87,21 @@ This takes a collection of inputs and returns ID + name for the object type
 
 SONGS
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/get_indexes%20(songs).xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/get_indexes%20(songs).xml)
 
 ARTIST
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/get_indexes%20(artists).xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/get_indexes%20(artists).xml)
 
 
 ALBUM
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/get_indexes%20(albums).xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/get_indexes%20(albums).xml)
 
 
 PLAYLIST
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/get_indexes%20(playlists).xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/get_indexes%20(playlists).xml)
 
 ## advanced_search
 
@@ -138,15 +138,15 @@ Refer to the [Advanced Search](advanced-search) page for details about creating 
 
 SONG
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/advanced_search%20(song).xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/advanced_search%20(song).xml)
 
 ARTIST
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/advanced_search%20(artist).xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/advanced_search%20(artist).xml)
 
 ALBUM
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/advanced_search%20(album).xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/advanced_search%20(album).xml)
 
 ## artists
 
@@ -166,7 +166,7 @@ This takes a collection of inputs and returns artist objects.
 |'limit'  |    |           |YES     |
 |'include'|array|Array specified using GET convention, can contain `albums` or `songs` and will include the corresponding XML nested in the artist XML|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/artists.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/artists.xml)
 
 ## artist
 
@@ -180,7 +180,7 @@ This returns a single artist based on the UID of said artist
 |'filter' |    |UID of Artist, returns artist XML|NO      |
 |'include'|array|Array specified using GET convention, can contain `albums` or `songs` and will include the corresponding XML nested in the artist XML|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/artist.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/artist.xml)
 
 ## artist_albums
 
@@ -195,7 +195,7 @@ This returns the albums of an artist
 |'offset'|    |           |YES     |
 |'limit' |    |           |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/artist_albums.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/artist_albums.xml)
 
 ## artist_songs
 
@@ -210,7 +210,7 @@ This returns the songs of the specified artist
 |'offset'|    |           |YES     |
 |'limit' |    |           |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/artist_songs.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/artist_songs.xml)
 
 ## albums
 
@@ -229,7 +229,7 @@ This returns albums based on the provided search filters
 |'limit'  |    |           |YES     |
 |'include'|array|Array specified using GET convention, can contain `songs` and will include the corresponding XML nested in the album XML|YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/albums.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/albums.xml)
 
 ## album
 
@@ -243,7 +243,7 @@ This returns a single album based on the UID provided
 |'filter' |    |UID of Album, returns album XML|NO      |
 |'include'|array|Array specified using GET convention, can contain `songs` and will include the corresponding XML nested in the album XML|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/album.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/album.xml)
 
 ## album_songs
 
@@ -258,7 +258,7 @@ This returns the songs of a specified album
 |'offset'|    |           |YES     |
 |'limit' |    |           |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/album_songs.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/album_songs.xml)
 
 ## licenses
 
@@ -274,7 +274,7 @@ This returns the licenses based on the specified filter
 |'offset'|    |           |YES     |
 |'limit' |    |           |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/licenses.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/licenses.xml)
 
 ## license
 
@@ -287,7 +287,7 @@ This returns a single license based on UID
 |--------|----|-----------|-------:|
 |'filter'|    |UID of license, returns license XML|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/license.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/license.xml)
 
 ## tags
 
@@ -303,7 +303,7 @@ This returns the tags (Genres) based on the specified filter
 |'offset'|    |           |YES     |
 |'limit' |    |           |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/tags.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/tags.xml)
 
 ## tag
 
@@ -316,7 +316,7 @@ This returns a single tag based on UID
 |--------|----|-----------|-------:|
 |'filter'|    |UID of tag, returns tag XML|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/tag.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/tag.xml)
 
 ## tag_artists
 
@@ -331,7 +331,7 @@ This returns the artists associated with the tag in question as defined by the U
 |'offset'|    |           |YES     |
 |'limit' |    |           |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/tag_artists.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/tag_artists.xml)
 
 ## tag_albums
 
@@ -346,7 +346,7 @@ This returns the albums associated with the tag in question
 |'offset'|    |           |YES     |
 |'limit' |    |           |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/tag_albums.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/tag_albums.xml)
 
 ## tag_songs
 
@@ -361,7 +361,7 @@ returns the songs for this tag
 |'offset'|    |           |YES     |
 |'limit' |    |           |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/tag_songs.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/tag_songs.xml)
 
 ## songs
 
@@ -379,7 +379,7 @@ Returns songs based on the specified filter
 |'offset'|    |           |YES     |
 |'limit' |    |           |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/songs.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/songs.xml)
 
 ## song
 
@@ -392,7 +392,7 @@ returns a single song
 |--------|----|-----------|-------:|
 |'filter'|    |UID of Song, returns song XML|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/song.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/song.xml)
 
 ## playlists
 
@@ -411,7 +411,7 @@ This returns playlists based on the specified filter
 |'limit' |    |           |YES     |
 
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/playlists.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/playlists.xml)
 
 ## playlist
 
@@ -424,7 +424,7 @@ This returns a single playlist
 |--------|----|-----------|-------:|
 |'filter'|    |UID of playlist, returns playlist XML|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/playlist.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/playlist.xml)
 
 ## playlist_songs
 
@@ -439,7 +439,7 @@ This returns the songs for a playlist
 |'offset'|    |           |YES     |
 |'limit' |    |           |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/playlist_songs.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/playlist_songs.xml)
 
 ## playlist_create
 
@@ -453,7 +453,7 @@ This create a new playlist and return it
 |'name'|    |Playlist name|NO      |
 |'type'|    |Playlist type 'public', 'private'|YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/playlist_create.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/playlist_create.xml)
 
 ## playlist_edit
 
@@ -470,7 +470,7 @@ Previously name and type were mandatory while filter wasn't. this has been rever
 |'name'|    |Playlist name|YES     |
 |'type'|    |Playlist type 'public', 'private'|YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/playlist_edit.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/playlist_edit.xml)
 
 ## playlist_delete
 
@@ -483,7 +483,7 @@ This deletes a playlist
 |--------|----|-----------|-------:|
 |'filter'|    |UID of Playlist|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/playlist_delete.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/playlist_delete.xml)
 
 ## playlist_add_song
 
@@ -499,7 +499,7 @@ This adds a song to a playlist. setting check=1 will not add duplicates to the p
 |'song'  |integer|UID of song to add to playlist|NO      |
 |'check' |boolean|0, 1 Whether to check and ignore duplicates (default = 0)|YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/.xml)
 
 ## playlist_remove_song
 
@@ -516,7 +516,7 @@ Previous versions required 'track' instead of 'song'.
 |'song'  |    |UID of song to remove from playlist|YES     |
 |'track' |    |Track number to remove from playlist|YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/playlist_remove_song.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/playlist_remove_song.xml)
 
 ## playlist_generate
 
@@ -543,15 +543,15 @@ Get a list of song XML, indexes or id's based on some simple search criteria
 
 SONG
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/playlist_generate%20(song).xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/playlist_generate%20(song).xml)
 
 INDEX
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/playlist_generate%20(index).xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/playlist_generate%20(index).xml)
 
 ID
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/playlist_generate%20(id).xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/playlist_generate%20(id).xml)
 
 ## shares
 
@@ -567,7 +567,7 @@ This searches the shares and returns... shares
 |'offset'|    |           |YES     |
 |'limit' |    |           |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/shares.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/shares.xml)
 
 ## share
 
@@ -580,7 +580,7 @@ Return shares by UID
 |--------|----|-----------|-------:|
 |'filter'|    |UID of Share, returns song XML|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/share.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/share.xml)
 
 ## share_create
 
@@ -598,7 +598,7 @@ Takes the file id with optional description and expires parameters.
 |'expires'|integer|days to keep active|YES|
 
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/share_create.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/share_create.xml)
 
 ## share_edit
 
@@ -616,7 +616,7 @@ Takes the share id to update with optional description and expires parameters.
 |'expires'|integer|number of whole days before expiry|YES|
 |'description'|string|update description|YES|
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/share_edit.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/share_edit.xml)
 
 ## share_delete
 
@@ -629,7 +629,7 @@ Delete an existing share.
 |--------|----|-----------|-------:|
 |'filter'|    |UID of Share to delete|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/share_delete.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/share_delete.xml)
 
 ## get_similar
 
@@ -645,7 +645,7 @@ Return similar artist id's or similar song ids compared to the input filter
 |'offset'|integer|                |YES|
 |'limit' |integer|                |YES|
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/get_similar.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/get_similar.xml)
 
 ## search_songs
 
@@ -660,7 +660,7 @@ This searches the songs and returns... songs
 |'offset'|    |           |YES     |
 |'limit' |    |           |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/search_songs.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/search_songs.xml)
 
 ## videos
 
@@ -676,7 +676,7 @@ This returns video objects!
 |'offset'|    |           |YES     |
 |'limit' |    |           |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/videos.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/videos.xml)
 
 ## video
 
@@ -689,7 +689,7 @@ This returns a single video
 |--------|----|-----------|-------:|
 |'filter'|    |UID of video, returns video XML|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/video.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/video.xml)
 
 ## stats
 
@@ -712,15 +712,15 @@ This method has partial backwards compatibility with older api versions but shou
 
 SONG
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/stats%20(song).xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/stats%20(song).xml)
 
 ARTIST
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/stats%20(artist).xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/stats%20(artist).xml)
 
 ALBUM
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/stats%20(album).xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/stats%20(album).xml)
 
 ## podcasts
 
@@ -733,7 +733,7 @@ Get information about podcasts
 |-------|----|-----------|-------:|
 |''     |    |           |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/podcasts.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/podcasts.xml)
 
 ## podcast
 
@@ -746,7 +746,7 @@ Get the podcast from it's id.
 |-------|----|-----------|-------:|
 |''     |    |           |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/podcast.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/podcast.xml)
 
 ## podcast_create
 
@@ -760,7 +760,7 @@ Takes the url and catalog parameters.
 |-------|----|-----------|-------:|
 |''     |    |           |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/podcast_create.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/podcast_create.xml)
 
 ## podcast_edit
 
@@ -774,7 +774,7 @@ Takes the podcast id to update with optional description and expires parameters.
 |-------|----|-----------|-------:|
 |''     |    |           |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/podcast_edit.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/podcast_edit.xml)
 
 ## podcast_delete
 
@@ -787,7 +787,7 @@ Delete an existing podcast.
 |-------|----|-----------|-------:|
 |''     |    |           |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/podcast_delete.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/podcast_delete.xml)
 
 ## podcast_episodes
 
@@ -800,7 +800,7 @@ This returns the episodes for a podcast
 |-------|----|-----------|-------:|
 |''     |    |           |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/podcast_episodes.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/podcast_episodes.xml)
 
 ## podcast_episode
 
@@ -813,7 +813,7 @@ Get the podcast_episode from it's id.
 |-------|----|-----------|-------:|
 |''     |    |           |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/podcast_episode.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/podcast_episode.xml)
 
 ## podcast_episode_delete
 
@@ -826,7 +826,7 @@ Delete an existing podcast_episode.
 |-------|----|-----------|-------:|
 |''     |    |           |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/podcast_episode_delete.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/podcast_episode_delete.xml)
 
 ## user
 
@@ -839,7 +839,7 @@ This get an user public information
 |----------|----|-----------|-------:|
 |'username'|    |Username of the user for who to get details|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/user.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/user.xml)
 
 ## user_create
 
@@ -856,7 +856,7 @@ Create a new user. (Requires the username, password and email.)
 |'fullname'  |string |                          |YES     |
 |'disable'   |boolean|0, 1                      |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/user_create.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/user_create.xml)
 
 ## user_update
 
@@ -877,7 +877,7 @@ Update an existing user.
 |'disable'   |boolean|0, 1                      |YES     |
 |'maxbitrate'|string |                          |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/user_update.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/user_update.xml)
 
 ## user_delete
 
@@ -890,7 +890,7 @@ Delete an existing user.
 |----------|----|-----------|-------:|
 |'username'|string|           |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/user_delete.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/user_delete.xml)
 
 ## licenses
 
@@ -908,7 +908,7 @@ This returns licenses based on the specified filter
 |'offset'|    |           |YES     |
 |'limit' |    |           |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/licenses.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/licenses.xml)
 
 ## license
 
@@ -921,7 +921,7 @@ This returns a single license
 |--------|----|-----------|-------:|
 |'filter'|    |UID of license, returns license XML|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/license.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/license.xml)
 
 ## license_songs
 
@@ -936,7 +936,7 @@ This returns the songs for a license
 |'offset'|    |           |YES     |
 |'limit' |    |           |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/license_songs.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/license_songs.xml)
 
 ## followers
 
@@ -949,7 +949,7 @@ This get an user followers
 |----------|----|-----------|-------:|
 |'username'|string|Username of the user for who to get followers list|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/followers.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/followers.xml)
 
 ## following
 
@@ -962,7 +962,7 @@ This get the user list followed by an user
 |----------|----|-----------|-------:|
 |'username'|string|(Username of the user for who to get following list|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/following.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/following.xml)
 
 ## toggle_follow
 
@@ -975,7 +975,7 @@ This follow/unfollow an user
 |----------|----|-----------|-------:|
 |'username'|string|Username of the user to follow/unfollow|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/toggle_follow.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/toggle_follow.xml)
 
 ## last_shouts
 
@@ -989,7 +989,7 @@ This get the latest posted shouts
 |'username'|    |Username of the user for who to get latest shouts|YES     |
 |'limit'   |    |           |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/last_shouts.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/last_shouts.xml)
 
 ## rate
 
@@ -1004,7 +1004,7 @@ This rates a library item
 |'id'    |    |library item id|NO      |
 |'rating'|    |rating between 0-5|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/rate.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/rate.xml)
 
 ## flag
 
@@ -1022,7 +1022,7 @@ This flags a library item as a favorite
 |'id'  |integer|$object_id                |NO      |
 |'flag'|boolean|0, 1                      |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/flag.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/flag.xml)
 
 ## record_play
 
@@ -1037,7 +1037,7 @@ Take a song_id and update the object_count and user_activity table with a play. 
 |'user'  |integer|$user_id   |NO      |
 |'client'|string |$agent     |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/record_play.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/record_play.xml)
 
 ## scrobble
 
@@ -1057,7 +1057,7 @@ Search for a song using text info and then record a play if found. This allows o
 |'date'      |integer|UNIXTIME()  |YES     |
 |'client'    |string |$agent      |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/scrobble.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/scrobble.xml)
 
 ## catalogs
 
@@ -1070,7 +1070,7 @@ This searches the catalogs and returns... catalogs
 |--------|----|-----------|-------:|
 |'filter'|    |Catalog type music, clip, tvshow, movie, personal_video, podcast|YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/catalogs.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/catalogs.xml)
 
 ## catalog
 
@@ -1083,7 +1083,7 @@ Return catalog by UID
 |--------|----|-----------|-------:|
 |'filter'|    |UID of Catalog|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/catalog.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/catalog.xml)
 
 ## catalog_action
 
@@ -1097,9 +1097,9 @@ Kick off a catalog update or clean for the selected catalog
 |'task'   |string |'add_to_catalog', 'clean_catalog'|NO      |
 |'catalog'|integer|$catalog_id                      |NO      |
 
-[Example: clean_catalog](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/catalog_action%20(clean_catalog.xml))
+[Example: clean_catalog](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/catalog_action%20(clean_catalog.xml))
 
-[Example: add_to_catalog](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/catalog_action%20(add_to_catalog.xml))
+[Example: add_to_catalog](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/catalog_action%20(add_to_catalog.xml))
 
 ## catalog_file
 
@@ -1117,7 +1117,7 @@ Make sure you remember to urlencode those file names!
 |'task'   |string |'add','clean','verify', 'remove' |NO      |
 |'catalog'|integer|$catalog_id            |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/catalog_file.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/catalog_file.xml)
 
 ## timeline
 
@@ -1132,7 +1132,7 @@ This get an user timeline
 |'limit'   |integer|           |YES     |
 |'since'   |integer|UNIXTIME() |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/timeline.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/timeline.xml)
 
 ## friends_timeline
 
@@ -1146,7 +1146,7 @@ This get current user friends timeline
 |'limit'|integer|           |YES     |
 |'since'|integer|UNIXTIME() |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/friends_timeline.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/friends_timeline.xml)
 
 ## update_from_tags
 
@@ -1160,7 +1160,7 @@ Update a single album, artist, song from the tag data
 |'type'|string |'artist', 'album', 'song'      |NO      |
 |'id'  |integer|$artist_id, $album_id, $song_id|NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/update_from_tags.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/update_from_tags.xml)
 
 ## update_artist_info
 
@@ -1174,7 +1174,7 @@ Make sure lastfm_API_key is set in your configuration file
 |---------|-------|---------------------------|-------:|
 |'id'     |integer|$artist_id                 |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/update_artist_info.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/update_artist_info.xml)
 
 ## update_art
 
@@ -1190,7 +1190,7 @@ Doesn't overwrite existing art by default.
 |'type'     |string |'song', 'podcast'|NO      |
 |'overwrite'|boolean|0, 1             |YES     |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/update_art.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/update_art.xml)
 
 ## update_podcast
 
@@ -1203,7 +1203,7 @@ Sync and download new podcast episodes
 |-----------|-------|-----------------|-------:|
 |'id'       |integer|$object_id       |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/update_podcast.xml)
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/update_podcast.xml)
 
 ## Binary Data Methods
 
