@@ -85,19 +85,19 @@ This takes a collection of inputs and returns ID + name for the object type
 
 SONGS
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/get_indexes (song).json)
+[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/get_indexes%20(song).json)
 
 ARTIST
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/get_indexes (artist).json)
+[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/get_indexes%20(artist).json)
 
 ALBUM
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/get_indexes (album).json)
+[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/get_indexes%20(album).json)
 
 PLAYLIST
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/get_indexes (playlist).json)
+[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/get_indexes%20(playlist).json)
 
 ## advanced_search
 
@@ -136,15 +136,15 @@ Refer to the [Advanced Search](advanced-search) page for details about creating 
 
 SONG
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/advanced_search (song).json)
+[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/advanced_search%20(song).json)
 
 ARTIST
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/advanced_search (artist).json)
+[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/advanced_search%20(artist).json)
 
 ALBUM
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/advanced_search (album).json)
+[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/advanced_search%20(album).json)
 
 ## artists
 
@@ -551,15 +551,15 @@ Get a list of song JSON, indexes or id's based on some simple search criteria
 
 SONG
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/playlist_generate (song).json)
+[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/playlist_generate%20(song).json)
 
 INDEX
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/playlist_generate (index).json)
+[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/playlist_generate%20(index).json)
 
 ID
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/playlist_generate (id).json)
+[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/playlist_generate%20(id).json)
 
 
 ## shares
@@ -826,15 +826,15 @@ This method has partial backwards compatibility with older api versions but shou
 |'limit'   |integer|                                                          |YES     |
 
 SONG
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/stats (song).json)
+[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/stats%20(song).json)
 
 ARTIST
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/stats (artist).json)
+[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/stats%20(artist).json)
 
 ALBUM
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/stats (album).json)
+[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/stats%20(album).json)
 
 ## user
 
@@ -1105,7 +1105,7 @@ Kick off a catalog update or clean for the selected catalog
 |'task'   |string |'add_to_catalog', 'clean_catalog'|NO      |
 |'catalog'|integer|$catalog_id                      |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/catalog_action.json)
+[Example](https://github.com/ampache/python3-ampache/raw/master/docs/json-responses/catalog_action%20(clean_catalog).json)
 
 ## catalog_file
 
