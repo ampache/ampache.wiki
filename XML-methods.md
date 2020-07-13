@@ -1097,7 +1097,8 @@ Kick off a catalog update or clean for the selected catalog
 |'task'   |string |'add_to_catalog', 'clean_catalog'|NO      |
 |'catalog'|integer|$catalog_id                      |NO      |
 
-[Example](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/catalog_action.xml)
+[Example (clean_catalog)](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/catalog_action (clean_catalog).xml)
+[Example (add_to_catalog)](https://github.com/ampache/python3-ampache/raw/master/docs/xml-responses/catalog_action (add_to_catalog).xml)
 
 ## catalog_file
 
