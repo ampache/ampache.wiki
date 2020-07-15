@@ -38,6 +38,7 @@
   * [MPD](MPD)
   * [HttpQ](HttpQ)
   * [VLC](VLC)
+  * [Upnp](Upnp)
   * [Kodi](https://github.com/ampache/ampache-xbmc-plugin)
 * [Democratic playback](Democratic)
 * [Web player](Web-Player)
