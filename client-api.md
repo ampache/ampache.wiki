@@ -1,3 +1,9 @@
+## JSON-API clients
+
+|Client Name|     Operating Systems     |  Description                                     |
+| :-------: | :-----------------------: | :----------------------------------------------: |
+|[SubMusic](https://apps.garmin.com/en-US/apps/600bd75f-6ccf-4ca5-bc7a-0a4fcfdcf794) |   apps.garmin.com   |Synchronize playlists from your own music server: Nextcloud - Subsonic - Ampache - Airsonic|
+
 ## XML-API clients
 
 |                                     Client Name                                      |     Operating Systems     |                                            Description                                            |
