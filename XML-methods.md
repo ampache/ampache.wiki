@@ -262,7 +262,7 @@ This returns the songs of a specified album
 
 ## licenses
 
-* MINIMUM_API_VERSION=410001
+* MINIMUM_API_VERSION=420000
 
 This returns the licenses based on the specified filter
 @param array $input
@@ -278,7 +278,7 @@ This returns the licenses based on the specified filter
 
 ## license
 
-* MINIMUM_API_VERSION=410001
+* MINIMUM_API_VERSION=420000
 
 This returns a single license based on UID
 @param array $input
@@ -459,6 +459,7 @@ This create a new playlist and return it
 
 * MINIMUM_API_VERSION=400001
 * CHANGED_IN_API_VERSION=400003
+* CHANGED_IN_API_VERSION=420000
 
 This modifies name and type of a playlist
 Previously name and type were mandatory while filter wasn't. this has been reversed.
@@ -469,6 +470,8 @@ Previously name and type were mandatory while filter wasn't. this has been rever
 |'filter'|    |UID of Playlist|NO     |
 |'name'|    |Playlist name|YES     |
 |'type'|    |Playlist type 'public', 'private'|YES     |
+|'items'|    |comma-separated song_id's (replace existing items with a new object_id)|YES     |
+|'tracks'|    |comma-separated playlisttrack numbers matched to items in order|YES     |
 
 [Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/xml-responses/playlist_edit.xml)
 
@@ -555,7 +558,7 @@ ID
 
 ## shares
 
-* MINIMUM_API_VERSION=410001
+* MINIMUM_API_VERSION=420000
 
 This searches the shares and returns... shares
 @param array $input
@@ -571,7 +574,7 @@ This searches the shares and returns... shares
 
 ## share
 
-* MINIMUM_API_VERSION=410001
+* MINIMUM_API_VERSION=420000
 
 Return shares by UID
 @param array $input
@@ -584,7 +587,7 @@ Return shares by UID
 
 ## share_create
 
-* MINIMUM_API_VERSION=410001
+* MINIMUM_API_VERSION=420000
 
 Create a public url that can be used by anyone to stream media.
 Takes the file id with optional description and expires parameters.
@@ -602,7 +605,7 @@ Takes the file id with optional description and expires parameters.
 
 ## share_edit
 
-* MINIMUM_API_VERSION=410001
+* MINIMUM_API_VERSION=420000
 
 Update the description and/or expiration date for an existing share.
 Takes the share id to update with optional description and expires parameters.
@@ -620,7 +623,7 @@ Takes the share id to update with optional description and expires parameters.
 
 ## share_delete
 
-* MINIMUM_API_VERSION=410001
+* MINIMUM_API_VERSION=420000
 
 Delete an existing share.
 
@@ -633,7 +636,7 @@ Delete an existing share.
 
 ## get_similar
 
-* MINIMUM_API_VERSION=410001
+* MINIMUM_API_VERSION=420000
 
 Return similar artist id's or similar song ids compared to the input filter
 @param array $input
@@ -724,7 +727,7 @@ ALBUM
 
 ## podcasts
 
-* MINIMUM_API_VERSION=410001
+* MINIMUM_API_VERSION=420000
 
 Get information about podcasts
 @param array $input
@@ -737,7 +740,7 @@ Get information about podcasts
 
 ## podcast
 
-* MINIMUM_API_VERSION=410001
+* MINIMUM_API_VERSION=420000
 
 Get the podcast from it's id.
 @param array $input
@@ -750,7 +753,7 @@ Get the podcast from it's id.
 
 ## podcast_create
 
-* MINIMUM_API_VERSION=410001
+* MINIMUM_API_VERSION=420000
 
 Create a podcast that can be used by anyone to stream media.
 Takes the url and catalog parameters.
@@ -764,7 +767,7 @@ Takes the url and catalog parameters.
 
 ## podcast_edit
 
-* MINIMUM_API_VERSION=410001
+* MINIMUM_API_VERSION=420000
 
 Update the description and/or expiration date for an existing podcast.
 Takes the podcast id to update with optional description and expires parameters.
@@ -778,7 +781,7 @@ Takes the podcast id to update with optional description and expires parameters.
 
 ## podcast_delete
 
-* MINIMUM_API_VERSION=410001
+* MINIMUM_API_VERSION=420000
 
 Delete an existing podcast.
 @param array $input
@@ -791,7 +794,7 @@ Delete an existing podcast.
 
 ## podcast_episodes
 
-* MINIMUM_API_VERSION=410001
+* MINIMUM_API_VERSION=420000
 
 This returns the episodes for a podcast
 @param array $input
@@ -804,7 +807,7 @@ This returns the episodes for a podcast
 
 ## podcast_episode
 
-* MINIMUM_API_VERSION=410001
+* MINIMUM_API_VERSION=420000
 
 Get the podcast_episode from it's id.
 @param array $input
@@ -817,7 +820,7 @@ Get the podcast_episode from it's id.
 
 ## podcast_episode_delete
 
-* MINIMUM_API_VERSION=410001
+* MINIMUM_API_VERSION=420000
 
 Delete an existing podcast_episode.
 @param array $input
@@ -894,7 +897,7 @@ Delete an existing user.
 
 ## licenses
 
-* MINIMUM_API_VERSION=410001
+* MINIMUM_API_VERSION=420000
 
 This returns licenses based on the specified filter
 @param array $input
@@ -912,7 +915,7 @@ This returns licenses based on the specified filter
 
 ## license
 
-* MINIMUM_API_VERSION=410001
+* MINIMUM_API_VERSION=420000
 
 This returns a single license
 @param array $input
@@ -925,7 +928,7 @@ This returns a single license
 
 ## license_songs
 
-* MINIMUM_API_VERSION=410001
+* MINIMUM_API_VERSION=420000
 
 This returns the songs for a license
 @param array $input
@@ -1061,7 +1064,7 @@ Search for a song using text info and then record a play if found. This allows o
 
 ## catalogs
 
-* MINIMUM_API_VERSION=410001
+* MINIMUM_API_VERSION=420000
 
 This searches the catalogs and returns... catalogs
 @param array $input
@@ -1074,7 +1077,7 @@ This searches the catalogs and returns... catalogs
 
 ## catalog
 
-* MINIMUM_API_VERSION=410001
+* MINIMUM_API_VERSION=420000
 
 Return catalog by UID
 @param array $input
@@ -1103,7 +1106,7 @@ Kick off a catalog update or clean for the selected catalog
 
 ## catalog_file
 
-* MINIMUM_API_VERSION=410001
+* MINIMUM_API_VERSION=420000
 
 Perform actions on local catalog files.
 Single file versions of catalog add, clean, verify and remove (delete)
