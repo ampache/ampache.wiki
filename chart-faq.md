@@ -13,7 +13,7 @@ If the graphs and charts are important to you you can do the following.
 To add the missing lib you can cd to the Ampache folder and run the following command.
 ```bash
   cd /var/www/html/ampache
-  sudo -u www-data composer require szymach/c-pchart
+  sudo -u www-data composer require szymach/c-pchart "2.*"
 ```
 
 ## Disable non-free packages in Ampache
