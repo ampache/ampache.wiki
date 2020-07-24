@@ -123,7 +123,7 @@ This first ACL will let us continue to login after we've enabled the Access Cont
 
 Last we'll need to define what is our local network so that Ampache knows when it needs to transcode
 
-#### ACL Local Network Deinfition
+#### ACL Local Network Definition
 
 | User  |  Type   | Start Address |  End Address   | Level |
 | :---: | :-----: | :-----------: | :------------: | :---: |
