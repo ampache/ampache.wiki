@@ -2,7 +2,16 @@
 
 ## Configuring Ampache
 
-Ampache strives to have sane defaults while providing the ability to change the configuration to meet a majority of people's needs. Ampache has two main locations for its config. The Config file located at _/config/ampache.cfg.php_ and the Database preferences which are per user and modified via the web interface.
+Ampache strives to have sane defaults while providing the ability to change the configuration to meet a majority of people's needs. Ampache has two main locations for its config. The Config file located at ```/config/ampache.cfg.php``` and the Database preferences which are per user and modified via the web interface.
+
+## Enable Debug Logging
+
+Ampache has a very in depth logging system that requires a few config options to be configured before you can log.
+
+* **debug** - Must be enabled so Ampache will write debugging information to the log.
+* **debug_level** - Debug Level tells Ampache how much information you want to log. Level 3 is a good place for an average user.
+* **log_path** - Folder to store the log (Default: "/var/log/ampache") Make sure you create the folder!
+* **log_filename** - The name of the log file.
 
 ## Web Interface Configuration Options
 
@@ -15,13 +24,15 @@ This section contains all of the preferences directly relating to the interface 
 * **Popular Threshold** - This setting determines how many Top artists, Top Albums, Statistics, Recently Played Tracks are listed throughout the interface. Larger numbers can increase load times as more data has to be displayed on any one page. The Default is 10.
 * **Language** - Ampache is translated into many different languages using GETTEXT, this is a list of all current translations. At any one moment some of the strings may be missing from any one of the translations. If you would like to fix a missing string or contribute a new language please read [Translating](https://github.com/ampache/ampache/blob/master/locale/base/TRANSLATIONS).
 
-* **Theme** - This sets the them for the current user. Ampache reads the /themes directory for a listing of all current installed themes. For more information on creating a theme see the [Themes](Themes).
+* **Theme** - This sets the them for the current user. Ampache reads the /themes directory for a listing of all current installed themes. For more information on creating a theme see the [Themes](https://github.com/ampache/ampache/wiki/Themes).
 
 * **Album Ellipse Threshold**, **Artist Ellipse Threshold** & **Title Ellipse Threshold** - These define how many letters, numbers, etc are displayed before a ellipse (...) is appended to the name and it is truncated. The truncation prevents interface distortion due to very long names.
 
 * **Min Album Size** - This defines the smallest album that will be viewable when Browsing by Album. This can effectively hide a large portion of your music so be careful. The default value is 0.
 
 * **Statistics Day Threshold** - This defines how many days are used to build the statistical displays in Ampache. Because the counts can get meaningless over the long periods of time, as it becomes impossible for new albums to ever make it near the top of the list you can limit the number of previous days used. The default value is 7, or one week.
+
+* **of_the_moment** - This defines the amount of items Album/Video of the Moment will display. The default value is 6.
 
 ### Streaming
 
@@ -65,6 +76,8 @@ This section is only visible to Administrators and pertains to non-user options 
 * **Non-Standard Http Port** - If defined this tells ampache to overwrite the current port and always use this port when building the stream URLs. Default 80
 
 * **Allow Streaming**, **Allow Democratic Play**, **Allow Localplay Play** - These options control which play types are currently allowed. Streaming is the only one enalbed by default as all other options require additional configuration on the part of the administrator.
+
+* **memory_cache** - This turns the caching mechanisms on or off, due to a large number of problems with people with very large catalogs and low memory settings this is off by default as it does significantly increase the memory requirements on larger catalogs. If you have the memory this can create a 2-3x speed improvement.
 
 ### Modules
 
