@@ -324,3 +324,9 @@ You also define on this screen the general Ampache behavior (installation type, 
 ![Installation screenshot](images/ampache_installation_05.png)
 
 The final step of installation is to create the initial administrative user.
+
+## Post Installation Tasks
+
+You might want to look at Ampache config file in ```config/ampache.cfg.php.dist```. There are many options available that allow you to customize and change almost every feature available.
+
+Make sure you check out [Basic Configuration](https://github.com/ampache/ampache/wiki/Basic) before you dive in!
