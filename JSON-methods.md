@@ -293,7 +293,7 @@ This returns a single license based on UID
 
 [Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/license.json)
 
-## license
+## license_songs
 
 * MINIMUM_API_VERSION=420000
 
