@@ -293,6 +293,19 @@ This returns a single license based on UID
 
 [Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/license.json)
 
+## license
+
+* MINIMUM_API_VERSION=420000
+
+This returns a list of songs based on the filter ID
+@param array $input
+
+|Input   |Type|Description|Optional|
+|--------|----|-----------|-------:|
+|'filter'|    |UID of license, returns song JSON|NO      |
+
+[Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/license_songs.json)
+
 ## tags
 
 * MINIMUM_API_VERSION=380001
