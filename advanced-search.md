@@ -59,6 +59,7 @@ Select the type of search based on the type of data you are searching for. (song
 |albumrating   |My Rating (Album)    |numeric          |song                 |
 |played_times  |# Played             |numeric          |song,album,artist    |
 |bitrate       |Bitrate              |numeric          |song                 |
+|has imageght  |Local Image          |boolean          |album,artist         |
 |image height  |Image Height         |numeric          |album,artist         |
 |image width   |Image Width          |numeric          |album,artist         |
 |yearformed    |Year                 |numeric          |artist               |
