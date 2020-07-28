@@ -842,6 +842,7 @@ This method has partial backwards compatibility with older api versions but shou
 |'limit'   |integer|                                                          |YES     |
 
 SONG
+
 [Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/stats%20(song).json)
 
 ARTIST
