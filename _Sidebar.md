@@ -49,6 +49,19 @@
 * [Coherence (3rd party UPnP / DLNA server)](Coherence)
 * [Podcasts](Podcasts)
 
+## Ampache API
+
+* [Ampache API](Ampache-API)
+  * [API Standards](API-Standards)
+  * [XML documentation](XML-methods)
+  * [JSON documentation](JSON-methods)
+  * [Advanced Search](advanced-search)
+* [Ampache API](Ampache-API-4-2-0)
+  * [XML docs (4.2.0)](XML-methods-4-2-0)
+  * [JSON docs (4.2.0)](JSON-methods-4-2-0)
+  * [Advanced Search (4.2.0)](advanced-search-4-2-0)
+    
+
 ## Ampache Clients
 
 * [Clients list](Clients)
@@ -64,11 +77,6 @@
 * [Coding standards](Coding-Standards)
 * [Code philosophy](Code-Philosophy)
 * [Localplay API](Localplay-API)
-* [Ampache API](Ampache-API)
-  * [API Standards](API-Standards)
-  * [XML documentation](XML-methods)
-  * [JSON documentation](JSON-methods)
-  * [Advanced Search](advanced-search)
 * [Ampache Plugins](plugins)
 * [Translating Ampache](https://github.com/ampache/ampache/blob/master/locale/base/TRANSLATIONS.md)
 * [Enhancement Requests](Enhancement-Requests)
