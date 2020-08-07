@@ -153,8 +153,6 @@ For more in depth information regarding the different api servers you can view t
 * album_songs
 * tags
 * tag
-* licenses (MINIMUM_API_VERSION=420000)
-* license (MINIMUM_API_VERSION=420000)
 * tag_artists
 * tag_albums
 * tag_songs
