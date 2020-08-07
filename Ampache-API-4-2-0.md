@@ -134,14 +134,45 @@ For more in depth information regarding the different api servers you can view t
 
 ### Non-Data Methods
 
+**NEW in 4.2.0**
+
+* message
+
+**Existing methods**
+
 * handshake
 * ping
 * goodbye
 * url_to_song
 * check_parameter
-* message (NEW in 4.2.0)
 
 ### Data Methods
+
+**NEW in 4.2.0**
+
+* shares
+* share
+* share_create
+* share_edit
+* share_delete
+* get_similar
+* podcasts
+* podcast
+* podcast_create
+* podcast_edit
+* podcast_delete
+* podcast_episodes
+* podcast_episode
+* podcast_episode_delete
+* catalogs
+* catalog
+* catalog_file
+* licenses
+* license
+* license_songs
+* update_podcast
+
+**Existing methods**
 
 * get_indexes
 * artists
@@ -153,8 +184,6 @@ For more in depth information regarding the different api servers you can view t
 * album_songs
 * tags
 * tag
-* licenses (NEW in 4.2.0)
-* license (NEW in 4.2.0)
 * tag_artists
 * tag_albums
 * tag_songs
@@ -171,23 +200,6 @@ For more in depth information regarding the different api servers you can view t
 * playlist_add_song
 * playlist_remove_song
 * playlist_generate
-* shares (NEW in 4.2.0)
-* share (NEW in 4.2.0)
-* share_create (NEW in 4.2.0)
-* share_edit (NEW in 4.2.0)
-* share_delete (NEW in 4.2.0)
-* get_similar (NEW in 4.2.0)
-* podcasts (NEW in 4.2.0)
-* podcast (NEW in 4.2.0)
-* podcast_create (NEW in 4.2.0)
-* podcast_edit (NEW in 4.2.0)
-* podcast_delete (NEW in 4.2.0)
-* podcast_episodes (NEW in 4.2.0)
-* podcast_episode (NEW in 4.2.0)
-* podcast_episode_delete (NEW in 4.2.0)
-* catalogs (NEW in 4.2.0)
-* catalog (NEW in 4.2.0)
-* catalog_file (NEW in 4.2.0)
 * search_songs
 * videos
 * video
@@ -202,9 +214,6 @@ For more in depth information regarding the different api servers you can view t
 * flag
 * record_play
 * scrobble
-* licenses (NEW in 4.2.0)
-* license (NEW in 4.2.0)
-* license_songs (NEW in 4.2.0)
 * followers
 * following
 * toggle_follow
@@ -215,7 +224,6 @@ For more in depth information regarding the different api servers you can view t
 * update_from_tags
 * update_artist_info
 * update_art
-* update_podcast (NEW in 4.2.0)
 
 ### Control Methods
 
