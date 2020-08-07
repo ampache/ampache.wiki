@@ -160,7 +160,7 @@ For more in depth information regarding the different api servers you can view t
 * tag_songs
 * songs
 * song
-* advanced_search
+* [advanced_search](https://github.com/ampache/ampache/wiki/advanced-search-4-2-0)
 * stats
 * playlists
 * playlist
