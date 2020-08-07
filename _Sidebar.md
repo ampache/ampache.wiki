@@ -56,7 +56,7 @@
   * [XML documentation](XML-methods)
   * [JSON documentation](JSON-methods)
   * [Advanced Search](advanced-search)
-* [Ampache API](Ampache-API-4-2-0)
+* [Ampache API (4.2.0)](Ampache-API-4-2-0)
   * [XML docs (4.2.0)](XML-methods-4-2-0)
   * [JSON docs (4.2.0)](JSON-methods-4-2-0)
   * [Advanced Search (4.2.0)](advanced-search-4-2-0)
