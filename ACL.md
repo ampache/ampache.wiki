@@ -39,7 +39,7 @@ This is a range of IP addresses represented by a pair of dotted quad's. This doe
   * Tells Ampache which IP addresses should be considered local to the server and which ones are remote
   * Default not applicable
 * **RPC** - Used to control remote access to your Ampache installation
-  * Remote access to the [XML API](XML-API)
+  * Remote access to the [XML API](Ampache-API)
   * Remote Sync using XML-RPC.
   * Restricts based on IP + USER + KEY, KEY may not be blank
   * Defaults to DENY FROM ALL
