@@ -22,6 +22,8 @@
 |               [iAmp-Mobile](https://github.com/bahamas10/iAmp-Mobile)                |            iOS            |                           Another Ampache player for iPhone (Abandoned)                           |
 |               [Ampacheberry](https://code.google.com/p/ampacheberry/)                |        BlackBerry         |                             Ampache player for BlackBerry (Abandoned)                             |
 |             [Kodi Plugin](https://github.com/ampache/ampache-xbmc-plugin)              | Linux / Windows / Android |                                   Plugin for Kodi Media center                                    |
+|[Pragha](https://pragha-music-player.github.io)| Linux |Pragha Music Player|
+
 
 ## Tools and plugins using the API
 
