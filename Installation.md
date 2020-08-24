@@ -4,7 +4,29 @@
 
 ## Prerequisites
 
-This document assumes that you have installed and configured all prerequisites listed in the [README](https://github.com/ampache/ampache/blob/develop/README.md#requirements).
+* A web server. All of the following have been used, though Ampache receives the most testing with Apache:
+  * Apache
+  * lighttpd
+  * nginx
+  * IIS
+* PHP 7.1 or greater. (Currently tested on php7.4-fpm)
+* PHP modules:
+  * PDO
+  * PDO_MYSQL
+  * hash
+  * session
+  * json
+  * intl (Ampache develop)
+  * simplexml (optional)
+  * curl (optional)
+
+* For FreeBSD The following php modules must be loaded:
+  * php-xml
+  * php-dom
+  * php-intl (Ampache develop)
+  * MySQL
+
+* MySQL 8.x / MariaDB 10.x
 
 ## Download
 
