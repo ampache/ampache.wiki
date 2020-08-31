@@ -1,4 +1,4 @@
-# JSON Methods 4.2.0
+# JSON Methods Ampache 4.2.x
 
 Lets go through come calls and examples that you can do for each JSON method.
 
@@ -91,8 +91,6 @@ PLAYLIST
 
 ## advanced_search
 
-* **CHANGED** in 4.2.0
-
 ### Changes to text searches
 
 * 'is not' has been added shifting values down the list.
@@ -109,7 +107,7 @@ You can pass multiple rules as well as joins to create in depth search results
 Rules must be sent in groups of 3 using an int (starting from 1) to designate which rules are combined.
 Use operator ('and'|'or') to choose whether to join or separate each rule when searching.
 
-Refer to the [Advanced Search](advanced-search) page for details about creating searches.
+Refer to the [Advanced Search](API-advanced-search.md) page for details about creating searches.
 
 @param array $input
 
@@ -119,6 +117,7 @@ Refer to the [Advanced Search](advanced-search) page for details about creating 
     * operator = (string) 'and'|'or' (whether to match one rule or all)
     * rules = (array) = [[rule_1,rule_1_operator,rule_1_input], [rule_2,rule_2_operator,rule_2_input], [etc]]
     * type = (string) 'song', 'album', 'artist', 'playlist', 'label', 'user', 'video'
+    * random = (integer) 0|1 (random order of results; default to 0)
     * offset = (integer)
     * limit' = (integer)
 
@@ -429,8 +428,6 @@ This create a new playlist and return it
 [Example](https://raw.githubusercontent.com/ampache/python3-ampache/master/docs/json-responses/playlist_create.json)
 
 ## playlist_edit
-
-* **CHANGED** in 4.2.0
 
 This modifies name and type of a playlist
 Previously name and type were mandatory while filter wasn't. this has been reversed.
