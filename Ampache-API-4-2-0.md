@@ -1,8 +1,12 @@
-# Ampache's XML (& JSON!) API 4.2.0
+# Ampache's XML (& JSON!) API Ampache 4.2.x
 
-**Compatible Versions:** Ampache 4.2.0-release
+**Compatible Versions:**
 
-Ampache Provides an API for pulling out it's meta data in the form of simple XML documents. This was originally created for use by [Amarok](http://amarok.kde.org/), but there is no reason it couldn't be used to create other front-ends to the Ampache data. Access to the API is controlled by the Internal [Access Control Lists](ACL). The KEY defined in the ACL is the passphrase that must be used to establish an API session. Currently all requests are limited to a maximum of 5000 results for performance reasons. To get additional results pass offset as an additional parameter.
+* 4.2.0-release
+* 4.2.1-release
+* Ampache develop
+
+Ampache Provides an API for pulling out it's meta data in the form of simple XML documents. This was originally created for use by [Amarok](http://amarok.kde.org/), but there is no reason it couldn't be used to create other front-ends to the Ampache data. Access to the API is controlled by the Internal [Access Control Lists](API-acls.md). The KEY defined in the ACL is the passphrase that must be used to establish an API session. Currently all requests are limited to a maximum of 5000 results for performance reasons. To get additional results pass offset as an additional parameter.
 If you have any questions or requests for this API please submit a [Feature Request](https://github.com/ampache/ampache/issues?state=closed). All dates in the API calls should be passed as [ISO 8601](http://en.wikipedia.org/wiki/ISO_8601) dates.
 
 ## Sending Handshake Request
@@ -119,7 +123,30 @@ All future interactions with the Ampache API must include the `AUTHENTICATION_TO
 
 ## Errors
 
-All errors will be returned as an XML document as specified in the [XML API Error Document](XML-API-ERRORS). When possible the text part of the message will be translated into the users configured language.
+Ampache's XML errors are loosely based around the HTTP status codes. All errors are returned in the form of an XML Document however the string error message provided is translated into the language of the Ampache server in question. All services should only use the code value.
+
+## Example Error
+
+```xml
+<root>
+      <error code="501">Access Control Not Enabled</error>
+</root>
+```
+
+## Current Error Codes
+
+All error codes are accompanied by a string value for the error and derived from the [HTTP/1.1 Status Codes](http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html)
+
+* **501**
+  * This is a fatal error, the Ampache server you have requested does not currently have access control enabled. The API is disabled.
+* **400**
+  * Used when you have specified a valid method but something about the input is incorrect / invalid. See Error message for details, but do not re-attempt the exact same request.
+* **401**
+  * This is a temporary error, this means no valid session was passed or the handshake failed. This should be an indication for services to attempt another handshake
+* **403**
+  * This is a fatal error, the ACL on the Ampache server prevents access from the current source IP Address.
+* **405**
+  * This is a fatal error, the service requested a method that the API does not implement.
 
 ## Methods
 
@@ -129,50 +156,19 @@ You can also pass it `limit=none` to overcome the `limit` limitation and return 
 
 For more in depth information regarding the different api servers you can view the following documentation pages.
 
-* [XML Documentation (4.2.0)](XML-methods-4-2-0)
-* [JSON Documentation (4.2.0)](JSON-methods-4-2-0)
+* [XML Documentation (develop)](API-XML-methods.md)
+* [JSON Documentation (develop)](API-JSON-methods.md)
 
 ### Non-Data Methods
-
-**NEW in 4.2.0**
-
-* message
-
-**Existing methods**
 
 * handshake
 * ping
 * goodbye
 * url_to_song
 * check_parameter
+* message
 
 ### Data Methods
-
-**NEW in 4.2.0**
-
-* shares
-* share
-* share_create
-* share_edit
-* share_delete
-* get_similar
-* podcasts
-* podcast
-* podcast_create
-* podcast_edit
-* podcast_delete
-* podcast_episodes
-* podcast_episode
-* podcast_episode_delete
-* catalogs
-* catalog
-* catalog_file
-* licenses
-* license
-* license_songs
-* update_podcast
-
-**Existing methods**
 
 * get_indexes
 * artists
@@ -203,6 +199,26 @@ For more in depth information regarding the different api servers you can view t
 * search_songs
 * videos
 * video
+* shares
+* share
+* share_create
+* share_edit
+* share_delete
+* get_similar
+* podcasts
+* podcast
+* podcast_create
+* podcast_edit
+* podcast_delete
+* podcast_episodes
+* podcast_episode
+* podcast_episode_delete
+* catalogs
+* catalog
+* catalog_file
+* licenses
+* license
+* license_songs
 * user
 * user_create
 * user_update
@@ -224,6 +240,7 @@ For more in depth information regarding the different api servers you can view t
 * update_from_tags
 * update_artist_info
 * update_art
+* update_podcast
 
 ### Control Methods
 
