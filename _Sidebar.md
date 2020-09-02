@@ -51,15 +51,14 @@
 
 ## Ampache API
 
-* [Ampache API](Ampache-API)
-  * [API Standards](API-Standards)
-  * [XML documentation](XML-methods)
-  * [JSON documentation](JSON-methods)
-  * [Advanced Search](advanced-search)
-* [Ampache API (4.2.x)](Ampache-API-4-2-0)
-  * [XML docs (4.2.x)](XML-methods-4-2-0)
-  * [JSON docs (4.2.x)](JSON-methods-4-2-0)
-  * [Advanced Search (4.2.x)](advanced-search-4-2-0)
+* [Ampache API 4.2.0](http://ampache.org/api/)
+  * [API Standards](http://ampache.org/api/api-standards)
+  * [API Errors](http://ampache.org/api/api-errors)
+  * [XML Methods](http://ampache.org/api/api-xml-methods)
+  * [JSON Methods](http://ampache.org/api/api-json-methods)
+  * [Advanced Search](http://ampache.org/api/api-advanced-search)
+  * [Old Versions](http://ampache.org/api/old-versions)
+  * [API Examples](http://ampache.org/api/api-examples)
     
 
 ## Ampache Clients
