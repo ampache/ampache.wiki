@@ -51,6 +51,7 @@
 
 ## Ampache API
 
+* [Information](API)
 * [Ampache API 4.2.0](http://ampache.org/api/)
   * [API Standards](http://ampache.org/api/api-standards)
   * [API Errors](http://ampache.org/api/api-errors)
