@@ -58,8 +58,8 @@
   * [XML Methods](http://ampache.org/api/api-xml-methods)
   * [JSON Methods](http://ampache.org/api/api-json-methods)
   * [Advanced Search](http://ampache.org/api/api-advanced-search)
-  * [Old Versions](http://ampache.org/api/old-versions)
-  * [API Examples](http://ampache.org/api/api-examples)
+* [Old Versions](http://ampache.org/api/old-versions)
+* [API Examples](http://ampache.org/api/api-examples)
     
 
 ## Ampache Clients
