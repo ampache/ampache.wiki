@@ -1,10 +1,10 @@
 # Ampache API
 
-Ampache has an open, published API that can allow 3rd party applications to integrate with the music, meta-data, and album art held by Ampache. The primary use for this API is to expose your Ampache server to mobile devices while maintaining a native and fully functional client without having to rely on a web browser. Full documentation for developers on Ampache's API can be found at [XML-API Development](XML-API)
+Ampache has an open, published API that can allow 3rd party applications to integrate with the music, meta-data, and album art held by Ampache. The primary use for this API is to expose your Ampache server to mobile devices while maintaining a native and fully functional client without having to rely on a web browser. Full documentation for developers on Ampache's API can be found at [ampache.org](http://ampache.org/api/)
 
 ## Enabling use of the API
 
-The API is disabled out of the box in versions earlier Ampache 3.5.4. You will need to make a few modifications to the default Ampache configuration.
+The API is disabled out of the box in versions earlier than Ampache 3.5.4. You will need to make a few modifications to the default Ampache configuration.
 
 _Note on CORS_: If you plan on using any of the API provided by Ampache from a browser (using JavaScript code for instance), you should be aware of the necessity of enabling [CORS headers](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing). Information on how to set them for various webservers can be found [here](https://www.w3.org/wiki/CORS_Enabled).
 
@@ -12,15 +12,15 @@ _Note on CORS_: If you plan on using any of the API provided by Ampache from a b
 
 As of Ampache 3.5.4 the API should work out of the box without any modifications. If you are upgrading from a previous version you will need to add an API/RPC [Access Control List](ACL) for any IP addresses that you wish to use the API from.
 
-In most cases people will want to open up all addresses to use the API, which can be accomplished by entering _0.0.0.0_ for the Start IP and _255.255.255.255_ for the end IP. When creating the ACL entry leave everything as default until you know what the settings are for.  If you are familiar with the networks you will be connecting from, feel free to customize these ACL's for your setup. You should also check and make sure that `access_control=true` is set in your config file. If you have upgraded Ampache from a version before 3.4.x access_control was disabled by default.
+In most cases people will want to open up all addresses to use the API, which can be accomplished by entering _0.0.0.0_ for the Start IP and _255.255.255.255_ for the end IP. When creating the ACL entry leave everything as default until you know what the settings are for. If you are familiar with the networks you will be connecting from, feel free to customize these ACL's for your setup. You should also check and make sure that `access_control=true` is set in your config file. If you have upgraded Ampache from a version before 3.4.x access_control was disabled by default.
 
 Troubleshooting:
 
 * The 3.5.x and newer APIs use your web interface username and password. If you have recently upgraded from Ampache 3.4.x you will need to log into the web interface and reset your password before the API will work.
 
-* If you recieve an ACL error it is because your Ampache install is either missing the API/RPC [Access Control List](ACL) or the IP you are accessing from is outside the currently defined ACL. Verify your ACLs and, if needed [enable logging](Troubleshooting#Enable-Logging) to get more detailed debug information.
+* If you receive an ACL error it is because your Ampache install is either missing the API/RPC [Access Control List](ACL) or the IP you are accessing from is outside the currently defined ACL. Verify your ACLs and, if needed [enable logging](Troubleshooting#Enable-Logging) to get more detailed debug information.
 
-* It's possible that an ACL error is an erroneous error message, particularly in regard to Amarok.  Amarok fails because your RPC version is too old, but doesn't report it.  It then attempts to get through the ACL and you get the ACL message not because the ACL itself is failing, but your client cannot connect do to the previous Version Too Old.  Amarok only reports the last error it got, not the first.
+* It's possible that an ACL error is an erroneous error message, particularly in regard to Amarok. Amarok fails because your RPC version is too old, but doesn't report it. It then attempts to get through the ACL and you get the ACL message not because the ACL itself is failing, but your client cannot connect do to the previous Version Too Old. Amarok only reports the last error it got, not the first.
 
 ## Note about SSL
 
@@ -29,7 +29,7 @@ Using Ampache over SSL is recommended for security and privacy reasons, but it c
 ## For Apache users
 
 * Default configuration is for Apache web server, you have to adapt /rest/.htaccess script for your web server if you're not using Apache
-* Url rewriting Apache mod must be enabled and your Apache configuration must allow configuration override (AllowOverride all).
+* URL rewriting Apache mod must be enabled and your Apache configuration must allow configuration override (AllowOverride all).
 * If not already done, you may need to copy /play/.htaccess.dist -> /play/.htaccess and /rest/.htaccess.dist -> /rest/.htaccess (and modify local paths as applicable)
 
 ## For Nginx users
@@ -100,11 +100,6 @@ You should get the following XML response:
 ```
 
 If you get successfully this XML message, you can now add your server on a Subsonic client, adding `http://localhost/ampache` as web server url.
-
-## Plex API
-
-Plex has become closed source to the point that we are unable to support this backend.
-It has been removed in v4.x.x
 
 ## DAAP API
 
