@@ -56,3 +56,18 @@ web_path = "/ampache"
 ```
 
 * Edit the `.htaccess` file accordingly, e.g. replacing `/play/` by `/ampache/play`.
+
+# Errors during Playback
+When your Subsonic Client can successfully login to your Ampache server, can retrieve the Library, but fails to play music (Client status is Downloading 0 B), the following may help:
+
+## Situation
+The following applies when:
+* Your Ampache server has no access to the internet directly (e.g. you are using a proxy server for that).
+* Your Ampache server is accessible through the internet.
+
+## Resolution
+Allow access from your Ampache server to your external IP-address on port 443.
+
+## Background information
+Having the above stated issue will result in messages in your Ampache log (Provided logging is turned on):
+`2020-09-15T19:02:29+00:00 [bbl] (subsonic_api.class) -> Stream error: Failed to connect to your-external-hostname port 443: Connection timed out`
