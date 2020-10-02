@@ -3,7 +3,7 @@
 |Client Name|     Operating Systems     |  Description                                     |
 | :-------: | :-----------------------: | :----------------------------------------------: |
 |[SubMusic](https://apps.garmin.com/en-US/apps/600bd75f-6ccf-4ca5-bc7a-0a4fcfdcf794) |   apps.garmin.com   |Synchronize playlists from your own music server: Nextcloud - Subsonic - Ampache - Airsonic|
-|[Volusonic](https://volumio.org) Plugin for Volumio|   [Volumio](https://volumio.org)   | Allows any subsonic API (1.10.2 minimum, full features >=1.14.0) capable server (subsonic / airsonic / ampache / owncloud / nextcloud / etc..) to be used as a backend for Volumio|
+|[Volusonic](https://volumio.org) Plugin for Volumio|   [Volumio](https://volumio.org)   | Allows any subsonic API (1.10.2 minimum, full features >=1.14.0) capable server (subsonic / airsonic / ampache / owncloud / nextcloud / etc..) to be used as a backend for Volumio (install directly from volumio)|
 
 ## XML-API clients
 
