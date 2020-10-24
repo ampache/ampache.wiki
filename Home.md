@@ -52,7 +52,7 @@ Originally released in 2001, Ampache has maintained a somewhat small but fiercel
 * [Subsonic Backend](API#subsonic-api) - Compatibility with any Subsonic client
 * [DAAP Backend](API#daap-api)
 * [UPnP Backend](API#upnp-api)
-* [Localplay for Httpq/MPD/VLC/XBMC](Localplay), [Stream](Stream), [Democratic](Democratic)
+* [Localplay for Httpq/MPD/VLC/XBMC](Localplay), [Stream](Stream), and [Democratic Playlists](Democratic)
 * Live streams/radio
 * Subsonic remote catalog (you can import music coming from an existing Subsonic instance)
 * SoundCloud remote catalog
