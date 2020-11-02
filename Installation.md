@@ -64,6 +64,16 @@ tar -xvzf master.tar.gz
 mv master /var/www/html/ampache
 ```
 
+### Raspbian / RaspiOS example (Debian)
+
+The process for a Raspberry Pi is essentially the same as installing an Apache webserver, which Ampache runs on. Please refer to this guide: [Instructables guide](https://www.instructables.com/Installing-LAMP-Linux-Apache-MySQL-PHP-on-a-Raspbe/)
+
+N.B. If you have issues in adding the source for the catalogue and the source is an external USB drive plugged into the Pi, this may be a permissions issue. Try the following to allow Ampache to read the drive correctly:
+```
+sudo chmod 777 /mnt/USB/media
+```
+(The above example assumes your USB drive is under the /mnt directory and your files are within a folder called USB/media. If this doesn't work, try a lower level folder i.e. /mnt/USB for the above example).
+
 ## Composer
 
 Since 3.8.1, [Composer](https://getcomposer.org/) is used to manage dependencies.
