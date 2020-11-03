@@ -9,7 +9,6 @@ Thanks to its API, Ampache has also been integrated and can be used with many cl
 |                                       Client Name                                       |      Operating Systems       |              Description              |
 | :-------------------------------------------------------------------------------------: | :--------------------------: | :-----------------------------------: |
 |                               [VLC](http://www.videolan.org/)                               |    Linux / Windows / MAC     | Free and open source cross-platform multimedia player |
-|                            [WinAMP](http://www.winamp.com/)                             | Linux (Wine) / Windows / MAC |  Classic freemium media player  |
 |                        [Foobar2000](http://www.foobar2000.org/)                         |           Windows            |    Advanced freeware audio player    |
 | [Windows Media Player](http://windows.microsoft.com/en-us/windows/windows-media-player) |           Windows            |      Media player from Microsoft      |
 
