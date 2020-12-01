@@ -60,13 +60,17 @@
   * [Advanced Search](http://ampache.org/api/api-advanced-search)
 * [Old Versions](http://ampache.org/api/old-versions)
 * [API Examples](http://ampache.org/api/api-examples)
-    
 
 ## Ampache Clients
 
 * [Clients list](Clients)
   * [API Clients](client-api)
 * [Demo Server](demo-server)
+
+## Plugins
+
+* [Ampache Plugin List](ampache-plugins)
+* [Write a Plugin](writing-plugins)
 
 ## Theming
 
