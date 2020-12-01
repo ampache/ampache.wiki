@@ -68,7 +68,7 @@
 
 ## Plugins
 
-* [Ampache Plugin List](ampache-plugins)
+* [Official Plugins](ampache-plugins)
 * [Write a Plugin](writing-plugins)
 
 ## Theming
