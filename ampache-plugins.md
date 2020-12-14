@@ -46,7 +46,7 @@ Show something on the main page/index using the 'display_home' method.
 
 ### Catalog Favorites
 
-Description: Catalogue favourites on homepage
+Description: Catalog favorites on homepage
 
 Version: 000002
 
