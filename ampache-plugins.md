@@ -30,11 +30,15 @@ Description: Flattr donation button on user page
 
 Version: 000001
 
+![image](https://user-images.githubusercontent.com/1305249/102038606-6f726200-3e13-11eb-8987-17487a9b467e.png)
+
 ### Paypal
 
 Description: PayPal donation button on user page
 
 Version: 000001
+
+![image](https://user-images.githubusercontent.com/1305249/102038654-8c0e9a00-3e13-11eb-8d41-aaf468664e43.png)
 
 ## Homepage Plugins
 
@@ -46,11 +50,15 @@ Description: Catalogue favourites on homepage
 
 Version: 000002
 
+![image](https://user-images.githubusercontent.com/1305249/102038697-a8123b80-3e13-11eb-9dfa-3f45ddacc180.png)
+
 ### Friends Timeline
 
 Description: Friend's Timeline on homepage
 
 Version: 000001
+
+![image](https://user-images.githubusercontent.com/1305249/102038744-c5dfa080-3e13-11eb-8d8e-08ddd37fbf67.png)
 
 ### Personal Favorites
 
@@ -58,17 +66,23 @@ Description: Personal favorites on homepage
 
 Version: 000002
 
+![image](https://user-images.githubusercontent.com/1305249/102038777-dd1e8e00-3e13-11eb-96a1-8092a01dd63f.png)
+
 ### RSSView
 
 RSS View
 
 Version: 000001
 
+![image](https://user-images.githubusercontent.com/1305249/102038931-3e466180-3e14-11eb-8fcf-38cb21c59d46.png)
+
 ### Shout Home
 
 Description: Shoutbox on homepage
 
 Version: 000001
+
+![image](https://user-images.githubusercontent.com/1305249/102039028-764da480-3e14-11eb-97b5-542409f2a288.png)
 
 ## Metadata Plugins
 
