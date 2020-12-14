@@ -216,11 +216,15 @@ Description: Facebook share
 
 Version: 000001
 
+![image](https://user-images.githubusercontent.com/1305249/102039459-903bb700-3e15-11eb-82b1-db047f0957ae.png)
+
 ### Twitter
 
 Description: Twitter share
 
 Version: 000001
+
+![image](https://user-images.githubusercontent.com/1305249/102039537-dd1f8d80-3e15-11eb-97dd-96e80c934957.png)
 
 ## Shortener Plugins
 
