@@ -70,7 +70,7 @@ Version: 000002
 
 ### RSSView
 
-RSS View
+Description: RSS View will fetch recent items from any RSS feed and display them on the homepage.
 
 Version: 000001
 
