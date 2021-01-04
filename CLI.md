@@ -9,17 +9,26 @@ Ampache ships with several scripts designed to be run from the command line whic
 Tool for updating catalogs. You might consider running it from `cron`.
 
 ```Shell
-Usage: catalog_update.inc [-n CATALOG NAME] [-t CATALOG TYPE] [-h|-c|-v|-a|-g|-t]
+Usage: catalog_update.inc [-n CATALOG NAME] [-t CATALOG TYPE] [-h|-m|-c|-v|-a|-g|-u|-i|-o] (!)
         Default behaviour is to do all on local catalog(s)
 
--h      This help display
--n      Catalog Name (Optional)
--t      Catalog Type (Optional)
--c      Clean Catalogs
--v      Verify Catalogs
--a      Add to Catalogs
--g      Gather Art
+-h      This help message
+-n      Name of Catalog (optional)
+-t      Type of Catalog (optional)
+-m      Temporarily deactivates PHP memory limit (1)
+-c      Cleans Catalogs from orphaned entries
+-v      Verifies Catalog entries and updates them if related files have new information
+-a      Adds new media to Catalogs
+-g      Gathers media Art
+-u      Update artist information in db and fetch similar artists from last.fm Make sure lastfm_api_key is set in your configuration file
+-i      Imports playlists
+-o      Optimizes database tables (2)
 ```
+
+Examples:
+
+* to clean (remove missing files from catalog): `php /var/www/ampache/bin/catalog_update.inc -c`
+* to clean+verify+add+gather (ampache update): `php /var/www/ampache/bin/catalog_update.inc -c -v -a -g`
 
 ### bin/channel_run.inc
 
