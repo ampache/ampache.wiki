@@ -4,7 +4,7 @@ The current Preview of Ampache 5.0.0 has integrated a lot of changes to the PHP 
 
 https://github.com/ampache/ampache/releases/tag/5.0.0-pre-release3
 
-While it will function the same way as a user, the backend has been updated and will require some tweaks to your install.
+While it will function the same way as a user; but the backend has been updated and will require some tweaks to your install.
 
 This is a major rewrite and will break if you aren't aware of the changes.
 
@@ -43,7 +43,7 @@ All your commands will need to be updated to match the new command structure.
 For example the cron service command would change to the following
 ```
 ExecStart=php bin/cron.inc
-ExecStart=bin/cli run:cronProcess
+ExecStart=php bin/cli run:cronProcess
 ```
 
 All the arguments and options remain the same, just the executable that has changed.
