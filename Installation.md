@@ -67,6 +67,7 @@ mv master /var/www/html/ampache
 ### Raspbian / RaspiOS example (Debian)
 
 The process for a Raspberry Pi is essentially the same as installing an Apache webserver, which Ampache runs on. The following guides may be useful:
+* [https://randomnerdtutorials.com/raspberry-pi-apache-mysql-php-lamp-server/](Random nerd tutorials)
 * [Instructables guide](https://www.instructables.com/Installing-LAMP-Linux-Apache-MySQL-PHP-on-a-Raspbe/)
 * [DigitalOcean guide](https://www.digitalocean.com/community/tutorials/how-to-install-the-ampache-music-streaming-server-on-ubuntu-18-04)
 * [Howtoforge guide](https://www.howtoforge.com/how-to-install-the-ampache-music-streaming-server-on-ubuntu-2004/)
