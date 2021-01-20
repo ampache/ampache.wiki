@@ -85,100 +85,101 @@ For Mac users ( High Sierra & Mojave) - brew install composer
 ## MySQL database creation - Debian / Raspberry Pi (PiOS) ##
 
 Open a new terminal window and run:<br>
-`sudo apt-get installapache2 mariadb-server mysqld php7.0 php7.0-mbstring php-mysql php7.0-gd php7.0-mcrypt php7.0-mysql php7.0-cli php7.0-curl php7.0-xml ffmpeg links git`
-Hit 'y' when asked if you want to install the above programs
+`sudo apt-get installapache2 mariadb-server mysqld php7.0 php7.0-mbstring php-mysql php7.0-gd php7.0-mcrypt php7.0-mysql php7.0-cli php7.0-curl php7.0-xml ffmpeg links git`<br>
+Hit 'y' when asked if you want to install the above programs<br>
 
-sudo systemctl enable mariadb
-depending on your setup, you might still need to use:
-sudo mysql_secure_installation
+`sudo systemctl enable mariadb`<br>
+depending on your setup, you might still need to use:<br>
+`sudo mysql_secure_installation`<br>
 
-You should see MariaDB installation instructions:
-- press enter to enter no root password
-- change the root password when prompted to something you will remember
-- re-enter
-- remove anonymous users: Y
-- disallow root login remotely: N
-- remove test DB: Y
-- reload privilege tables: Y
+You should see MariaDB installation instructions:<br>
+- press enter to enter no root password<br>
+- change the root password when prompted to something you will remember<br>
+- re-enter<br>
+- remove anonymous users: Y<br>
+- disallow root login remotely: N<br>
+- remove test DB: Y<br>
+- reload privilege tables: Y<br>
 
-Now run:
-`sudo sync`
-`sudo mysql -u root -p`
-- enter password you just created
+Now run:<br>
+`sudo sync`<br>
+`sudo mysql -u root -p`<br>
+- enter password you just created<br>
 
 You are now within the MySql DB, so the following commands are not Linux ones, but go straight into the MySQL DB and you will see:
-`MariaDB [(none)]>`
-At the above prompt, to create a user called _amp_ and an example password of _password123_, enter:
-`CREATE USER 'amp'@'localhost' IDENTIFIED BY 'password123';`
-Then setup the above user you just created:
-`GRANT ALL PRIVILEGES ON ampache.* TO 'amp'@'localhost';`
-Then type:
-`FLUSH PRIVILEGES;`
-and:
-`EXIT;`
-After each of the above command (except the last), you should get a return stating 'Query OK..'. If the line returns to the next one down without any reply, then your commands are not being received correctly.
+`MariaDB [(none)]>`<br>
+At the above prompt, to create a user called _amp_ and an example password of _password123_, enter:<br>
+`CREATE USER 'amp'@'localhost' IDENTIFIED BY 'password123';`<br>
+Then setup the above user you just created:<br>
+`GRANT ALL PRIVILEGES ON ampache.* TO 'amp'@'localhost';`<br>
+Then type:<br>
+`FLUSH PRIVILEGES;`<br>
+and:<br>
+`EXIT;`<br>
+After each of the above command (except the last), you should get a return stating 'Query OK..'. If the line returns to the next one down without any reply, then your commands are not being received correctly.<br>
 
-See also: [https://github.com/ampache/ampache/wiki/mysql-faq](Ampache Wiki - MySQL)
+See also: [https://github.com/ampache/ampache/wiki/mysql-faq](Ampache Wiki - MySQL)<br>
 
-Now move/rename the following files with the following commands:
-Move these files easily when using Linux with the following commands:
-`sudo mv /var/www/ampache/rest/.htaccess.dist /var/www/ampache/rest/.htaccess`
-`sudo mv /var/www/ampache/play/.htaccess.dist /var/www/ampache/play/.htaccess`
-`sudo mv /var/www/ampache/channel/.htaccess.dist /var/www/ampache/channel/.htaccess`
+Now move/rename the following files with the following commands:<br>
+Move these files easily when using Linux with the following commands:<br>
+`sudo mv /var/www/ampache/rest/.htaccess.dist /var/www/ampache/rest/.htaccess`<br>
+`sudo mv /var/www/ampache/play/.htaccess.dist /var/www/ampache/play/.htaccess`<br>
+`sudo mv /var/www/ampache/channel/.htaccess.dist /var/www/ampache/channel/.htaccess`<br>
+`sudo mv /var/www/html/ampache/config/ampache.cfg.php.dist /var/www/html/ampache/config/ampache.cfg.php`<br>
 
-In your terminal window, we will use nano to edit an Apache file (you might use a different text editor to nano):
-`sudo nano /etc/apache2/apache2.conf`
-Find the following section headed:
-`<Directory /var/www/html/>`
-So that it reads:
-`<Directory /var/www/html/>`
-        `Options Indexes FollowSymLinks`
-        `AllowOverride All`
-        `Require all granted`
-`</Directory>`
-Close the window with Ctrl+X then Y to confirm changes.
-Run: 
-`sudo chmod 777 /var/www/html`
-`sudo systemctl restart apache2`
-`sudo a2enmod reweite`
+In your terminal window, we will use nano to edit an Apache file (you might use a different text editor to nano):<br>
+`sudo nano /etc/apache2/apache2.conf`<br>
+Find the following section headed:<br>
+`<Directory /var/www/html/>`<br>
+So that it reads:<br>
+`<Directory /var/www/html/>`<br>
+        `Options Indexes FollowSymLinks`<br>
+        `AllowOverride All`<br>
+        `Require all granted`<br>
+`</Directory>`<br>
+Close the window with Ctrl+X then Y to confirm changes.<br>
+Run: <br>
+`sudo chmod 777 /var/www/html`<br>
+`sudo systemctl restart apache2`<br>
+`sudo a2enmod reweite`<br>
 
-N.B. If you have issues in adding the source for the catalogue when setting up the webserver and the source is an external USB drive plugged into the Pi, this may be a permissions issue. Try the following to allow Ampache to read the drive correctly:
+N.B. If you have issues in adding the source for the catalogue when setting up the webserver and the source is an external USB drive plugged into the Pi, this may be a permissions issue. Try the following to allow Ampache to read the drive correctly:<br>
 ```
 sudo chmod 777 /mnt/USB/media
 ```
-(The above example assumes your USB drive is under the /mnt directory and your files are within a folder called USB/media. If this doesn't work, try a lower level folder i.e. /mnt/USB for the above example).
-
+(The above example assumes your USB drive is under the /mnt directory and your files are within a folder called USB/media. If this doesn't work, try a lower level folder i.e. /mnt/USB for the above example).<br>
 
 ## Web server configuration
 
 ### Apache
 
-Go to your web browser and direct it at the Ampache install page. For instance, if the local IP of your Ampache install is on IP 192.168.1.100, you would enter:
-[http://192.168.1.100/ampache/install.php](http://192.168.1.100/ampache/install.php)
+Go to your web browser and direct it at the Ampache install page. For instance, if the local IP of your Ampache install is on IP 192.168.1.100, you would enter:<br>
+[http://192.168.1.100/ampache/install.php](http://192.168.1.100/ampache/install.php)<br>
 
-Ampache is developed to work instantly with Apache without additional configuration except setting up a regular vhost.
+Ampache is developed to work instantly with Apache without additional configuration except setting up a regular vhost.<br>
 
 Some features requires url rewriting to work correctly. It is highly recommended to enable it.
 
 * Be sure mod_rewrite is enable on your Apache installation. Otherwise install/activate it and restart your Apache service
 * Check that Ampache website is allowed to override Apache settings (`AllowOverride All` in vhost config file for instance).
-* After Ampache installation, check that .htaccess files are installed properly. If not, copy the following files as bellow and edit them to match your Ampache public address (eg., `RewriteRule ^(/[^/]+|[^/]+/|/?)$ /play/index.php` become `RewriteRule ^(/[^/]+|[^/]+/|/?)$ /ampache/play/index.php` if your Ampache public url is `http://localhost/ampache/`).
+* After Ampache installation, check that .htaccess files are installed properly. If not, copy the following files as bellow and edit them to match your Ampache public address (eg., `RewriteRule ^(/[^/]+|[^/]+/|/?)$ /play/index.php` become `RewriteRule ^(/[^/]+|[^/]+/|/?)$ /ampache/play/index.php` if your Ampache public url is `http://localhost/ampache/`).<br>
 
-* `/rest/.htaccess.dist` => `/rest/.htaccess`
-* `/play/.htaccess.dist` => `/play/.htaccess`
-* `/channel/.htaccess.dist` => `/channel/.htaccess`
+* `/rest/.htaccess.dist` => `/rest/.htaccess`<br>
+* `/play/.htaccess.dist` => `/play/.htaccess`<br>
+* `/channel/.htaccess.dist` => `/channel/.htaccess`<br>
 
-Move these files easily when using Linux with the following commands:
+Move these files easily when using Linux with the following commands:<br>
 
-`sudo mv /var/www/ampache/rest/.htaccess.dist /var/www/ampache/rest/.htaccess`
-`sudo mv /var/www/ampache/play/.htaccess.dist /var/www/ampache/play/.htaccess`
-`sudo mv /var/www/ampache/channel/.htaccess.dist /var/www/ampache/channel/.htaccess`
+`sudo mv /var/www/ampache/rest/.htaccess.dist /var/www/ampache/rest/.htaccess`<br>
+`sudo mv /var/www/ampache/play/.htaccess.dist /var/www/ampache/play/.htaccess`<br>
+`sudo mv /var/www/ampache/channel/.htaccess.dist /var/www/ampache/channel/.htaccess`<br>
+`sudo mv /var/www/html/ampache/config/ampache.cfg.php.dist /var/www/html/ampache/config/ampache.cfg.php`<br>
 
 
 ### Nginx
 
-Working Nginx configuration sample for Ampache.
-If Ampache is served behind a reverse proxy using SSL, you will have to uncomment `fastcgi_param HTTPS on;` to prevent mixed content to be served.
+Working Nginx configuration sample for Ampache.<br>
+If Ampache is served behind a reverse proxy using SSL, you will have to uncomment `fastcgi_param HTTPS on;` to prevent mixed content to be served.<br>
 
 ```Nginx
 server {
