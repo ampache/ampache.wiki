@@ -141,20 +141,20 @@ So that it reads:<br>
 `</Directory>`<br>
 Close the window with Ctrl+X then Y to confirm changes.<br>
 
-Then:
-sudo nano /etc/apache2/sites-available/ampache.conf
-There should be one section, change the ServerName from localhost to your IP such as the one below. Note the folder changes too:
-`<VirtualHost *:80>`
-    `ServerName 192.168.1.100`
-    `DocumentRoot /var/www/ampache`
-    `<Directory /var/www/ampache/>`
-        `AllowOverride All`
-        `Require all granted`
-    `</Directory>`
-    `RewriteEngine on`
-    `CustomLog /var/log/apache2/ampache.access.log common`
-    `ErrorLog  /var/log/apache2/ampache.error.log`
-`</VirtualHost>`
+Then:<br>
+`sudo nano /etc/apache2/sites-available/ampache.conf`
+There should be one section, change the ServerName from localhost to your IP such as the one below. Note the folder changes too:<br>
+`<VirtualHost *:80>`<br>
+    `ServerName 192.168.1.100`<br>
+    `DocumentRoot /var/www/ampache`<br>
+    `<Directory /var/www/ampache/>`<br>
+        `AllowOverride All`<br>
+        `Require all granted`<br>
+    `</Directory>`<br>
+    `RewriteEngine on`<br>
+    `CustomLog /var/log/apache2/ampache.access.log common`<br>
+    `ErrorLog  /var/log/apache2/ampache.error.log`<br>
+`</VirtualHost>`<br>
 
 Run: <br>
 `sudo chmod 777 /var/www/html`<br>
