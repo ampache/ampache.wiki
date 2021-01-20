@@ -71,6 +71,7 @@ The process for a Raspberry Pi is essentially the same as installing an Apache w
 * [Instructables guide](https://www.instructables.com/Installing-LAMP-Linux-Apache-MySQL-PHP-on-a-Raspbe/)
 * [DigitalOcean guide](https://www.digitalocean.com/community/tutorials/how-to-install-the-ampache-music-streaming-server-on-ubuntu-18-04)
 * [Howtoforge guide](https://www.howtoforge.com/how-to-install-the-ampache-music-streaming-server-on-ubuntu-2004/)
+* [Nxnjz.net](https://nxnjz.net/2019/01/installation-of-ampache-on-ubuntu-18-04/)
 
 ## Composer
 
@@ -108,7 +109,8 @@ Now run:<br>
 
 You are now within the MySql DB, so the following commands are not Linux ones, but go straight into the MySQL DB and you will see:
 `MariaDB [(none)]>`<br>
-At the above prompt, to create a user called _amp_ (the standard _root_ one probably won't work) and an example password of _password123_, enter:<br>
+At the above prompt, you will create the _ampache_ DB, user called _amp_ (the standard _root_ one probably won't work) and an example password of _password123_, enter:<br>
+`CREATE DATABASE ampache;`
 `CREATE USER 'amp'@'localhost' IDENTIFIED BY 'password123';`<br>
 Then setup the above user you just created:<br>
 `GRANT ALL PRIVILEGES ON ampache.* TO 'amp'@'localhost';`<br>
@@ -127,7 +129,7 @@ Move these files easily when using Linux with the following commands:<br>
 `sudo mv /var/www/ampache/channel/.htaccess.dist /var/www/ampache/channel/.htaccess`<br>
 `sudo mv /var/www/html/ampache/config/ampache.cfg.php.dist /var/www/html/ampache/config/ampache.cfg.php`<br>
 
-In your terminal window, we will use nano to edit an Apache file (you might use a different text editor to nano):<br>
+In your terminal window, we will use nano to edit an Apache file (you might use a different text editor to nano, such as vim):<br>
 `sudo nano /etc/apache2/apache2.conf`<br>
 Find the following section headed:<br>
 `<Directory /var/www/html/>`<br>
@@ -138,10 +140,30 @@ So that it reads:<br>
         `Require all granted`<br>
 `</Directory>`<br>
 Close the window with Ctrl+X then Y to confirm changes.<br>
+
+Then:
+sudo nano /etc/apache2/sites-available/ampache.conf
+There should be one section, change the ServerName from localhost to your IP such as the one below. Note the folder changes too:
+`<VirtualHost *:80>`
+    `ServerName 192.168.1.100`
+    `DocumentRoot /var/www/ampache`
+    `<Directory /var/www/ampache/>`
+        `AllowOverride All`
+        `Require all granted`
+    `</Directory>`
+    `RewriteEngine on`
+    `CustomLog /var/log/apache2/ampache.access.log common`
+    `ErrorLog  /var/log/apache2/ampache.error.log`
+`</VirtualHost>`
+
 Run: <br>
 `sudo chmod 777 /var/www/html`<br>
 `sudo systemctl restart apache2`<br>
 `sudo a2enmod reweite`<br>
+`a2ensite ampache.conf`<br>
+`a2enmod rewrite`<br>
+`a2enmod expires`<br>
+`systemctl restart apache2.service`<br>
 
 N.B. If you have issues in adding the source for the catalogue when setting up the webserver and the source is an external USB drive plugged into the Pi, this may be a permissions issue. Try the following to allow Ampache to read the drive correctly:<br>
 `sudo chmod 777 /mnt/USB/media`<br>
