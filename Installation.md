@@ -142,7 +142,7 @@ So that it reads:<br>
 Close the window with Ctrl+X then Y to confirm changes.<br>
 
 Then:<br>
-`sudo nano /etc/apache2/sites-available/ampache.conf`
+`sudo nano /etc/apache2/sites-available/ampache.conf`<br>
 There should be one section, change the ServerName from localhost to your IP such as the one below. Note the folder changes too:<br>
 `<VirtualHost *:80>`<br>
     `ServerName 192.168.1.100`<br>
