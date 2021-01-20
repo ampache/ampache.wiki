@@ -67,16 +67,10 @@ mv master /var/www/html/ampache
 ### Raspbian / RaspiOS example (Debian)
 
 The process for a Raspberry Pi is essentially the same as installing an Apache webserver, which Ampache runs on. The following guides may be useful:
-* [Random Nerd tutorials](https://randomnerdtutorials.com/raspberry-pi-apache-mysql-php-lamp-server/)
+* [Random Nerd tutorials - most useful](https://randomnerdtutorials.com/raspberry-pi-apache-mysql-php-lamp-server/)
 * [Instructables guide](https://www.instructables.com/Installing-LAMP-Linux-Apache-MySQL-PHP-on-a-Raspbe/)
 * [DigitalOcean guide](https://www.digitalocean.com/community/tutorials/how-to-install-the-ampache-music-streaming-server-on-ubuntu-18-04)
 * [Howtoforge guide](https://www.howtoforge.com/how-to-install-the-ampache-music-streaming-server-on-ubuntu-2004/)
-
-N.B. If you have issues in adding the source for the catalogue and the source is an external USB drive plugged into the Pi, this may be a permissions issue. Try the following to allow Ampache to read the drive correctly:
-```
-sudo chmod 777 /mnt/USB/media
-```
-(The above example assumes your USB drive is under the /mnt directory and your files are within a folder called USB/media. If this doesn't work, try a lower level folder i.e. /mnt/USB for the above example).
 
 ## Composer
 
@@ -88,9 +82,79 @@ If you cannot use Composer, you should download the release archive *ampache-x.x
 
 For Mac users ( High Sierra & Mojave) - brew install composer
 
+## MySQL database creation - Debian / Raspberry Pi (PiOS) ##
+
+Open a new terminal window and run:
+`sudo apt-get installapache2 mariadb-server mysqld php7.0 php7.0-mbstring php-mysql php7.0-gd php7.0-mcrypt php7.0-mysql php7.0-cli php7.0-curl php7.0-xml ffmpeg links git`
+Hit 'y' when asked if you want to install the above programs
+
+sudo systemctl enable mariadb
+depending on your setup, you might still need to use:
+sudo mysql_secure_installation
+
+You should see MariaDB installation instructions:
+- press enter to enter no root password
+- change the root password when prompted to something you will remember
+- re-enter
+- remove anonymous users: Y
+- disallow root login remotely: N
+- remove test DB: Y
+- reload privilege tables: Y
+
+Now run:
+`sudo sync`
+`sudo mysql -u root -p`
+- enter password you just created
+
+You are now within the MySql DB, so the following commands are not Linux ones, but go straight into the MySQL DB and you will see:
+`MariaDB [(none)]>`
+At the above prompt, to create a user called _amp_ and an example password of _password123_, enter:
+`CREATE USER 'amp'@'localhost' IDENTIFIED BY 'password123';`
+Then setup the above user you just created:
+`GRANT ALL PRIVILEGES ON ampache.* TO 'amp'@'localhost';`
+Then type:
+`FLUSH PRIVILEGES;`
+and:
+`EXIT;`
+After each of the above command (except the last), you should get a return stating 'Query OK..'. If the line returns to the next one down without any reply, then your commands are not being received correctly.
+
+See also: [https://github.com/ampache/ampache/wiki/mysql-faq](Ampache Wiki - MySQL)
+
+Now move/rename the following files with the following commands:
+Move these files easily when using Linux with the following commands:
+`sudo mv /var/www/ampache/rest/.htaccess.dist /var/www/ampache/rest/.htaccess`
+`sudo mv /var/www/ampache/play/.htaccess.dist /var/www/ampache/play/.htaccess`
+`sudo mv /var/www/ampache/channel/.htaccess.dist /var/www/ampache/channel/.htaccess`
+
+In your terminal window, we will use nano to edit an Apache file (you might use a different text editor to nano):
+`sudo nano /etc/apache2/apache2.conf`
+Find the following section headed:
+`<Directory /var/www/html/>`
+So that it reads:
+`<Directory /var/www/html/>`
+        `Options Indexes FollowSymLinks`
+        `AllowOverride All`
+        `Require all granted`
+`</Directory>`
+Close the window with Ctrl+X then Y to confirm changes.
+Run: 
+`sudo chmod 777 /var/www/html`
+`sudo systemctl restart apache2`
+`sudo a2enmod reweite`
+
+N.B. If you have issues in adding the source for the catalogue when setting up the webserver and the source is an external USB drive plugged into the Pi, this may be a permissions issue. Try the following to allow Ampache to read the drive correctly:
+```
+sudo chmod 777 /mnt/USB/media
+```
+(The above example assumes your USB drive is under the /mnt directory and your files are within a folder called USB/media. If this doesn't work, try a lower level folder i.e. /mnt/USB for the above example).
+
+
 ## Web server configuration
 
 ### Apache
+
+Go to your web browser and direct it at the Ampache install page. For instance, if the local IP of your Ampache install is on IP 192.168.1.100, you would enter:
+[http://192.168.1.100/ampache/install.php](http://192.168.1.100/ampache/install.php)
 
 Ampache is developed to work instantly with Apache without additional configuration except setting up a regular vhost.
 
@@ -103,6 +167,13 @@ Some features requires url rewriting to work correctly. It is highly recommended
 * `/rest/.htaccess.dist` => `/rest/.htaccess`
 * `/play/.htaccess.dist` => `/play/.htaccess`
 * `/channel/.htaccess.dist` => `/channel/.htaccess`
+
+Move these files easily when using Linux with the following commands:
+
+`sudo mv /var/www/ampache/rest/.htaccess.dist /var/www/ampache/rest/.htaccess`
+`sudo mv /var/www/ampache/play/.htaccess.dist /var/www/ampache/play/.htaccess`
+`sudo mv /var/www/ampache/channel/.htaccess.dist /var/www/ampache/channel/.htaccess`
+
 
 ### Nginx
 
