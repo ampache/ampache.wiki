@@ -108,7 +108,7 @@ Now run:<br>
 
 You are now within the MySql DB, so the following commands are not Linux ones, but go straight into the MySQL DB and you will see:
 `MariaDB [(none)]>`<br>
-At the above prompt, to create a user called _amp_ and an example password of _password123_, enter:<br>
+At the above prompt, to create a user called _amp_ (the standard _root_ one probably won't work) and an example password of _password123_, enter:<br>
 `CREATE USER 'amp'@'localhost' IDENTIFIED BY 'password123';`<br>
 Then setup the above user you just created:<br>
 `GRANT ALL PRIVILEGES ON ampache.* TO 'amp'@'localhost';`<br>
@@ -118,7 +118,7 @@ and:<br>
 `EXIT;`<br>
 After each of the above command (except the last), you should get a return stating 'Query OK..'. If the line returns to the next one down without any reply, then your commands are not being received correctly.<br>
 
-See also: [https://github.com/ampache/ampache/wiki/mysql-faq](Ampache Wiki - MySQL)<br>
+See also: [Ampache wiki - MySQL](https://github.com/ampache/ampache/wiki/mysql-faq)<br>
 
 Now move/rename the following files with the following commands:<br>
 Move these files easily when using Linux with the following commands:<br>
@@ -144,9 +144,7 @@ Run: <br>
 `sudo a2enmod reweite`<br>
 
 N.B. If you have issues in adding the source for the catalogue when setting up the webserver and the source is an external USB drive plugged into the Pi, this may be a permissions issue. Try the following to allow Ampache to read the drive correctly:<br>
-```
-sudo chmod 777 /mnt/USB/media
-```
+`sudo chmod 777 /mnt/USB/media`<br>
 (The above example assumes your USB drive is under the /mnt directory and your files are within a folder called USB/media. If this doesn't work, try a lower level folder i.e. /mnt/USB for the above example).<br>
 
 ## Web server configuration
