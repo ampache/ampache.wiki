@@ -2,7 +2,7 @@
 
 The current Preview of Ampache 5.0.0 has integrated a lot of changes to the PHP structure of the project.
 
-https://github.com/ampache/ampache/releases/tag/5.0.0-pre-release3
+https://github.com/ampache/ampache/releases/tag/5.0.0-pre-release
 
 While it will function the same way as a user; the backend has been updated and will require some tweaks to your install.
 
