@@ -11,7 +11,7 @@ This page describes some of the various tasks that Ampache accomplish. It will d
 
 ### Store music library (music files, playlists, etc.) on a single source to access from multiple devices
 
-This is what Ampache excels at. Ampache reads metadata from music files, and then stores the information in a database. If the machine that Ampache is installed on is accessible accessible to your local network and/or the internet, then you can access your entire music library from nearly any other LAN/internet connected device. This eliminates the need to copy your music to multiple devices.
+This is what Ampache excels at. Ampache reads metadata from music files, and then stores the information in a database. If the machine that Ampache is installed on is accessible to your local network and/or the internet, then you can access your entire music library from nearly any other LAN/internet connected device. This eliminates the need to copy your music to multiple devices.
 
 Once installed, you can connect to Ampache using its IP address (e.g. 192.168.1.28) from a web browser. If you don't know how to find the local IP check out this [How-to Geek article](https://www.howtogeek.com/236838/how-to-find-any-devices-ip-address-mac-address-and-other-network-connection-details/).
 
