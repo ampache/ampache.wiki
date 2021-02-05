@@ -86,7 +86,7 @@ For Mac users ( High Sierra & Mojave) - brew install composer
 ## MySQL database creation - Debian / Raspberry Pi (PiOS) ##
 
 Open a new terminal window and run:<br>
-`sudo apt-get installapache2 mariadb-server mysqld php7.0 php7.0-mbstring php-mysql php7.0-gd php7.0-mcrypt php7.0-mysql php7.0-cli php7.0-curl php7.0-xml ffmpeg links git`<br>
+`sudo apt-get install apache2 mariadb-server mysqld php7.0 php7.0-mbstring php-mysql php7.0-gd php7.0-mcrypt php7.0-mysql php7.0-cli php7.0-curl php7.0-xml ffmpeg links git`<br>
 Hit 'y' when asked if you want to install the above programs<br>
 
 `sudo systemctl enable mariadb`<br>
@@ -159,7 +159,7 @@ There should be one section, change the ServerName from localhost to your IP suc
 Run: <br>
 `sudo chmod 777 /var/www/html`<br>
 `sudo systemctl restart apache2`<br>
-`sudo a2enmod reweite`<br>
+`sudo a2enmod rewrite`<br>
 `a2ensite ampache.conf`<br>
 `a2enmod rewrite`<br>
 `a2enmod expires`<br>
