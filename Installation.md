@@ -131,7 +131,7 @@ Move these files easily when using Linux with the following commands:<br>
 Copy the ampache configuration ampache.cfg.php.dist file, the original ampache.cfg.php.dist is needed for admin backend as pattern for generating a new config from backend changed settings.<br>
 `sudo mv /var/www/html/ampache/config/ampache.cfg.php.dist /var/www/html/ampache/config/ampache.cfg.php`<br>
 
-After copying you can easyly adapt it to your needs following
+After copying you can easyly adapt it to your needs following the section Configuration.
 'nano /var/www/html/ampache/config/ampache.cfg.php'
 
 
