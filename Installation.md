@@ -127,7 +127,13 @@ Move these files easily when using Linux with the following commands:<br>
 `sudo mv /var/www/ampache/rest/.htaccess.dist /var/www/ampache/rest/.htaccess`<br>
 `sudo mv /var/www/ampache/play/.htaccess.dist /var/www/ampache/play/.htaccess`<br>
 `sudo mv /var/www/ampache/channel/.htaccess.dist /var/www/ampache/channel/.htaccess`<br>
+
+Copy the ampache configuration ampache.cfg.php.dist file, the original ampache.cfg.php.dist is needed for admin backend as pattern for generating a new config from backend changed settings.<br>
 `sudo mv /var/www/html/ampache/config/ampache.cfg.php.dist /var/www/html/ampache/config/ampache.cfg.php`<br>
+
+After copying you can easyly adapt it to your needs following
+'nano /var/www/html/ampache/config/ampache.cfg.php'
+
 
 In your terminal window, we will use nano to edit an Apache file (you might use a different text editor to nano, such as vim):<br>
 `sudo nano /etc/apache2/apache2.conf`<br>
@@ -193,7 +199,12 @@ Move these files easily when using Linux with the following commands:<br>
 `sudo mv /var/www/ampache/rest/.htaccess.dist /var/www/ampache/rest/.htaccess`<br>
 `sudo mv /var/www/ampache/play/.htaccess.dist /var/www/ampache/play/.htaccess`<br>
 `sudo mv /var/www/ampache/channel/.htaccess.dist /var/www/ampache/channel/.htaccess`<br>
+
+Copy the ampache configuration ampache.cfg.php.dist file, the original ampache.cfg.php.dist is needed for admin backend as pattern for generating a new config from backend changed settings.<br>
 `sudo mv /var/www/html/ampache/config/ampache.cfg.php.dist /var/www/html/ampache/config/ampache.cfg.php`<br>
+
+After copying you can easyly adapt it to your needs following
+'nano /var/www/html/ampache/config/ampache.cfg.php'
 
 
 ### Nginx
