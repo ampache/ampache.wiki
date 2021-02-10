@@ -61,11 +61,12 @@ ExecStart=php bin/cli run:cronProcess
 Arguments and options remain the same (with some minor exceptions)
 
 If you struggle there will be further documentation created to migrate your commands and cli has a --help switch for all commands.
+
 ![image](https://user-images.githubusercontent.com/1305249/102287835-fdbb2500-3f86-11eb-8fe4-355e7a096317.png)
 
 ## php-cs-fixer is out of the root folder
 
-If you used ./php-cs-fixer it's still there in the vendor folder (/vendor/bin/php-cs-fixer)
+If you used ./php-cs-fixer from root it's still there in the vendor folder (/vendor/bin/php-cs-fixer)
 
 ## test scripts and commands for checking your code have changed
 
@@ -89,12 +90,13 @@ Check the [date function](https://www.php.net/manual/en/function.date.php) in th
 
 ### Stay on develop and wait
 
-If you're satisfied that when this change occurs that you'll be okay to stay on the develop branch you can hide the warning message by updating your config with 
+If you're satisfied that when this change occurs that you'll be okay to stay on the develop branch you can hide the warning message by updating your config with:
+
 ```
 hide_ampache_messages = "true"
 ```
 
-When the change occurs you'll be greeted by a warning page directing you here
+When the change occurs you'll be greeted by a warning page directing you back here
 ![image](https://user-images.githubusercontent.com/1305249/107585117-5d614400-6c49-11eb-9c07-3e96f3b2897e.png)
 
 ### Stay on the old develop branch until you can decide what to do
