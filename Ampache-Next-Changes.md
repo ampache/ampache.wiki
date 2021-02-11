@@ -1,14 +1,15 @@
 # Ampache 5 will be a major change
 
-![image](https://user-images.githubusercontent.com/1305249/107591637-d024ec00-6c56-11eb-8e2f-d3ba42169e7a.png)
-
 The current Preview of Ampache 5.0.0 has integrated a lot of changes to the PHP structure of the project.
 
-https://github.com/ampache/ampache/releases/tag/5.0.0-pre-release
+![image](https://user-images.githubusercontent.com/1305249/107591637-d024ec00-6c56-11eb-8e2f-d3ba42169e7a.png)
 
 While it will function the same way as a user; the backend has been updated and will require some tweaks to your install.
 
 This is a major rewrite and will break if you aren't aware of the changes.
+
+There is a rolling pre-release package available [here](
+https://github.com/ampache/ampache/releases/tag/5.0.0-pre-release)
 
 ## PHP >=7.4 || >=8.0 are **required**
 
