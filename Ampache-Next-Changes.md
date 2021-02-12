@@ -17,6 +17,8 @@ By the time we get this out PHP 7.4 support should be readily available for most
 
 If you don't have access to php7.4 you should look at upgrading your server now.
 
+As well as php 7.4 Ampache 5.0.0 will also require **php-intl** module/dll to be enabled.
+
 If you are unable to upgrade check out one of the options below in "Options for develop users who don't have php7.4 or don't want to change"
 
 ## You will need to update the web server document root
