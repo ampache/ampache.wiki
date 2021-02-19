@@ -1,16 +1,20 @@
 # Ampache Branch Layouts
 
-The main development repos are:
+## The main development repos
 
-    master: version = 'x.x.x-develop' (this will be where the version is decided based on what is committed from develop)
+    master: version = 'x.x.x-develop'
     develop: version = 'develop'
     edge: version = 'edge'
 
-maintenance branches per major version:
+Master branch version is decided based on what is committed from develop
+
+## Maintenance branches per major version
 
     release4: version = 'x.x.x-release'
     release5 (on 5.0.0 release)
     releaseX created each major release
+
+## Process
 
 All releases are tagged from the releaseX repos allowing a merge from master when the release is complete and people can stay on that release branch while a release is prepared on master.
 
