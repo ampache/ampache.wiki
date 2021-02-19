@@ -24,7 +24,7 @@ In the new layout, master is no longer a release branch! There is now an extende
 * A new version based on the current develop code is assigned to the master branch 'x.x.x-develop'
   * This version remains until the release is completed and ready to move into a release branch
 * Code is maintained in parallel to develop and any fixes from master should be merged back into develop
-* After testing and code is stable reate a pull request merge into the correct release branch
+* After testing and code is stable; create a pull request merge into the correct release branch
   * e.g. version 4.4.0-develop merges into the release4 branch
 * Move on to the release branch and follow the [release process](https://github.com/ampache/ampache/blob/master/docs/RELEASE-PROCESS.md)
 
