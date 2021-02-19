@@ -81,7 +81,8 @@
 
 * [Coding standards](Coding-Standards)
 * [Code philosophy](Code-Philosophy)
-* [Localplay API](Localplay-API)
+* [Contributing](https://github.com/ampache/ampache/blob/source-changes/CONTRIBUTING.md)
+* [Branch Layout](Branch-Layout)
 * [Ampache Plugins](plugins)
 * [Translating Ampache](https://github.com/ampache/ampache/blob/master/locale/base/TRANSLATIONS.md)
 * [Enhancement Requests](Enhancement-Requests)
