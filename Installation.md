@@ -9,7 +9,7 @@
   * lighttpd
   * nginx
   * IIS
-* PHP 7.1 or greater. (Currently tested on php7.4-fpm)
+* PHP => 7.1 and < 8.0 (Currently tested on php7.4-fpm)
 * PHP modules:
   * PDO
   * PDO_MYSQL
