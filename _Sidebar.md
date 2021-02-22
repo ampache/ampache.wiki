@@ -12,7 +12,6 @@
   * [Frequently Asked Questions](FAQ)
   * [Enabling Charts and Graphs](chart-faq)
 * [Template for submitting issues](Issues)
-* [Cookies](cookies)
 
 ## Installation
 
