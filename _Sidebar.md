@@ -53,7 +53,7 @@
 
 * [Information](API)
 * [Ampache API develop](http://ampache.org/api/)
-* [Ampache API 4.2.0](http://ampache.org/api/versions/api-4.2)
+* [Ampache API 4](http://ampache.org/api/versions/api-4.2)
   * [API Standards](http://ampache.org/api/versions/api-4.2/api-standards)
   * [API Errors](http://ampache.org/api/versions/api-4.2/api-errors)
   * [XML Methods](http://ampache.org/api/versions/api-4.2/api-xml-methods)
