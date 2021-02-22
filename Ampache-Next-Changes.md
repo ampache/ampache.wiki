@@ -11,7 +11,7 @@ This is a major rewrite and will break if you aren't aware of the changes.
 There is a rolling pre-release package available [here](
 https://github.com/ampache/ampache/releases/tag/5.0.0-pre-release)
 
-## PHP >=7.4 || >=8.0 are **required**
+## PHP >=7.4 is **required**
 
 By the time we get this out PHP 7.4 support should be readily available for most servers.
 
