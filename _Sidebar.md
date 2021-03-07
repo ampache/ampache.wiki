@@ -18,6 +18,7 @@
 * [General installation](Installation)
   * [Windows installation guide](Windows-Installation-Guide)
   * [Lachlan-00's server setup](Lachlan-Installation-Guide)
+  * [SePHTaN's server setup](Sephtan-Installation-Guide)
   * [Cloudron installation](Cloudron-Installation-Guide)
 * [Building your first catalog](Catalog)
 * [Upgrading Ampache](Upgrade)
