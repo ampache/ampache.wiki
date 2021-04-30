@@ -26,7 +26,8 @@
   * php-intl (Ampache develop)
   * MySQL
 
-* MySQL 8.x / MariaDB 10.x
+* Supported databases:
+  * MySQL 8.x / MariaDB 10.x
 
 ## Download
 
