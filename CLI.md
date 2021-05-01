@@ -90,3 +90,7 @@ With no options, displays whether the database requires schema updates.  To actu
 ```Shell
 Usage: add_user.inc -u <username> [ -l <access level> ] [ -p <password ] [ -e <email> ] [ -w <website> ] [ -n <name> ]
 ```
+
+### bin/clean_art_table.inc
+
+With no options, clean art that doesn't fit your min or max dimensions
