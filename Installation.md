@@ -1,4 +1,8 @@
 # Installation
+
+This document is built to help you install to your local server.
+A pre-built [docker](https://github.com/ampache/ampache-docker) repo is also available.
+
 * [prerequites](#prerequisites)
 * [Web Server Configuration](#web-server-configuration)
 
