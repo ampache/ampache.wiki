@@ -4,6 +4,8 @@ Managing your files can be complicated; trancoding helps smooth out the experien
 
 Sometimes this process doesn't always work perfectly so we've added new options to do all this before a user requests the file.
 
+Right now this feature is support for local catalogs but will be expanded to include all catalog types.
+
 ## Use cases
 
 The reasons you might want to do this are:
