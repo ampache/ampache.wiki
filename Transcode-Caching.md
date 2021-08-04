@@ -12,7 +12,6 @@ The reasons you might want to do this are:
 * You want to reduce server load by trancoding these files once instead of on demand
 * You don't have the space to fit your library on the server
 * The time it takes to transcode music is affecting your client application
-* You have your library on a shared file server and want to keep a local copy on the web server
 * You use a remote catalog and you want to reduce external traffic to the remote server
 
 ## Enable Transcode Caching
