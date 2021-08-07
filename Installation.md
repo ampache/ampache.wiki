@@ -14,6 +14,8 @@ A pre-built [docker](https://github.com/ampache/ampache-docker) repo is also ava
   * nginx
   * IIS
 * PHP => 7.1 and < 8.0 (Currently tested on php7.4-fpm)
+  * Note: you will need PHP => 7.4 if you want to use [Composer](#Composer) to manage dependencies
+
 * PHP modules:
   * PDO
   * PDO_MYSQL
@@ -80,7 +82,7 @@ The process for a Raspberry Pi is essentially the same as installing an Apache w
 
 ## Composer
 
-Since 3.8.1, [Composer](https://getcomposer.org/) is used to manage dependencies.
+Since 3.8.1, [Composer](https://getcomposer.org/) is used to manage dependencies. It is available if you are using PHP => 7.4.
 You should download it and install it (e.g: mv composer.phar /usr/local/bin/composer), then run `composer install --prefer-source --no-interaction` on Ampache directory.
 Attention: Composer version 2.x is not compatible to Ampache. Take care to use the latest 1.x version.
 
