@@ -1,6 +1,6 @@
 # Some of the visual changes in Ampache 5
 
-## did you set a custom_datetime in Ampache4
+## Did you set a custom_datetime in Ampache 4
 
 Ampache 4 and Ampache 5 have incompatible datetime strings.
 
@@ -76,3 +76,9 @@ If you have a saved search (you can access) and a playlist with the same name yo
 Be warned that this will **delete the playlist contents** before refreshing!
 
 ![image](https://user-images.githubusercontent.com/1305249/128667401-3faabc21-142c-44b5-8731-b9e1372032e9.png)
+
+## Label information has been expanded
+
+Show more detail about labels and allow you to select from the categories available from musicbrainz
+
+![image](https://user-images.githubusercontent.com/1305249/128668605-27b19238-48d1-4184-b400-93e0aae63f40.png)
