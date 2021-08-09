@@ -1,4 +1,4 @@
-# Ampache 5 will be a major change
+# Ampache 5.0.0 will be a major change
 
 The current Preview of Ampache 5.0.0 has integrated a lot of changes to the PHP structure of the project.
 
