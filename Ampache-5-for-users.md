@@ -36,7 +36,7 @@ When enabled you will see the release year next to the title (if it's not the sa
 
 ![image](https://user-images.githubusercontent.com/1305249/128665563-93b0620b-cc64-413b-b1ab-cd5010dc3197.png)
 
-The first menu group has gone back to Ampache 3 style and is a Browse menu only
+## The first menu group has gone back to Ampache 3 style and is a Browse menu only
 
 The grid layout pages have been moved into a separate section called "Dashboards"
 
@@ -52,7 +52,7 @@ Can't find the rightbar? you can hide or expand it from the right of the header
 
 ![image](https://user-images.githubusercontent.com/1305249/128668203-8871524b-bb8a-4261-91a5-166de2687c7d.png)
 
-Advanced search is now Random search in the search menu
+Advanced search is now "Random" in the search menu
 
 ![image](https://user-images.githubusercontent.com/1305249/128665962-9ce8f365-8df5-4ea6-bb2a-6983128dd2cc.png)
 
