@@ -12,6 +12,12 @@ The Interface setting is found in the Preferences section
 
 As an example "Y/m/d H:i" will convert to "2020/04/14 10:42" Check the [date function](https://www.php.net/manual/en/function.date.php) in the PHP manual for help making your desired string. 
 
+## Private catalogs are available
+
+An admin can create and hide catalogs from other users. Just enable catalog_filter in the Ampache config file
+
+![image](https://user-images.githubusercontent.com/1305249/128670351-426a5466-f3e3-4f89-b107-ad608a2b462e.png)
+
 ## Tags are called Genres
 
 The Tag Cloud link has moved into the browse section called "Genres"
@@ -105,3 +111,22 @@ More options when you get your results
 * Save the current results as a playlist
 
 ![image](https://user-images.githubusercontent.com/1305249/128669576-8520d8f7-9b85-471f-b6d1-85097c0649c2.png)
+
+## How does the RatingMatch plugin work
+
+RatingMatch helps you automate a few mundane tasks related to ratings and flags
+
+Lets explain the following rules in a (hopefully easy) way.
+
+* "Minimum star rating to match"
+  * If you rate a song 3 stars, then rate the album 3 stars
+    * If the Artist is not rated at least 3 stars; raise it to match
+  * If you rate an album 3 stars it will only check the artist
+* "Match rule for 2 stars"
+  * Play a song once and skip it 10 times? if there isn't a rating present then mark it 2 star
+* "Match rule for 3 stars"
+  * Play a song 15 times and never skip it? 3 stars!
+* "When you love a track, flag the album and artist"
+  * Love a song? when you tick that heart the album and artist will get flagged as a favorite too!
+
+![image](https://user-images.githubusercontent.com/1305249/128670656-92ba47c7-ed4d-450e-9c2b-ec8de92b341a.png)
