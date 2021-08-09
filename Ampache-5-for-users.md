@@ -92,3 +92,16 @@ Be warned that this will **delete the playlist contents** before refreshing!
 Show more detail about labels and allow you to select from the categories available from musicbrainz
 
 ![image](https://user-images.githubusercontent.com/1305249/128668605-27b19238-48d1-4184-b400-93e0aae63f40.png)
+
+## Additions to Searching
+
+The numbers you can search for have been expanded to give you a bit more choice
+
+![image](https://user-images.githubusercontent.com/1305249/128669428-7dcf291a-d10d-4bcd-b324-02b7b9d54a69.png)
+
+More options when you get your results
+
+* Added Random to Temporary playlist
+* Save the current results as a playlist
+
+![image](https://user-images.githubusercontent.com/1305249/128669576-8520d8f7-9b85-471f-b6d1-85097c0649c2.png)
