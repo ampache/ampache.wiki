@@ -1,4 +1,4 @@
-# Ampache 5.0.0 will be a major change
+# Ampache 5.0.0 is a major change
 
 The current Preview of Ampache 5.0.0 has integrated a lot of changes to the PHP structure of the project.
 
@@ -8,9 +8,6 @@ While it will function the same way as a user; the backend has been updated and 
 
 This is a major rewrite and will break if you aren't aware of the changes.
 
-There is a rolling pre-release package available [here](
-https://github.com/ampache/ampache/releases/tag/5.0.0-pre-release)
-
 ## PHP >=7.4 is **required**
 
 By the time we get this out PHP 7.4 support should be readily available for most servers.
@@ -19,7 +16,7 @@ If you don't have access to php7.4 you should look at upgrading your server now.
 
 As well as php 7.4 Ampache 5.0.0 will also require **php-intl** module/dll to be enabled.
 
-If you are unable to upgrade check out one of the options below in "Options for develop users who don't have php7.4 or don't want to change"
+If you are unable to upgrade check out one of the options below in "Options for users who don't have php7.4 or don't want to change"
 
 ## You will need to update the web server document root
 
@@ -75,13 +72,13 @@ If you used ./php-cs-fixer from root it's still there in the vendor folder (/ven
 
 ## test scripts and commands for checking your code have changed
 
-Anyone who wants to code up a pull for ampache can check their code by executing the test scripts.
+Anyone who wants to create a pull for Ampache can check their code by executing the test scripts.
 
 ```bash
 bash ./resources/scripts/tests/*
 ```
 
-## Options for develop users who don't have php7.4 or don't want to change
+## Options for users who don't have php7.4 or don't want to change
 
 ### Downgrade to stable
 
