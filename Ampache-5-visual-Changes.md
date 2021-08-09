@@ -1,4 +1,4 @@
-# Pointers for some of the visual changes in Ampache 5
+# Some of the visual changes in Ampache 5
 
 ## Tags are called Genres
 
