@@ -9,6 +9,7 @@
 * [Screenshots](https://ampache.github.io/#preview)
 * [Troubleshooting](Troubleshooting)
   * [Changes in Ampache 5](Ampache-5-Changes)
+  * [Visual changes in Ampache 5](Ampache-5-visual-Changes)
   * [Frequently Asked Questions](FAQ)
   * [Enabling Charts and Graphs](chart-faq)
 * [Template for submitting issues](Issues)
