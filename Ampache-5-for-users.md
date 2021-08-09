@@ -49,3 +49,14 @@ You can set the type of playlist to create on import
 You can change the playlist owner (You can give one away and lose it if you aren't an admin!)
 
 ![image](https://user-images.githubusercontent.com/1305249/128667013-4e848f7b-87ba-4623-b7ad-6820d835fb19.png)
+
+This is the same for saved searches/Smart Lists
+
+![image](https://user-images.githubusercontent.com/1305249/128667164-67c7937d-35d9-4558-ab23-5ddfa2968aac.png)
+
+## Refresh a playlist using a smartlist
+
+If you have a saved search (you can access) and a playlist with the same name you can refresh the playlist using that search
+Be warned that this will **delete the playlist contents** before refreshing!
+
+![image](https://user-images.githubusercontent.com/1305249/128667401-3faabc21-142c-44b5-8731-b9e1372032e9.png)
