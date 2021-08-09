@@ -2,16 +2,15 @@
 
 ## did you set a custom_datetime in Ampache4
 
-Ampache4 and Ampache5 have incompatible datetime strings.
+Ampache 4 and Ampache 5 have incompatible datetime strings.
+
+![image](https://user-images.githubusercontent.com/1305249/128667744-1433063c-67ee-4540-b622-f727e7f3568f.png)
 
 The Interface setting is found in the Preferences section
 
 ![image](https://user-images.githubusercontent.com/1305249/128667845-292bbc5d-e20e-4214-b193-114fb7053dc4.png)
 
 As an example "Y/m/d H:i" will convert to "2020/04/14 10:42" Check the [date function](https://www.php.net/manual/en/function.date.php) in the PHP manual for help making your desired string. 
-
-![image](https://user-images.githubusercontent.com/1305249/128667744-1433063c-67ee-4540-b622-f727e7f3568f.png)
-
 
 ## Tags are called Genres
 
