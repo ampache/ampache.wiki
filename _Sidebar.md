@@ -8,7 +8,7 @@
 * [Ampache Use Cases](Ampache-Use-Cases)
 * [Screenshots](https://ampache.github.io/#preview)
 * [Troubleshooting](Troubleshooting)
-  * [Ampache 5 for Admins](Ampache-5-Changes)
+  * [Ampache 5 for Admins](Ampache-next-Changes)
   * [Ampache 5 for Users](Ampache-5-for-users)
   * [Frequently Asked Questions](FAQ)
   * [Enabling Charts and Graphs](chart-faq)
