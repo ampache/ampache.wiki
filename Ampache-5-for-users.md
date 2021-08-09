@@ -70,6 +70,16 @@ This is the same for saved searches/Smart Lists
 
 ![image](https://user-images.githubusercontent.com/1305249/128667164-67c7937d-35d9-4558-ab23-5ddfa2968aac.png)
 
+The Owner column has been removed and integrated into the display name
+
+This gives the WebUI, API and Subsonic the same visual appearance
+
+![image](https://user-images.githubusercontent.com/1305249/128668896-9c4e1b32-9f2f-4d53-b0b9-b45e40cf13e3.png)
+
+Reminder: If you own the playlist you don't see the owner
+
+![image](https://user-images.githubusercontent.com/1305249/128669285-32fcdcd7-d1ad-48e0-aaec-ac2a3d701b7c.png)
+
 ## Refresh a playlist using a smartlist
 
 If you have a saved search (you can access) and a playlist with the same name you can refresh the playlist using that search
