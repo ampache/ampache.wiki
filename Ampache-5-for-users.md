@@ -48,6 +48,10 @@ The first 4 menu items are available from the playlist in the right hand corner.
 
 ![image](https://user-images.githubusercontent.com/1305249/128665926-f99d1228-8d3d-495a-baf3-ffedde567e4b.png)
 
+Can't find the rightbar? you can hide or expand it from the right of the header
+
+![image](https://user-images.githubusercontent.com/1305249/128668203-8871524b-bb8a-4261-91a5-166de2687c7d.png)
+
 Advanced search is now Random search in the search menu
 
 ![image](https://user-images.githubusercontent.com/1305249/128665962-9ce8f365-8df5-4ea6-bb2a-6983128dd2cc.png)
