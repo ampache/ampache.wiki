@@ -54,10 +54,10 @@
 ## Ampache API
 
 * [Information](API)
-* [Ampache API 5](http://ampache.org/api/)
-* [Ampache API 4](http://ampache.org/api/versions/api-4)
-* [Old Versions](http://ampache.org/api/versions/old-versions)
-* [API Examples](http://ampache.org/api/api-examples)
+* [Ampache API 5](https://ampache.org/api/)
+* [Ampache API 4](https://ampache.org/api/api-4)
+* [Old Versions](https://ampache.org/api/versions/old-versions)
+* [API Examples](https://ampache.org/api/api-examples)
 
 ## Ampache Clients
 
