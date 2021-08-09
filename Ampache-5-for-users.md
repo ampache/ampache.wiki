@@ -40,3 +40,12 @@ Advanced search is now Random search in the search menu
 
 ![image](https://user-images.githubusercontent.com/1305249/128665962-9ce8f365-8df5-4ea6-bb2a-6983128dd2cc.png)
 
+## Changes to playlists
+
+You can set the type of playlist to create on import
+
+![image](https://user-images.githubusercontent.com/1305249/128666891-a7d0404a-4a9b-4dd9-8e8a-de6a406682da.png)
+
+You can change the playlist owner (You can give one away and lose it if you aren't an admin!)
+
+![image](https://user-images.githubusercontent.com/1305249/128667013-4e848f7b-87ba-4623-b7ad-6820d835fb19.png)
