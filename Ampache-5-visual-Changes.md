@@ -1,0 +1,42 @@
+# Pointers for some of the visual changes in Ampache 5
+
+## Tags are called Genres
+
+The Tag Cloud link has moved into the browse section called "Genres"
+
+![image](https://user-images.githubusercontent.com/1305249/128665028-a1357141-55b0-4a29-adaa-745033d08c6f.png)
+
+## Rating and flags have combined into one line/column
+
+![image](https://user-images.githubusercontent.com/1305249/128665416-671b8b3c-4809-4c2c-9a64-d4e8590f00ed.png)
+
+## Common or redundant columns have been hidden
+
+There are a few areas where having all the columns available just wasn't needed and added to clutter.
+
+Now you have a few extra options to hide or show things you want.
+
+![image](https://user-images.githubusercontent.com/1305249/128665673-130d700b-47e1-48d5-9674-c2524a722516.png)
+
+## You can now browse by the original year instead of release year.
+
+When enabled you will see the release year next to the title (if it's not the same as the original year)
+
+![image](https://user-images.githubusercontent.com/1305249/128665563-93b0620b-cc64-413b-b1ab-cd5010dc3197.png)
+
+The first menu group has gone back to Ampache 3 style and is a Browse menu only
+
+The grid layout pages have been moved into a separate section called "Dashboards"
+
+![image](https://user-images.githubusercontent.com/1305249/128665848-9ea8852c-4b0e-4c17-b3bc-63febfd82927.png)
+
+## The Random section has been removed
+
+The first 4 menu items are available from the playlist in the right hand corner.
+
+![image](https://user-images.githubusercontent.com/1305249/128665926-f99d1228-8d3d-495a-baf3-ffedde567e4b.png)
+
+Advanced search is now Random search in the search menu
+
+![image](https://user-images.githubusercontent.com/1305249/128665962-9ce8f365-8df5-4ea6-bb2a-6983128dd2cc.png)
+
