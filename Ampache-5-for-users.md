@@ -116,7 +116,9 @@ More options when you get your results
 
 RatingMatch helps you automate a few mundane tasks related to ratings and flags
 
-Lets explain the following rules in a (hopefully easy) way.
+![image](https://user-images.githubusercontent.com/1305249/128670656-92ba47c7-ed4d-450e-9c2b-ec8de92b341a.png)
+
+Lets explain the rules in a (hopefully easy) way.
 
 * "Minimum star rating to match"
   * If you rate a song 3 stars, then rate the album 3 stars
@@ -128,5 +130,3 @@ Lets explain the following rules in a (hopefully easy) way.
   * Play a song 15 times and never skip it? 3 stars!
 * "When you love a track, flag the album and artist"
   * Love a song? when you tick that heart the album and artist will get flagged as a favorite too!
-
-![image](https://user-images.githubusercontent.com/1305249/128670656-92ba47c7-ed4d-450e-9c2b-ec8de92b341a.png)
