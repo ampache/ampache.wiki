@@ -4,7 +4,9 @@ Managing your files can be complicated; trancoding helps smooth out the experien
 
 Sometimes this process doesn't always work perfectly so we've added new options to do all this before a user requests the file.
 
-Right now this feature is support for local catalogs but will be expanded to include all catalog types.
+This feature is supported for local catalogs, remote Ampache and remote Subsonic catalogs.
+
+Remote catalogs will cache ALL files and ignore file extension settings.
 
 ## Use cases
 
@@ -41,7 +43,7 @@ Here's a copy of the config section so you can have a look over the options.
 ; DEFAULT: none
 ;cache_target = "mp3"
 
-; Look in your catalogs for these file extensions and pre-cache to the
+; Look in your local catalogs for these file extensions and pre-cache to the
 ; 'cache_path'. This could be helpful to reduce space needed on your
 ; web server or to make sure that clients get files quickly.
 ; Execute "bin/cli run:cacheProcess" to process these files.
@@ -59,4 +61,9 @@ Here's a copy of the config section so you can have a look over the options.
 ;cache_ape  = "true"
 ;cache_shn  = "true"
 ;cache_mp3  = "true"
+
+; REMOTE CATALOGS ONLY
+; Enabling cache_remote on remote catalogs will cache every file on the remote server
+; DEFAULT: "false"
+;cache_remote  = "true"
 ```
