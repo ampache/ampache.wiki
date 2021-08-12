@@ -88,10 +88,15 @@ Reminder: If you own the playlist you don't see the owner
 
 ## Refresh a playlist using a smartlist
 
-If you have a saved search (you can access) and a playlist with the same name you can refresh the playlist using that search
+If you have a saved search (you can access) and a playlist with the same name you can refresh the playlist using that search.
+
 Be warned that this will **delete the playlist contents** before refreshing!
 
 ![image](https://user-images.githubusercontent.com/1305249/128667401-3faabc21-142c-44b5-8731-b9e1372032e9.png)
+
+There is also an option to do this from the smart list page
+
+![image](https://user-images.githubusercontent.com/1305249/129135263-aa9ad8e1-8919-4694-9813-2e9d3bcd5234.png)
 
 ## Label information has been expanded
 
