@@ -130,3 +130,15 @@ Lets explain the rules in a (hopefully easy) way.
   * Play a song 15 times and never skip it? 3 stars!
 * "When you love a track, flag the album and artist"
   * Love a song? when you tick that heart the album and artist will get flagged as a favorite too!
+
+## Find Duplicates has been replaced/removed
+
+This feature just never worked correctly and has been replaced by searches instead.
+
+![image](https://user-images.githubusercontent.com/1305249/129130798-eb890b36-88ff-477c-a03d-29e80ee37fda.png)
+
+Why? It's faster, has better visibility and is available to registered users as well.
+
+Look for "Possible Duplicate" in the search pages. Artist searches can also search for albums as well.
+
+![image](https://user-images.githubusercontent.com/1305249/129134734-ac59d4a6-f25d-4379-9639-2e31d67e4992.png)
