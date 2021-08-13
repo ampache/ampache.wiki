@@ -1,8 +1,10 @@
-# Installation
+# Installing Ampache 5
 
 This document is built to help you install to your local server.
+
 A pre-built [docker](https://github.com/ampache/ampache-docker) repo is also available.
 
+* [Ampache 4 Installation](https://github.com/ampache/ampache/wiki/Installation-v4)
 * [prerequites](#prerequisites)
 * [Web Server Configuration](#web-server-configuration)
 
@@ -13,8 +15,7 @@ A pre-built [docker](https://github.com/ampache/ampache-docker) repo is also ava
   * lighttpd
   * nginx
   * IIS
-* PHP => 7.1 and < 8.0 (Currently tested on php7.4-fpm)
-  * Note: you will need PHP => 7.4 if you want to use [Composer](#Composer) to manage dependencies
+* PHP = 7.4 (PHP 8 support is slated for 5.1.0)
 
 * PHP modules:
   * PDO
@@ -22,18 +23,25 @@ A pre-built [docker](https://github.com/ampache/ampache-docker) repo is also ava
   * hash
   * session
   * json
-  * intl (Ampache develop)
+  * intl
   * simplexml (optional)
   * curl (optional)
 
 * For FreeBSD The following php modules must be loaded:
   * php-xml
   * php-dom
-  * php-intl (Ampache develop)
+  * php-intl
   * MySQL
 
 * Supported databases:
   * MySQL 8.x / MariaDB 10.x
+
+Using Debian? This should cover you
+
+```Shell
+sudo apt install apache2 cron ffmpeg flac gosu inotify-tools lame libavcodec-extra libev-libevent-dev libfaac-dev libmp3lame-dev libtheora-dev libvorbis-dev libvpx-dev php php-curl php-gd php-json php-ldap php-mysql php-xml php-zip vorbis-tools zip unzip
+sudo a2enmod rewrite
+```
 
 ## Download
 
@@ -48,171 +56,96 @@ Management of your deployment can be much easier if you use a git checkout rathe
 
 These commands will check out the latest Ampache code without having to download or unpack a zip file:
 
-* `git clone -b master https://github.com/ampache/ampache.git ampache`
+* `git clone -b release5 https://github.com/ampache/ampache.git ampache`
 * `git clone -b develop https://github.com/ampache/ampache.git ampache`
-
-## Emplacement
-
-Whichever method you choose, place the extracted source tree somewhere served by your webserver. The details will depend on your precise setup and desired web path; it's fairly common to put it in a folder called ampache underneath the WWW root.
-
-### git checkout example (Gentoo)
-
-```ShellSession
-cd /var/www/localhost/htdocs
-git clone https://github.com/ampache/ampache.git
-```
-
-### tarball example (Fedora)
-
-```ShellSession
-cd /var/tmp
-wget https://github.com/ampache/ampache/archive/master.tar.gz
-tar -xvzf master.tar.gz
-mv master /var/www/html/ampache
-```
-
-### Raspbian / RaspiOS example (Debian)
-
-The process for a Raspberry Pi is essentially the same as installing an Apache webserver, which Ampache runs on. The following guides may be useful:
-* [Random Nerd tutorials - most useful](https://randomnerdtutorials.com/raspberry-pi-apache-mysql-php-lamp-server/)
-* [Instructables guide](https://www.instructables.com/Installing-LAMP-Linux-Apache-MySQL-PHP-on-a-Raspbe/)
-* [DigitalOcean guide](https://www.digitalocean.com/community/tutorials/how-to-install-the-ampache-music-streaming-server-on-ubuntu-18-04)
-* [Howtoforge guide](https://www.howtoforge.com/how-to-install-the-ampache-music-streaming-server-on-ubuntu-2004/)
-* [Nxnjz.net](https://nxnjz.net/2019/01/installation-of-ampache-on-ubuntu-18-04/)
 
 ## Composer
 
-Since 3.8.1, [Composer](https://getcomposer.org/) is used to manage dependencies. It is available if you are using PHP => 7.4.
-You should download it and install it (e.g: mv composer.phar /usr/local/bin/composer), then run `composer install --prefer-source --no-interaction` on Ampache directory.
-Attention: Composer version 2.x is not compatible to Ampache. Take care to use the latest 1.x version.
+[Composer](https://getcomposer.org/) is used to manage dependencies.
+
+Download it and install it (e.g: mv composer.phar /usr/local/bin/composer)
 
 If you cannot use Composer, you should download the release archive *ampache-x.x.x_all.zip* which contains all dependencies.
 
 For Mac users ( High Sierra & Mojave) - brew install composer
 
-## MySQL database creation - Debian / Raspberry Pi (PiOS) ##
+## Emplacement
 
-Open a new terminal window and run:<br>
-`sudo apt-get install apache2 mariadb-server mysqld php7.0 php7.0-mbstring php-mysql php7.0-gd php7.0-mcrypt php7.0-mysql php7.0-cli php7.0-curl php7.0-xml ffmpeg links git`<br>
-Hit 'y' when asked if you want to install the above programs<br>
+The project root folder of the Ampache is not the web root anymore.
 
-`sudo systemctl enable mariadb`<br>
-depending on your setup, you might still need to use:<br>
-`sudo mysql_secure_installation`<br>
+The new folder is public which is a subfolder of the project root.
 
-You should see MariaDB installation instructions:<br>
-- press enter to enter no root password<br>
-- change the root password when prompted to something you will remember<br>
-- re-enter<br>
-- remove anonymous users: Y<br>
-- disallow root login remotely: N<br>
-- remove test DB: Y<br>
-- reload privilege tables: Y<br>
+![image](https://user-images.githubusercontent.com/1305249/129305685-ba0c0b6f-35cd-4085-8a4b-4aa2585d8b23.png)
 
-Now run:<br>
-`sudo sync`<br>
-`sudo mysql -u root -p`<br>
-- enter password you just created<br>
+To install Ampache 5 it's basically the same but you have to have a bit better understanding of how the webserver serves your folders
 
-You are now within the MySql DB, so the following commands are not Linux ones, but go straight into the MySQL DB and you will see:
-`MariaDB [(none)]>`<br>
-At the above prompt, you will create the _ampache_ DB, user called _amp_ (the standard _root_ one probably won't work) and an example password of _password123_, enter:<br>
-`CREATE DATABASE ampache;`
-`CREATE USER 'amp'@'localhost' IDENTIFIED BY 'password123';`<br>
-Then setup the above user you just created:<br>
-`GRANT ALL PRIVILEGES ON ampache.* TO 'amp'@'localhost';`<br>
-Then type:<br>
-`FLUSH PRIVILEGES;`<br>
-and:<br>
-`EXIT;`<br>
-After each of the above command (except the last), you should get a return stating 'Query OK..'. If the line returns to the next one down without any reply, then your commands are not being received correctly.<br>
+The simple way is just to chuck it all in /var/www and link to your default html/httpd folder (if you're serving more than one website this will overwrite everything)
 
-See also: [Ampache wiki - MySQL](https://github.com/ampache/ampache/wiki/mysql-faq)<br>
+Here's an easy example that covers a Debian/Ubuntu webserver
 
-Now move/rename the following files with the following commands:<br>
-Move these files easily when using Linux with the following commands:<br>
-`sudo mv /var/www/ampache/rest/.htaccess.dist /var/www/ampache/rest/.htaccess`<br>
-`sudo mv /var/www/ampache/play/.htaccess.dist /var/www/ampache/play/.htaccess`<br>
-`sudo mv /var/www/ampache/channel/.htaccess.dist /var/www/ampache/channel/.htaccess`<br>
+**note** cloning release5 isn't available until Ampache 5 actually releases ;)
 
-Copy the ampache configuration ampache.cfg.php.dist file, the original ampache.cfg.php.dist is needed for admin backend as pattern for generating a new config from backend changed settings.<br>
-`sudo mv /var/www/html/ampache/config/ampache.cfg.php.dist /var/www/html/ampache/config/ampache.cfg.php`<br>
+```Shell
+wget https://getcomposer.org/download/latest-stable/composer.phar
+sudo mv composer.phar /usr/local/bin/composer
+sudo chmod +x /usr/local/bin/composer
+sudo su - www-data -s /bin/bash
+git clone -b release5 https://github.com/ampache/ampache.git ampache
+rm -rf /var/www/html
+ln -s /var/www/ampache/public /var/www/html
+cd ampache
+composer install
+```
 
-After copying you can easily adapt it to your needs following the [Basic Configuration](https://github.com/ampache/ampache/wiki/Basic#basic-configuration)<br>
-'nano /var/www/html/ampache/config/ampache.cfg.php'
+You now have an Ampache 5 server ready to install. (http://localhost if you followed these commands)
 
+## MySQL database creation
 
-In your terminal window, we will use nano to edit an Apache file (you might use a different text editor to nano, such as vim):<br>
-`sudo nano /etc/apache2/apache2.conf`<br>
-Find the following section headed:<br>
-`<Directory /var/www/html/>`<br>
-So that it reads:<br>
-`<Directory /var/www/html/>`<br>
-        `Options Indexes FollowSymLinks`<br>
-        `AllowOverride All`<br>
-        `Require all granted`<br>
-`</Directory>`<br>
-Close the window with Ctrl+X then Y to confirm changes.<br>
+Don't know how to set up MariaDB? Need it on the same server? Lets install it
 
-Then:<br>
-`sudo nano /etc/apache2/sites-available/ampache.conf`<br>
-There should be one section, change the ServerName from localhost to your IP such as the one below. Note the folder changes too:<br>
-`<VirtualHost *:80>`<br>
-    `ServerName 192.168.1.100`<br>
-    `DocumentRoot /var/www/ampache`<br>
-    `<Directory /var/www/ampache/>`<br>
-        `AllowOverride All`<br>
-        `Require all granted`<br>
-    `</Directory>`<br>
-    `RewriteEngine on`<br>
-    `CustomLog /var/log/apache2/ampache.access.log common`<br>
-    `ErrorLog  /var/log/apache2/ampache.error.log`<br>
-`</VirtualHost>`<br>
+```Shell
+sudo apt install mariadb-server
+sudo mysql_secure_installation
+```
+You will see the following
 
-Run: <br>
-`sudo chmod 777 /var/www/html`<br>
-`sudo systemctl restart apache2`<br>
-`sudo a2enmod rewrite`<br>
-`a2ensite ampache.conf`<br>
-`a2enmod rewrite`<br>
-`a2enmod expires`<br>
-`systemctl restart apache2.service`<br>
+![image](https://user-images.githubusercontent.com/1305249/129307818-6b89703c-1309-47e8-b6ac-27843c46df80.png)
 
-N.B. If you have issues in adding the source for the catalogue when setting up the webserver and the source is an external USB drive plugged into the Pi, this may be a permissions issue. Try the following to allow Ampache to read the drive correctly:<br>
-`sudo chmod 777 /mnt/USB/media`<br>
-(The above example assumes your USB drive is under the /mnt directory and your files are within a folder called USB/media. If this doesn't work, try a lower level folder i.e. /mnt/USB for the above example).<br>
+* "Enter current password for root (enter for none):" **Press enter for no password**
+* "Switch to unix_socket authentication [Y/n]" **Another no**
+* "Change the root password? [Y/n]" **Yes we want a password**
+
+![image](https://user-images.githubusercontent.com/1305249/129308015-b9337afe-b968-4599-b24a-72026cd51341.png)
+
+The rest is up to you but if you are using a different server for your webserver you will probably need to answer no to keep remote root access
+
+![image](https://user-images.githubusercontent.com/1305249/129308136-74836b10-e041-4a8f-b788-234cc7265ef9.png)
+
+Now you can test logon using your new password
+
+```Shell
+mysql -u root -p
+```
+
+Get this? You can install Ampache using the web-based installer!
+
+![image](https://user-images.githubusercontent.com/1305249/129308228-1294e960-ab18-4e56-9711-ed9928d866e6.png)
 
 ## Web server configuration
+
+After you follow the web installation make sure you check out the [Basic Configuration](https://github.com/ampache/ampache/wiki/Basic#basic-configuration) for some tips on editing you config file
 
 ### Apache
 
 Go to your web browser and direct it at the Ampache install page. For instance, if the local IP of your Ampache install is on IP 192.168.1.100, you would enter:<br>
-[http://192.168.1.100/ampache/install.php](http://192.168.1.100/ampache/install.php)<br>
+[http://192.168.1.100](http://192.168.1.100)<br>
 
 Ampache is developed to work instantly with Apache without additional configuration except setting up a regular vhost.<br>
 
 Some features requires url rewriting to work correctly. It is highly recommended to enable it.
 
-* Be sure mod_rewrite is enable on your Apache installation. Otherwise install/activate it and restart your Apache service
+* Be sure mod_rewrite is enabled on your Apache installation. Otherwise install/activate it and restart your Apache service
 * Check that Ampache website is allowed to override Apache settings (`AllowOverride All` in vhost config file for instance).
-* After Ampache installation, check that .htaccess files are installed properly. If not, copy the following files as bellow and edit them to match your Ampache public address (eg., `RewriteRule ^(/[^/]+|[^/]+/|/?)$ /play/index.php` become `RewriteRule ^(/[^/]+|[^/]+/|/?)$ /ampache/play/index.php` if your Ampache public url is `http://localhost/ampache/`).<br>
-
-* `/rest/.htaccess.dist` => `/rest/.htaccess`<br>
-* `/play/.htaccess.dist` => `/play/.htaccess`<br>
-* `/channel/.htaccess.dist` => `/channel/.htaccess`<br>
-
-Move these files easily when using Linux with the following commands:<br>
-
-`sudo mv /var/www/ampache/rest/.htaccess.dist /var/www/ampache/rest/.htaccess`<br>
-`sudo mv /var/www/ampache/play/.htaccess.dist /var/www/ampache/play/.htaccess`<br>
-`sudo mv /var/www/ampache/channel/.htaccess.dist /var/www/ampache/channel/.htaccess`<br>
-
-Copy the ampache configuration ampache.cfg.php.dist file, the original ampache.cfg.php.dist is needed for admin backend as pattern for generating a new config from backend changed settings.<br>
-`sudo cp /var/www/html/ampache/config/ampache.cfg.php.dist /var/www/html/ampache/config/ampache.cfg.php`<br>
-
-After copying you can easily adapt it to your needs following the [Basic Configuration](https://github.com/ampache/ampache/wiki/Basic#basic-configuration)<br>
-'nano /var/www/html/ampache/config/ampache.cfg.php'
-
 
 ### Nginx
 
@@ -449,31 +382,37 @@ ampache.domain.com {
 
 ## Web-based Installer
 
-Assuming your web stack is set up properly and you chose the standard web path, [this link](http://localhost/ampache/) should now take you to the first step of the online installer. If you set things up in a non-standard way, navigate to your chosen install root manually.
-
-Any potential problems with your PHP installation should show up on this initial page.
-
-![Installation screenshot](images/ampache_installation_01.png)
+Assuming your web stack is set up properly and you chose the standard web path, [this link](http://localhost/) should now take you to the first step of the online installer. If you set things up in a non-standard way, navigate to your chosen install root manually.
 
 Select a language and press "Start Configuration".
 
-![Installation screenshot](images/ampache_installation_02.png)
+![image](https://user-images.githubusercontent.com/1305249/129309422-bcf87115-a661-4a28-84a4-826d767c1999.png)
 
 Check all errors and warnings about your environment.
 
-![Installation screenshot](images/ampache_installation_03.png)
+![image](https://user-images.githubusercontent.com/1305249/129309590-97ca0109-8bbb-4064-8f01-684ffd8f4823.png)
 
 Fill out the form with the database information.
 
-![Installation screenshot](images/ampache_installation_04-1.png)
-![Installation screenshot](images/ampache_installation_04-2.png)
+It's a good idea to not use your root user as the website database user. (blank database passwords are not accepted)
 
-Fill out the form with the configuration information if needed (blank database password are not accepted). If PHP is able to write to the config/ directory, you will be able to write out the config file directly from this page. If not, or if you just prefer to do it manually, show File Insight and select "Download" and then copy it into the config/ directory manually.
-You also define on this screen the general Ampache behavior (installation type, transcoding default settings and player backends to enable) ; if you don't know about this at this stage, you can change this settings later in ampache.cfg.php and Ampache preferences.
+![image](https://user-images.githubusercontent.com/1305249/129309667-5bed76c9-589d-4c2f-ab99-055affb1afbe.png)
 
-![Installation screenshot](images/ampache_installation_05.png)
+If PHP is able to write to the config directory, you will be able to write out the config file directly from this page.
+
+If you want transcoding to be available make sure you pick something in the "Allow Transcoding" section
+
+![image](https://user-images.githubusercontent.com/1305249/129309887-dce7c474-5c5a-40e1-b4d6-d256adb4b645.png)
 
 The final step of installation is to create the initial administrative user.
+
+![image](https://user-images.githubusercontent.com/1305249/129310109-6fe3eb4e-d6c1-45fd-83f0-7c76073b2b76.png)
+
+After you create your user you might have some database updates to install and then you'll be presented with the logon page
+
+![image](https://user-images.githubusercontent.com/1305249/129310162-bd453a70-68b4-4606-9865-5fbbddb23e7f.png)
+
+YOU DID IT!
 
 ## Post Installation Tasks
 
