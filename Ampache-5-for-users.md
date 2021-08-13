@@ -147,3 +147,11 @@ Why? It's faster, has better visibility and is available to registered users as 
 Look for "Possible Duplicate" in the search pages. Artist searches can also search for albums as well.
 
 ![image](https://user-images.githubusercontent.com/1305249/129134734-ac59d4a6-f25d-4379-9639-2e31d67e4992.png)
+
+## Tell you that the podcast catalog is missing
+
+The idea that you need a catalog before you can subscribe to a podcast isn't always obvious.
+
+Now we tell you that it's missing. If you try to add anyway it will fail and warn you the catalog is required.
+
+![image](https://user-images.githubusercontent.com/1305249/129301492-f9ff520b-5016-4a68-bcdf-f68644ce482f.png)
