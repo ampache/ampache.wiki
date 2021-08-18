@@ -34,7 +34,7 @@ There are a few areas where having all the columns available just wasn't needed 
 
 Now you have a few extra options to hide or show things you want.
 
-![image](https://user-images.githubusercontent.com/1305249/128665673-130d700b-47e1-48d5-9674-c2524a722516.png)
+![image](https://user-images.githubusercontent.com/1305249/129854169-932dc380-01c2-4e2b-9e1a-260cd27e9f50.png)
 
 ## You can now browse by the original year instead of release year.
 
