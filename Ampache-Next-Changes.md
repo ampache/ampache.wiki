@@ -44,13 +44,7 @@ cp /var/www/ampache/public/channel/.htaccess.dist /var/www/ampache/public/channe
 
 While updating from git there will be some left over files that are not deleted due to the structural change.
 
-You can forcibly clean your git directory. (this will also clear the vendor directory so make sure you re-run composer after cleaning)
-
-```
-git clean -fdx
-```
-
-Or you can manually delete the left over folders
+You can manually delete the left over folders
 
 ```
 rm -rf ./channel
