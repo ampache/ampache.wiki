@@ -416,6 +416,6 @@ YOU DID IT!
 
 ## Post Installation Tasks
 
-You might want to look at Ampache config file in ```config/ampache.cfg.php.dist```. There are many options available that allow you to customize and change almost every feature available.
+You might want to look at Ampache config file in ```config/ampache.cfg.php```. There are many options available that allow you to customize and change almost every feature available.
 
 Make sure you check out [Basic Configuration](https://github.com/ampache/ampache/wiki/Basic) before you dive in!
