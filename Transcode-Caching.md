@@ -1,6 +1,6 @@
 # What is Transcode Caching
 
-Managing your files can be complicated; trancoding helps smooth out the experience by converting your files on demand into preset types and bit rates. It's also useful when you have a file format that's massive like a wav file or a type that incompatible with your chosen players or an application that can't support your chosen format.
+Managing your files can be complicated; trancoding helps smooth out the experience by converting your files on demand into preset types and bit rates. It's also useful when you have a file format that's massive like a wav file, a type that's incompatible with your chosen player or an application that can't support your chosen format.
 
 Sometimes this process doesn't always work perfectly so we've added new options to do all this before a user requests the file.
 
