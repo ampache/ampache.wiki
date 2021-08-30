@@ -8,7 +8,7 @@ While it will function the same way as a user; the backend has been updated and 
 
 This is a major rewrite of the PHP and will break if you aren't aware of the changes.
 
-## PHP 7.4 is **required**
+## PHP 7.4  and php-intl are **required**
 
 PHP 7.4 support should be readily available for most servers. PHP 8.0 will be supported in the next release (5.1.0)
 
@@ -26,7 +26,9 @@ git checkout release4
 
 ## You will need to update the web server document root
 
-The root folder of Ampache is not the web root anymore. The new folder is **public** and you will need to update your web server config.
+The root folder of Ampache is not the web root anymore.
+
+The new folder is **public** and you will need to update your web server config.
 
 ```apache2
 DocumentRoot /var/www/ampache
@@ -40,11 +42,11 @@ cp /var/www/ampache/public/play/.htaccess.dist /var/www/ampache/public/play/.hta
 cp /var/www/ampache/public/channel/.htaccess.dist /var/www/ampache/public/channel/.htaccess
 ```
 
-## Delete some left over files
+## Delete left over files
 
 While updating from git there will be some left over files that are not deleted due to the structural change.
 
-You can manually delete the left over folders
+You can manually delete these folders
 
 ```
 rm -rf ./channel
@@ -56,6 +58,8 @@ rm -rf ./lib
 ## Don't forget to re-run composer
 
 You will need to make sure you've run composer install again.
+
+It should run but it's good to manually check.
 
 ```
 composer install
