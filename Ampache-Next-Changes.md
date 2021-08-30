@@ -85,7 +85,9 @@ ExecStart=php bin/cli run:cronProcess
 
 Arguments and options remain the same (with some minor exceptions)
 
-If you struggle there will be further documentation created to migrate your commands and cli has a --help switch for all commands.
+Check out the [cli faq](https://github.com/ampache/ampache/wiki/cli-faq) to migrate your commands.
+
+The cli program has a --help switch for all commands.
 
 ![image](https://user-images.githubusercontent.com/1305249/131268352-c3877dd0-c5c8-4f9a-a5b9-726a734c79dc.png)
 
