@@ -12,12 +12,13 @@
   * [Ampache 5 for Users](Ampache-5-for-users)
   * [Frequently Asked Questions](FAQ)
   * [Enabling Charts and Graphs](chart-faq)
+  * [Ampache cli program](cli-faq)
 * [Template for submitting issues](Issues)
 
 ## Installation
 
-* [General installation](Installation-v4)
-  * [Ampache 5 installation](Installation)
+* [General installation](Installation)
+  * [Ampache 4 installation](Installation-v4)
   * [Windows installation guide](Windows-Installation-Guide)
   * [Lachlan-00's server setup](Lachlan-Installation-Guide)
   * [SePHTaN's server setup](Sephtan-Installation-Guide)
