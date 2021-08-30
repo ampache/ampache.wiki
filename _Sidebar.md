@@ -10,9 +10,9 @@
 * [Troubleshooting](Troubleshooting)
   * [Ampache 5 for Admins](Ampache-next-Changes)
   * [Ampache 5 for Users](Ampache-5-for-users)
+  * [Ampache 5 cli](cli-faq)
   * [Frequently Asked Questions](FAQ)
   * [Enabling Charts and Graphs](chart-faq)
-  * [Ampache cli program](cli-faq)
 * [Template for submitting issues](Issues)
 
 ## Installation
