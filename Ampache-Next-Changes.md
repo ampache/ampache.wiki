@@ -4,13 +4,14 @@ The incoming release of Ampache 5.0.0 has made a lot of changes to the PHP struc
 
 ![image](https://user-images.githubusercontent.com/1305249/131267485-ed6792d2-4bc0-4599-8277-109fe98eaffe.png)
 
-While it will function the same way as a user; the backend has been updated and will require some tweaks to your install.
+While it will function the same way as a user; the backend has been updated which requires a few tweaks to your install.
 
 This is a major rewrite of the PHP and will break if you aren't aware of the changes.
 
 ## PHP 7.4  and php-intl are **required**
 
-PHP 7.4 support should be readily available for most servers. PHP 8.0 will be supported in the next release (5.1.0)
+PHP 7.4 support should be readily available for most servers.
+PHP 8.0 will be supported in the next release (5.1.0)
 
 If you don't have access to php7.4 you should look at upgrading your server or staying on Ampache 4 until you can.
 
