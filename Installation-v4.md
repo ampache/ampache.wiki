@@ -41,14 +41,14 @@ Release tarballs are available [here](https://github.com/ampache/ampache/tags). 
 
 You can grab the latest code for each branch directly:
 
-* [git MASTER](https://github.com/ampache/ampache/archive/master.zip).
-* [git DEVELOP](https://github.com/ampache/ampache/archive/develop.zip).
+* [github release4](https://github.com/ampache/ampache/archive/release4.zip).
+* [github develop](https://github.com/ampache/ampache/archive/develop.zip).
 
 Management of your deployment can be much easier if you use a git checkout rather than a tarball.
 
 These commands will check out the latest Ampache code without having to download or unpack a zip file:
 
-* `git clone -b master https://github.com/ampache/ampache.git ampache`
+* `git clone -b release4 https://github.com/ampache/ampache.git ampache`
 * `git clone -b develop https://github.com/ampache/ampache.git ampache`
 
 ## Emplacement
@@ -66,9 +66,9 @@ git clone https://github.com/ampache/ampache.git
 
 ```ShellSession
 cd /var/tmp
-wget https://github.com/ampache/ampache/archive/master.tar.gz
-tar -xvzf master.tar.gz
-mv master /var/www/html/ampache
+wget https://github.com/ampache/ampache/archive/release4.tar.gz
+tar -xvzf release4.tar.gz
+mv release4 /var/www/html/ampache
 ```
 
 ### Raspbian / RaspiOS example (Debian)
