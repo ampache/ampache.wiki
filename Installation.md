@@ -83,8 +83,6 @@ The simple way is just to chuck it all in /var/www and link to your default html
 
 Here's an easy example that covers a Debian/Ubuntu webserver
 
-**note** cloning release5 isn't available until Ampache 5 actually releases ;)
-
 ```Shell
 wget https://getcomposer.org/download/latest-stable/composer.phar
 sudo mv composer.phar /usr/local/bin/composer
