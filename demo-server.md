@@ -37,3 +37,7 @@ It's locked down to a limited set of features but is a good way of understanding
 * Change the avatar
 * Change the password
 * Register a new account
+
+## Test drive front-end clients
+Foam: https://develop.ampache.dev/foam/
+Ample: https://develop.ampache.dev/ample/
