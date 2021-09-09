@@ -39,5 +39,5 @@ It's locked down to a limited set of features but is a good way of understanding
 * Register a new account
 
 ## Test drive front-end clients
-Foam: https://develop.ampache.dev/foam/
-Ample: https://develop.ampache.dev/ample/
+* [foam](https://github.com/Andrew-McGee/foam): https://develop.ampache.dev/foam/
+* [Ample](https://github.com/mitchray/ample): https://develop.ampache.dev/ample/
