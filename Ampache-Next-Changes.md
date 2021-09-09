@@ -8,7 +8,7 @@ While it will function the same way as a user; the backend has been updated whic
 
 This is a major rewrite of the PHP and will break if you aren't aware of the changes.
 
-## PHP 7.4  and php-intl are **required**
+## PHP 7.4, php-intl and php-gettext are **required**
 
 PHP 7.4 support should be readily available for most servers.
 PHP 8.0 will be supported in the next release (5.1.0)
