@@ -10,20 +10,22 @@ This assumes you have good enough linux knowledge to configure things, i'll work
 
 Install icecast, configure admin accounts, etc and make sure it's all working first.
 
+The default config file has a lot of commented information using `<!--` and `-->` so make sure you're aware of what you delete.
+
 You want to create a source for music to stream to and a source for clients to read the stream from. This is done using sockets.
 
 ### Configure listen-socket's
 
 For a user to hear your streams you need sockets.
 
-In the config below I'm using socket 8000 to stream to clients (Proxied through apache over ssl) and 8200 is a radio input stream.
+In the config below I'm using socket 8000 to stream to clients (Proxied through my Apache server over ssl) and 8200 is a radio input stream.
 
 Configure as many sockets as you want (I have 3 radio streams at home using ports 8200, 8201 and 8202)
 ```
 <listen-socket>
     <port>8000</port>
     <bind-address>0.0.0.0</bind-address>
-    <ssl>1</ssl>
+<!-- <ssl>1</ssl> -->
 </listen-socket>
 <listen-socket>
     <port>8200</port>
@@ -31,18 +33,22 @@ Configure as many sockets as you want (I have 3 radio streams at home using port
 </listen-socket>
 ```
 
+**note** I have commented out the ssl line above. If you're going to proxy through your own web server it doesn't need to be encrypted.
+
 ### Configure ssl for your client socket
 
-Make sure the certificate line is uncommented.
+If you want to connect directly to icecast instead of through your webserver you'll probably want ssl configured. 
+
+Make sure the ssl-certificate line is uncommented.
 ```
 <ssl-certificate>/usr/share/icecast2/icecast.pem</ssl-certificate>
 ```
 
 To make an ssl cert for your server you need to combine the cert, chain and key into one file.
 
-If you're using letsencrypt it's pretty easy to do. you just need to know where the cert is
+If you're using letsencrypt it's pretty easy to do. You just need to know where the cert is
 
-Combine the cert and change perms
+Combine the cert into a single and change perms for icecast to read it.
 ```
 cat /etc/letsencrypt/live/MYSITENAME/privkey.pem /etc/letsencrypt/live/MYSITENAME/cert.pem /etc/letsencrypt/live/MYSITENAME/fullchain.pem >/usr/share/icecast2/icecast.pem
 chmod 600 /usr/share/icecast2/icecast.pem
@@ -150,8 +156,9 @@ You should get a mount point on the icecast page
 
 ![image](https://user-images.githubusercontent.com/1305249/136313478-de076b3b-e38c-4779-bc82-8c9cf2c43991.png)
 
-Radio will now be available from your mount point
+Radio will now be available from your mount point (https/https depending on your setup)
 ```
+http://MYHOST:8000/bangersradio
 https://MYHOST:8000/bangersradio
 ```
 
@@ -161,15 +168,23 @@ Add this link as a live stream in Ampache and you're done **note** outside your 
 
 ![image](https://user-images.githubusercontent.com/1305249/136313792-5fbafd05-7bc9-4dc8-8085-80d1b3cc7029.png)
 
-If you have an external URL you'll probably need to work on your config a bit to make it available outside Ampache
+Now you've got live streaming from playlists without the hassle!
 
 ![image](https://user-images.githubusercontent.com/1305249/136313859-59ae7259-b74e-4002-8347-2447f4bb8db2.png)
 
-## Create an Apache2 SSL proxy to remove the ports from the url
+## Create an Apache2 proxy to remove the ports from the url
 
 Can't get the ports outside your lan? Add a proxy to your site config and use your Ampache URL for the streams
 
-I've set up an ssl proxy here to redirect my streams from `https://MYHOST:8000/bangersradio` to `https://MYHOST/bangersradio`
+In Debian Apache stores the active sites in `/etc/apache2/sites-enabled/`
+
+First up make sure you've enabled proxy_html in Apache
+```
+a2enmod proxy_html
+systemctl restart apache2
+```
+
+Here I've set up an ssl proxy here to redirect my streams from `https://MYHOST:8000/bangersradio` to `https://MYHOST/bangersradio`
 ```
 SSLProxyEngine on
 SSLProxyVerify none
@@ -181,3 +196,13 @@ ProxyPassReverse /bangersradio https://MYHOST:8000/bangersradio
 ProxyPass /rebelradio https://MYHOST:8000/rebelradio
 ProxyPassReverse /rebelradio https://MYHOST:8000/rebelradio
 ```
+
+Don't want icecast on ssl? That's basically the same as https.
+```
+ProxyPass /bangersradio http://MYHOST:8000/bangersradio
+ProxyPassReverse /bangersradio http://MYHOST:8000/bangersradio
+ProxyPass /rebelradio http://MYHOST:8000/rebelradio
+ProxyPassReverse /rebelradio http://MYHOST:8000/rebelradio
+
+```
+
