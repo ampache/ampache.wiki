@@ -24,6 +24,8 @@ Ampache provides a [Subsonic](http://www.subsonic.org/pages/index.jsp) API backe
 
 Refer to the [Subsonic](https://github.com/ampache/ampache/wiki/subsonic) wiki pages for information about how Ampache implements the API.
 
+In Dsub, if you have trouble browsing your library, you may try enabling the "Browse By Tags" option in your server settings.
+
 ## UPnP/DLNA clients
 
 Ampache provides a [UPnP/DLNA](https://en.wikipedia.org/wiki/Universal_Plug_and_Play) backend. This makes it compatible with any UPnP/DLNA client. Visit Wikipedia to view a list of [UPnP players](https://en.wikipedia.org/wiki/List_of_UPnP_AV_media_servers_and_clients#UPnP_control_points_and_player_software).
