@@ -45,7 +45,7 @@ Commands can be joined into a single argument.
 This example will clean deleted files, add new ones and gather the art for these new files on a single catalog called music.
 
 ``` shell
-sudo -u www-data php -f /var/www/ampache/bin/catalog_update.inc -- -n music -cag
+sudo -u www-data php -f /var/www/ampache/bin/cli run:updateCatalog music -cage
 ```
 
 ## Troubleshooting a Catalog Build
