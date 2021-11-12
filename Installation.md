@@ -26,6 +26,7 @@ A pre-built [docker](https://github.com/ampache/ampache-docker) repo is also ava
   * intl
   * simplexml (optional)
   * curl (optional)
+  * gd (optional)
 
 * For FreeBSD The following php modules must be loaded:
   * php-xml
