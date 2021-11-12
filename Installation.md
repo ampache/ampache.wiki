@@ -22,11 +22,13 @@ A pre-built [docker](https://github.com/ampache/ampache-docker) repo is also ava
   * PDO_MYSQL
   * hash
   * session
-  * json
   * intl
-  * simplexml (optional)
+  * json (for php8.0+ php-json is part of the base php package)
   * curl (optional)
   * gd (optional)
+  * ldap (optional)
+  * simplexml (optional)
+  * zip (optional)
 
 * For FreeBSD The following php modules must be loaded:
   * php-xml
