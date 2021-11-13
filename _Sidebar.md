@@ -4,7 +4,7 @@
 
 ## Information
 
-* [Current release: 5.1.0](../releases/tag/5.1.0)
+* [Current release: 5.1.1](../releases/tag/5.1.1)
 * [Ampache Use Cases](Ampache-Use-Cases)
 * [Screenshots](https://ampache.github.io/#preview)
 * [Troubleshooting](Troubleshooting)
