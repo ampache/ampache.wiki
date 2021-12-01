@@ -64,7 +64,7 @@ These commands will check out the latest Ampache code without having to download
 
 ## Composer
 
-[Composer](https://getcomposer.org/) is used to manage dependencies.
+[Composer2](https://getcomposer.org/) is used to manage dependencies. Composer1 has a few issues now and is likely to cause you issues.
 
 Download it and install it (e.g: mv composer.phar /usr/local/bin/composer)
 
