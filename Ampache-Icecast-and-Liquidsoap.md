@@ -164,7 +164,9 @@ https://MYHOST:8000/bangersradio
 
 ## Add it to Ampache
 
-Add this link as a live stream in Ampache and you're done **note** outside your lan this port needs to be available
+Add this link as a live stream in Ampache and you're done.
+
+**note** outside your lan this port needs to be available
 
 ![image](https://user-images.githubusercontent.com/1305249/136313792-5fbafd05-7bc9-4dc8-8085-80d1b3cc7029.png)
 
