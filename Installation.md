@@ -139,7 +139,7 @@ After you follow the web installation make sure you check out the [Basic Configu
 ### Apache
 
 Go to your web browser and direct it at the Ampache install page. For instance, if the local IP of your Ampache install is on IP 192.168.1.100, you would enter:<br>
-[http://192.168.1.100](http://192.168.1.100)<br>
+[http://192.168.1.100/install.php](http://192.168.1.100/install.php)<br>
 
 Ampache is developed to work instantly with Apache without additional configuration except setting up a regular vhost.<br>
 
