@@ -405,6 +405,37 @@ If you want transcoding to be available make sure you pick something in the "All
 
 ![image](https://user-images.githubusercontent.com/1305249/129309887-dce7c474-5c5a-40e1-b4d6-d256adb4b645.png)
 
+## Installation Type
+### Default
+Standard installation
+
+### Minimalist
+
+Disables the following by default
+* ratings
+* sociable
+* wanted
+* channel
+* live_stream
+* download
+* allow_video
+
+Also defaults the sidebar to collapsed mode, as well as album/artist views as lists instead of grids
+
+### Community
+Sets the following values
+* use_auth = false
+* licensing = true
+* wanted = false
+* live_stream = false
+* allow_public_registration = true
+* cookie_disclaimer = true
+* share = true
+* download = false
+* home_now_playing = false
+* home_recently_played = false
+
+## Create administrative user
 The final step of installation is to create the initial administrative user.
 
 ![image](https://user-images.githubusercontent.com/1305249/129310109-6fe3eb4e-d6c1-45fd-83f0-7c76073b2b76.png)
