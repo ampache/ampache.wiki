@@ -1,8 +1,8 @@
 Tutorial to install Ampache on Xampp
 
-1)Download xammp
+1)Download xampp
 
-2)Install xammp
+2)Install xampp
 
 3)Download ampache ( normal or squash version )
 
