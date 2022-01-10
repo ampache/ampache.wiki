@@ -32,4 +32,4 @@ a)Choose another username
 b)Go to phpmyadmin and write in SQL:
 DROP USER username@localhost;
 
-If you want to reinstall ampache simply delete ampache.cfg.php in ampache/config folder and repeat the process, choosing Overwrite if Database Already Exists option and another database username if you haven't delete the previous one.
+If you want to reinstall ampache simply delete ampache.cfg.php in ampache/config folder and repeat the process, choosing Overwrite if Database Already Exists option and another database username if you haven't deleted the previous one.
