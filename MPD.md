@@ -26,7 +26,7 @@ Once you created an instance you the name of the instance should show up under _
 
 * **Ampache can't connect to MPD but I'm sure I've got the host set correctly**: If MPD is not on the same box as your ampache instance you need to make sure that MPD is not listening on localhost, instead it will need to listen on all addresses so that it can accept the stream from Ampache.
 * **I can add songs but I can't stop or start MPD**: Most likely your [Localplay Access](Localplay#Localplay-Permission-Levels) is set to user, change it to Manager or Admin.
-* **MPD localplay stops for no apparent reason** : As in configuring it to run or integrate for use with Ampache it is MPD's config dropping connections. Switching to a Physical address instead of allowing MPD to use local host solve most of it. Example of a config file:
+* **MPD localplay stops for no apparent reason** : It's MPD's config dropping connections. Switching to a Physical address instead of allowing MPD to use local host solve most of it. Example of a config file:
 ```
    audio_output {  
          type                    "alsa"  
