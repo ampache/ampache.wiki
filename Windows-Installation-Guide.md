@@ -1,6 +1,6 @@
 # Windows Installation Guide
 
-### IMPORTANT : PHP 8.1 IT IS NOT SUPPORTED, CHECK THE PHP VERSION OF XAMPP BEFORE INSTALLING
+### IMPORTANT : PHP 8.1 IT IS NOT SUPPORTED, CHECK THE PHP VERSION BEFORE INSTALLING
 
 This guide will cover a simple, quick method for getting Ampache up and running on a Windows system. This is intended for novice users who have not been introduced to the technologies used to run Ampache.
 
