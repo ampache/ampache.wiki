@@ -1,5 +1,7 @@
 # Tutorial to install Ampache on Xampp
 
+### IMPORTANT : PHP 8.1 IT IS NOT ALREADY SUPPORTED, CHECK THE PHP VERSION OF XAMPP BEFORE INSTALLING
+
 1. Download xampp
 2. Install xampp
 3. Download ampache ( normal or squash version )
