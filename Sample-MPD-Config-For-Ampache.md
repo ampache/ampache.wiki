@@ -106,7 +106,8 @@ port "6600"
 #log_level "default"
 #
 # Setting "restore_paused" to "yes" puts MPD into pause mode instead
-# of starting playback after startup.
+# of starting playback after startup.  
+# This should be yes for Democratic playback that gets interrupted by System reboots
 #
 #restore_paused "no"
 #
