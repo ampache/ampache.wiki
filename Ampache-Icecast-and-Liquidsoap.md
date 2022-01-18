@@ -48,7 +48,7 @@ To make an ssl cert for your server you need to combine the cert, chain and key 
 
 If you're using letsencrypt it's pretty easy to do. You just need to know where the cert is
 
-Combine the cert into a single and change perms for icecast to read it.
+Combine the cert into a single file and change perms for icecast to read it.
 ```
 cat /etc/letsencrypt/live/MYSITENAME/privkey.pem /etc/letsencrypt/live/MYSITENAME/cert.pem /etc/letsencrypt/live/MYSITENAME/fullchain.pem >/usr/share/icecast2/icecast.pem
 chmod 600 /usr/share/icecast2/icecast.pem
