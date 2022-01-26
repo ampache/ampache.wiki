@@ -165,14 +165,23 @@ server {
 
     # Logging, error_log mode [notice] is necessary for rewrite_log on,
     # (very usefull if rewrite rules do not work as expected)
+    error_log       /var/log/ampache/error.log; # notice;
+    # access_log      /var/log/ampache/access.log;
+    # rewrite_log     on;
 
-         error_log       /var/log/ampache/error.log; # notice;
-       # access_log      /var/log/ampache/access.log;
-       # rewrite_log     on;
+    # ssl_protocols TLSv1.3 TLSv1.2;
+    # ssl_certificate         /path/to/fullchain.pem;
+    # ssl_certificate_key     /path/to/privkey.pem;
+    # ssl_trusted_certificate /path/to/chain.pem;
 
     # Use secure SSL/TLS settings, see https://mozilla.github.io/server-side-tls/ssl-config-generator/
-    # ssl_protocols TLSv1.2;
-    # ssl_ciphers 'ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-CHACHA20-POLY1305:ECDHE-RSA-CHACHA20-POLY1305:ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-E    CDSA-AES256-SHA384:ECDHE-RSA-AES256-SHA384:ECDHE-ECDSA-AES128-SHA256:ECDHE-RSA-AES128-SHA256';
+    # Medium Security:
+    # ssl_ciphers 'ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-CHACHA20-POLY1305:ECDHE-RSA-CHACHA20-POLY1305:ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-SHA384:ECDHE-RSA-AES256-SHA384:ECDHE-ECDSA-AES128-SHA256:ECDHE-RSA-AES128-SHA256';
+    # Strong Security:
+    # ssl_ciphers 'TLS-CHACHA20-POLY1305-SHA256:TLS-AES-256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA512:DHE-RSA-AES256-GCM-SHA512:ECDHE-RSA-AES256-GCM-SHA384:DHE-RSA-AES256-GCM-SHA384';
+    # ssl_ecdh_curve X448:secp521r1:secp384r1;
+    # ssl_stapling on;
+    # ssl_stapling_verify on;
     # ssl_prefer_server_ciphers on;
     # add_header Strict-Transport-Security max-age=15768000;
     # etc.
