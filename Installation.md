@@ -271,7 +271,7 @@ server {
         fastcgi_split_path_info ^(.+?\.php)(/.*)$;
 
     # chose as your php-fpm is configured to listen on
-        fastcgi_pass unix:/var/run/php5-fpm.sock;
+        fastcgi_pass unix:/var/run/php-fpm.sock;
         # fastcgi_pass 127.0.0.1:8000/;
    }
 
