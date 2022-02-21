@@ -23,10 +23,10 @@ You just have to enable `use_rss` feature on ampache.cfg.php
 This command can be used to update and download new episodes for my podcasts catalog, when I created the catalog I named it podcasts.
 Also user www-data owns the files and is the user that the php process runs as on my server, adjust your username and podcast name as necessary.
 
-`sudo -u www-data php /var/www/ampache/bin/catalog_update.inc -n podcasts -a -g -i`
+`sudo -u www-data php /var/www/ampache/bin/cli run:updateCatalog podcasts -a`
 
 The above command is how to do it manually, now we take this command and work it into a cron job.
 This cron job will run once a day at 1am, and any new episodes will download automatically.
 
-`sudo echo "0 1   * * *  www-data  php /var/www/ampache/bin/catalog_update.inc -n podcasts -a -g -i >/dev/null 2>&1" > /etc/cron.d/ampache`
+`sudo echo "0 1   * * *  www-data  php /var/www/ampache/bin/cli run:updateCatalog podcasts -a >/dev/null 2>&1" > /etc/cron.d/ampache`
 
