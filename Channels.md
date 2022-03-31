@@ -6,7 +6,11 @@ Channels are running server-side and never stop if *random* or *loop* parameters
 
 MP3 or OGG streams only.
 
-Also, PHP is not very well suited for broadcasting. If you attempt to serve hundreds of listeners we would recommend to use a real [Icecast](http://icecast.org) server. See [Ampache on Icecast](Ampache-on-Icecast).
+**Channels will be removed in Ampache 6.0.0**
+
+The quality of channels has been an ongoing issue that makes them just simply not good enough for ongoing use.
+
+PHP is not very well suited for broadcasting. If you attempt to serve hundreds of listeners we would recommend to use a real [Icecast](http://icecast.org) server. See [Ampache on Icecast](Ampache-on-Icecast).
 
 ## Ampache Configuration
 
