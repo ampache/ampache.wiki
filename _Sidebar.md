@@ -4,7 +4,7 @@
 
 ## Information
 
-* [Current release: 5.2.1](../releases/tag/5.2.1)
+* [Current release: 5.2.1](https://github.com/ampache/ampache/releases/tag/5.2.1)
 * [Ampache Use Cases](Ampache-Use-Cases)
 * [Screenshots](https://ampache.github.io/#preview)
 * [Troubleshooting](Troubleshooting)
@@ -47,11 +47,12 @@
 * [Democratic playback](Democratic)
 * [Web player](Web-Player)
 * [Ampache, Icecast & Liquidsoap](Ampache-Icecast-and-Liquidsoap)
-* [Channels](Channels)
-  * [Run Channel as a systemd service](channel-systemd)
+* [Multi Artist support](multi-artist)
 * [Broadcasts](Broadcasts)
 * [Coherence (3rd party UPnP / DLNA server)](Coherence)
 * [Podcasts](Podcasts)
+* [Channels (depreciated)](Channels)
+  * [Run Channel as a systemd service](channel-systemd)
 
 ## Ampache API
 
