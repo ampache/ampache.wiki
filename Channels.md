@@ -1,6 +1,6 @@
 # Channels
 
-Channels are running server-side and never stop if *random* or *loop* parameters are enabled. Based on existing Ampache playlists and **Icecast** compatible, it's a good way to play the same non-stop music to several third party applications / clients, without any additional server software requirement.
+Channels are running server-side and never stop if *random* or *loop* parameters are enabled. Based on existing Ampache playlists and Icecast compatible, it's a good way to play the same non-stop music to several third party applications / clients, without any additional server software requirement.
 
 ## Limitations
 
