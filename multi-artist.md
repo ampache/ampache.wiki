@@ -24,23 +24,29 @@ You might also find some that look a bit odd with incorrect or extended names.
 
 ![image](https://user-images.githubusercontent.com/1305249/160988772-95aea854-9d2a-4389-91c4-1ac70820e104.png)
 
-The decision was made to not update these object automatically to make sure these objects are updated on your terms as a catalog manager.
+The decision was made to not update these objects automatically.
 
-There are now multiple options for you to resolve these issues.
+While it might be a it daunting for users with large catalogs there are now multiple options for you to resolve these issues.
 
 ### Edit the artist manually
+
+There have been a lot of bug fixes made to the the update window so you can quickly update the Artist.
 
 ![image](https://user-images.githubusercontent.com/1305249/160989174-e952b93d-12ae-43ee-bea5-e634d9f18bc8.png)
 
 ### Update from MusicBrainz
 
-This option is available to Catalog Manager and higher permissions
+This option is available to Catalog Manager and higher permissions.
+
+If your Artist has an mbid attached to them you can sync their name from MusicBrainz.
 
 ![image](https://user-images.githubusercontent.com/1305249/160989328-f2decb14-7b7e-4ecb-a432-a1280a32410a.png)
 
-This function will use the MusicBrainz Plugin to update Name, Place Formed and Year Formed
+This function will use the MusicBrainz Plugin to update Name, Place Formed and Year Formed.
 
 ![image](https://user-images.githubusercontent.com/1305249/160989664-649765d2-0978-4184-adfc-66315cf0525d.png)
+
+If your locale exists in the MusicBrainz data we will use that to update names.
 
 ### Update from MusicBrainz, Last.FM and TheAudioDB using the CLI
 
@@ -50,4 +56,6 @@ You can update even more details using the CLI
 bin/cli run:updateCatalog -u
 ```
 
-This will load all the external metadata plugins that are enabled and sync data with the local artist objects
+This will load all the external metadata plugins that are enabled and sync data with the local artist objects.
+
+There is a lot of information that can be updated here and it will overwrite any custom changes.
