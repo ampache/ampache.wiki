@@ -38,6 +38,10 @@ There have been a lot of bug fixes made to the the update window so you can quic
 
 This option is available to Catalog Manager and higher permissions.
 
+First up you need to make sure the MusicBrainz plugin is active.
+
+![image](https://user-images.githubusercontent.com/1305249/161193672-8196382f-43d2-43d6-87fb-de5559d9d6f3.png)
+
 To enable this feature make sure you turn on `Overwrite Artist names that match an mbid` in your plugin preferences page
 
 ![image](https://user-images.githubusercontent.com/1305249/161190898-115a5576-348f-4428-b3a7-a5b5c9821fc3.png)
