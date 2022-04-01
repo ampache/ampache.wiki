@@ -38,6 +38,10 @@ There have been a lot of bug fixes made to the the update window so you can quic
 
 This option is available to Catalog Manager and higher permissions.
 
+To enable this feature make sure you turn on `Overwrite Artist names that match an mbid` in your plugin preferences page
+
+![image](https://user-images.githubusercontent.com/1305249/161190898-115a5576-348f-4428-b3a7-a5b5c9821fc3.png)
+
 If your Artist has an mbid attached to them you can sync their name from MusicBrainz.
 
 ![image](https://user-images.githubusercontent.com/1305249/160989328-f2decb14-7b7e-4ecb-a432-a1280a32410a.png)
@@ -50,7 +54,13 @@ If your locale exists in the MusicBrainz data we will use that to update names.
 
 ### Update from MusicBrainz, Last.FM and TheAudioDB using the CLI
 
-You can update even more details using the CLI
+You can update even more details using the CLI. As with updating from the UI you need to enable `Overwrite Artist names that match an mbid`
+
+If you use TheAudioDB plugin there is a separate option for overwriting names too
+
+![image](https://user-images.githubusercontent.com/1305249/161191113-c785993b-f66b-479f-bc6e-936c1bcd6e92.png)
+
+To update you can run:
 
 ```shell
 bin/cli run:updateCatalog -u
