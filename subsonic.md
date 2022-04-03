@@ -46,9 +46,10 @@ Example from the Subsonic API documentation:
 http://your-server/rest/ping.view?u=joe&p=sesame&v=1.12.0&c=myapp`
 ```
 
-**Note**: Default configuration assumes your Ampache installation resides at the root of your webserver. If you are serving it from a subfolder (say `/ampache/`), you should:
+**Note**: Default configuration assumes your Ampache installation resides at the root of your webserver.
+If you are serving it from a subfolder (say `/ampache/`), you should:
 
-* Set _web_path_ in your config.
+* Set `web_path` in your config:
 
 ```INI
 web_path = "/ampache"
@@ -57,17 +58,22 @@ web_path = "/ampache"
 
 * Edit the `.htaccess` file accordingly, e.g. replacing `/play/` by `/ampache/play`.
 
-# Errors during Playback
-When your Subsonic Client can successfully login to your Ampache server, can retrieve the Library, but fails to play music (Client status is Downloading 0 B), the following may help:
+## Errors during Playback
+When your Subsonic Client can successfully login to your Ampache server, brwose the Library,
+but fails to play music (Client status is "Downloading 0 B"), try one of the following:
 
-## Situation
-The following applies when:
-* Your Ampache server has no access to the internet directly (e.g. you are using a proxy server for that).
-* Your Ampache server is accessible through the internet.
-
-## Resolution
-Allow access from your Ampache server to your external IP-address on port 443.
-
-## Background information
-Having the above stated issue will result in messages in your Ampache log (Provided logging is turned on):
+### Allow access from your Ampache server to your external IP-address on port 443
+Applies when you see something like the following in your Ampache log (Provided logging is turned on):
 `2020-09-15T19:02:29+00:00 [bbl] (subsonic_api.class) -> Stream error: Failed to connect to your-external-hostname port 443: Connection timed out`
+
+### Set the local_web_path
+This applies if Ampache is running behind a reverse proxy.
+The following are typical error messages:
+```sh
+(Ampache\Module\Api\Subsonic_Api) -> Stream error: 
+(Ampache\Module\Api\Subsonic_Api) -> Stream error: The requested URL returned error: 404 Not Found
+```
+
+In `ampache.cfg.php` set `local_web_path` to `localhost`.
+There are various discussions and issues with more detail on this,
+see for example: https://github.com/ampache/ampache/issues/1639
