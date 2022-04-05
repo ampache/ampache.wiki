@@ -16,7 +16,9 @@ To do a full catalog verify, disable `catalog_verify_by_time` in your config fil
 
 ## Visual Changes
 
-Right now there isn't an easy way to edit this mapping outside of updating your tags and then doing another verify. but it's not something you should need to do very much once you've updated your catalog.
+Right now there isn't an easy way to edit this mapping outside of updating your tags and then doing another verify.
+
+But it's not something you should need to do very much once you've updated your catalog.
 
 ### You will now see 'Additional Artists' on Album and Song edit pages.
 
