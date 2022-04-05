@@ -4,9 +4,9 @@ Ampache 5.3.0 will include support for connecting multiple artist objects to a s
 
 We rely on 3 tags right now. ([picard-docs](https://picard-docs.musicbrainz.org/downloads/MusicBrainz_Picard_Tag_Map.html))
 
-* Artists: Array of Artist names that are looked up and matched to Song Artist (Ignored if count is the same as MusicBrainz Artist ID)
-* MusicBrainz Artist ID: Array of MBID values that denote Song Artist
-* MusicBrainz Release Artist ID: Array of MBID values that denote Album Artist
+* **Artists**: Array of Artist names that are looked up and matched to Song Artist (Ignored if count is the same as MusicBrainz Artist ID)
+* **MusicBrainz Artist ID**: Array of MBID values that denote Song Artist
+* **MusicBrainz Release Artist ID**: Array of MBID values that denote Album Artist
 
 If these are not arrays, we try to split and create arrays to do the lookups.
 
