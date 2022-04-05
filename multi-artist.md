@@ -14,9 +14,34 @@ To do a full catalog verify, disable `catalog_verify_by_time` in your config fil
 
 ![image](https://user-images.githubusercontent.com/1305249/160990392-858854f1-0258-480e-892e-2c5305eb86d1.png)
 
+## Visual Changes
+
+Right now there isn't an easy way to edit this mapping outside of updating your tags and then doing another verify. but it's not something you should need to do very much once you've updated your catalog.
+
+### You will now see 'Additional Artists' on Album and Song edit pages.
+
+The first item in the array will be set as the primary artist
+
+![image](https://user-images.githubusercontent.com/1305249/161686828-21439ff4-5027-45c2-ba8f-b60bcac00409.png)
+
+## Album and Song pages will have links to each album artist
+
+![image](https://user-images.githubusercontent.com/1305249/161687090-9df568fd-caf2-4c9d-82a5-d5ac99f8013d.png)
+
+![image](https://user-images.githubusercontent.com/1305249/161687526-085e7fcc-145a-4cf0-9524-d133274176b1.png)
+
+## Same for all Album and Song rows
+
+![image](https://user-images.githubusercontent.com/1305249/161687284-6a303297-05c2-4f83-a2d7-33a27962f480.png)
+
+![image](https://user-images.githubusercontent.com/1305249/161687361-f3c04490-7184-45ec-becf-a00818e299cc.png)
+
+
 ## Notes regarding tag issues
 
-We have found that some arrays of tags are not being read / recorded / assigned blame correctly. If you are sure your tags are correct but can't see the extra artists on a verify; try putting them in a single item and split with `;`.
+We have found that some arrays of tags are not being read / recorded / assigned blame correctly.
+
+If you are sure your tags are correct but can't see the extra artists on a verify; try putting them in a single item and split with `;`.
 
 ![image](https://user-images.githubusercontent.com/1305249/161686529-3c0d04d2-8a9d-4fd8-b61d-cc9be5f2dad5.png)
 
