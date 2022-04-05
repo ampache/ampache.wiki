@@ -14,7 +14,16 @@ To do a full catalog verify, disable `catalog_verify_by_time` in your config fil
 
 ![image](https://user-images.githubusercontent.com/1305249/160990392-858854f1-0258-480e-892e-2c5305eb86d1.png)
 
-## Issues
+## Notes regarding tag issues
+
+We have found that some arrays of tags are not being read / recorded / assigned blame correctly. If you are sure your tags are correct but can't see the extra artists on a verify; try putting them in a single item and split with `;`.
+
+![image](https://user-images.githubusercontent.com/1305249/161686529-3c0d04d2-8a9d-4fd8-b61d-cc9be5f2dad5.png)
+
+This seems to be mostly affecting QuickTime (MP4) files but has been seen in some ASF (WMA) files as well.
+
+
+## Issues with old Artist names
 
 You might notice some of your old artists will still have the wrong name after updating.
 
