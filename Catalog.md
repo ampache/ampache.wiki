@@ -4,12 +4,12 @@
 
 Catalogs are the core of Ampache. They are a logical container for all of your music files and other records. There are two main types of catalogs currently in Ampache, Remote and Local. [Remote catalogs](XML-RPC) are only for use with XML-RPC and reference other Ampache servers. Local catalogs reference a base directory on the local file system of the server. To create your first Catalog login to Ampache as an administrator and go to the Admin Menu and click on _Add a Catalog_.
 
-Starting with 3.7.0, Ampache now support more Remote catalog type in addition to XML-RPC. You can use a SubSonic server, a Dropbox folder or your SoundCloud account as a remote catalog for Ampache.
+Starting with 3.7.0, Ampache now supports more Remote catalog types in addition to XML-RPC. You can use a SubSonic server, a Dropbox folder or your SoundCloud account as a remote catalog for Ampache.
 
 ## Local Catalog Settings
 
-* **Path** - This is a directory located on the computer Ampache is running on this can be a NFS mount, Windows Network drive etc. This is the full path, not a relative one.
-* **File Pattern** - This defines the pattern that Ampache will use when attempting to read filenames for tag information, it also defines how ampache will sort/rename files in this collection.
+* **Path** - This is a directory located on the computer Ampache is running on. This can be a NFS mount, Windows Network drive etc. This is the full path, not a relative one.
+* **File Pattern** - This defines the pattern that Ampache will use when attempting to read filenames for tag information, it also defines how Ampache will sort/rename files in this collection.
 * **Path Pattern** - This defines the directory structure starting from the Path of the catalog up to the filenames, again used for tag information on read and sort/rename.
 * **Album Art** - This option defines which methods to use when collecting Album Art, some methods may require additional configuration
 * **Build Playlists from M3u's** - This options tells Ampache to look for .m3us in your catalog and attempts to parse and create playlists based on them.
