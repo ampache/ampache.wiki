@@ -10,7 +10,7 @@ MP3 or OGG streams only.
 
 The quality of channels has been an ongoing issue that makes them just simply not good enough for ongoing use.
 
-PHP is not very well suited for broadcasting. If you attempt to serve hundreds of listeners we would recommend to use a real [Icecast](http://icecast.org) server. See [Ampache on Icecast](Ampache-on-Icecast).
+PHP is not very well suited for broadcasting. If you attempt to serve hundreds of listeners we would recommend to use a real [Icecast](http://icecast.org) server. See [Ampache, Icecast & Liquidsoap](https://github.com/ampache/ampache/wiki/Ampache-Icecast-and-Liquidsoap).
 
 ## Ampache Configuration
 
