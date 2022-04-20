@@ -1,6 +1,6 @@
 # Ampache with Multi Artist support
 
-Ampache 5.3.0 will include support for connecting multiple artist objects to a single song or album.
+Ampache 5.3.0 includes support for connecting multiple artist objects to a single song or album.
 
 We rely on 3 tags right now. ([picard-docs](https://picard-docs.musicbrainz.org/downloads/MusicBrainz_Picard_Tag_Map.html))
 
