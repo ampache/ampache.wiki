@@ -15,7 +15,7 @@ A pre-built [docker](https://github.com/ampache/ampache-docker) repo is also ava
   * lighttpd
   * nginx
   * IIS
-* PHP = 7.4 (PHP 8 support is slated for 5.1.0)
+* PHP = 7.4|8.0|8.1 (PHP 8.1 support is **unstable**)
 
 * PHP modules:
   * PDO
