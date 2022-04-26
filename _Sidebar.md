@@ -23,7 +23,7 @@
   * [SePHTaN's server setup](Sephtan-Installation-Guide)
   * [Cloudron installation](Cloudron-Installation-Guide)
   * [Tutorial to install Ampache on Xampp](Tutorial-to-install-Ampache-on-Xampp)
-  * [Tutorial to install Ampache on Ubuntu 22.04](install-ampache-on-ubuntu2204)
+  * [Install Ampache on Ubuntu 22.04](install-ampache-on-ubuntu2204)
 * [Building your first catalog](Catalog)
 * [Upgrading Ampache](Upgrade)
 * [TV shows and movies](TV-Shows-and-Movies)
