@@ -11,12 +11,20 @@ Features
 * Modern HTML5 Web Player 
 * Support various authorization methods such as MySQL, LDAP, HTTP and PAM 
 * Compatibility with any Subsonic client 
+
 In this tutorial, we will learn how to setup Ampache music streaming server on Ubuntu 22.04. 
 
 Prerequisites
 
 * A server running Ubuntu 22.04. 
-* A root password/sudo access setup on your server. 
+* A root password/sudo access setup on your server.
+
+All of these commands were run as root user using the sudo command
+```shell
+sudo su -
+```
+
+this will change your user to root without having to continually add sudo the each command.
 
 ## Getting Started
 
