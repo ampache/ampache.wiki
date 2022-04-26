@@ -263,7 +263,7 @@ You should then see the following page:
 
 Provide your admin username, password and click on the Login button. You should see the Ampache dashboard in the following page:
 
-![image](https://user-images.githubusercontent.com/1305249/165257727-d23f1b83-8870-4088-a7a1-89c6d9b00cc8.png)
+![image](https://user-images.githubusercontent.com/1305249/165258379-a35f0970-a49c-4047-a464-9802dd5290f6.png)
 
 ## Conclusion
 
