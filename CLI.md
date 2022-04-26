@@ -1,5 +1,9 @@
 # CLI
 
+**DEPRECIATED**
+
+Use the Ampache 5 [CLI faq](https://github.com/ampache/ampache/wiki/cli-faq)
+
 ## Command line tools
 
 Ampache ships with several scripts designed to be run from the command line which can be used to automate common management tasks.  They are located in the bin/ directory of the distribution.  To run them, you should be able to do `php <path to script> [options...]` in your favourite terminal environment. There are other, unmaintained scripts in the bin directory that are not documented here and should be approached with caution.
