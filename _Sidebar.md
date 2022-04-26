@@ -36,7 +36,7 @@
   * [LDAP authentication](LDAP)
   * [Using an API (Ampache, UPnP, DAAP, WebDAV)](API)
   * [Subsonic](subsonic)
-  * [Command Line Tools](CLI)
+  * [Command Line Tools](cli-faq)
   * [Cron and Caching](cron)
 * [Transcoding](Transcoding)
 * [Localplay](Localplay)
