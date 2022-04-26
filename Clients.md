@@ -33,3 +33,7 @@ Ampache provides a [UPnP/DLNA](https://en.wikipedia.org/wiki/Universal_Plug_and_
 ## DAAP clients
 
 Ampache provides a [DAAP](https://en.wikipedia.org/wiki/Digital_Audio_Access_Protocol) backend. With this, your server can also be used with Itunes and other DAAP clients. See wikipedia for clients [DAAP clients page](https://en.wikipedia.org/wiki/Digital_Audio_Access_Protocol#DAAP_clients)
+
+## Web clients
+
+[Ample](https://github.com/mitchray/ample)
