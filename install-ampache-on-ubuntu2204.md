@@ -117,7 +117,7 @@ Once the MariaDB is secured, log in to MariaDB shell with the following command:
 mysql -u root -p
 ```
 
-worked? ztrl + z to exit and lets move on
+Did it work? ctrl + z to exit and lets move on
 
 ### Download Ampache
 
