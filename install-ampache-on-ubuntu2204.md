@@ -135,18 +135,24 @@ unzip ampache-5.3.1_all_php8.0.zip -d /var/www/ampache
 
 ## HERE CHOICES BE
 
-Do you want ampache accessible from the hostname? (https://ampache.mysite.com) or as a subfolder? (https://www.mysite.com/ampache)
+Do you want ampache accessible from the hostname? (https://ampache.mysite.com)
+
+or as a subfolder? (https://www.mysite.com/ampache)
 
 The ampache website is actually in it's own folder (/var/www/ampache/public) so you can point this folder using links depending on what you'd like to do.
 
 ### Ampache as a subfolder
 
-link to your website folder
+The default Apache website folder on Ubuntu is `/var/www/html`
+
+So to make your Ampache site sit as a subfolder; link it as a sub directory of that folder.
 ```shell
 ln -s /var/www/ampache/public /var/www/html/ampache
 ```
 
 ### Ampache as the primary website
+
+If you just want Ampache without anything else you can remove the default files and use that folder for Ampache.
 
 Remove the default website folder
 ```shell
