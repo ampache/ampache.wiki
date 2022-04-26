@@ -121,7 +121,7 @@ Did it work? ctrl + z to exit and lets move on
 
 ### Download Ampache
 
-Now we will download the latest Ampache release and extract it.
+Now we will download the latest Ampache [release](https://github.com/ampache/ampache/releases) and extract it.
 
 You can download the latest version (for php8.0) of the Ampache using the following command:
 ```shell
