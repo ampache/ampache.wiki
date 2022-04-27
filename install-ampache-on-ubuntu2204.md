@@ -58,8 +58,7 @@ Install the server packages
 
 This will install everything you need and proabbly some things you don't need.
 ```shell
-apt-get install apache2 libapache2-mod-php php php-cli mariadb-server php-mysql php-curl php-json php-gd php-xml unzip curl git zip ffmpeg -y
-apt install apache2 ffmpeg flac gosu inotify-tools lame libapache2-mod-php8.0 libavcodec-extra libev-libevent-dev libfaac-dev libmp3lame-dev libtheora-dev libvorbis-dev libvpx-dev mariadb-server php8.0 php8.0-curl php8.0-gd php8.0-intl php8.0-ldap php8.0-mysql php8.0-xml php8.0-zip vorbis-tools zip unzip
+apt install apache2 ffmpeg flac gosu inotify-tools lame libavcodec-extra libev-libevent-dev libfaac-dev libmp3lame-dev libtheora-dev libvorbis-dev libvpx-dev mariadb-server php8.0 php8.0-cli php8.0-curl php8.0-gd php8.0-intl php8.0-ldap php8.0-mysql php8.0-xml php8.0-zip vorbis-tools zip unzip
 ```
 
 Set default php to php 8.0 (if you want. if you haven't installed php before these will probably not be needed)
