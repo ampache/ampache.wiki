@@ -1,7 +1,5 @@
 # Tutorial to install Ampache on Xampp
 
-### IMPORTANT : PHP 8.1 IT IS NOT SUPPORTED, CHECK THE PHP VERSION OF XAMPP BEFORE INSTALLING
-
 1. Download xampp
 2. Install xampp
 3. Download ampache ( normal or squash version )
@@ -18,6 +16,8 @@ http://localhost/ampache/public/ ( normal version )
 http://localhost/ampache/  ( squash version )
 
 # Troubleshooting:
+
+PHP 8.1 support is **unstable**
 
 If a database username doesn't work, the database user is already present.
 Now you have two options:
