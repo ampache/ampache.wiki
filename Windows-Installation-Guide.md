@@ -116,7 +116,7 @@ From this point, Ampache is now completely installed, and ready to perform the s
 
 ### Initial Ampache Set-Up
 
-Now, fire up your favorite web browser and navigate to <http://localhost/install.php>.
+Now, fire up your favorite web browser and navigate to <http://localhost/public/install.php>.
 
 #### Choose Installation Language
 
