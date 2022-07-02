@@ -106,10 +106,6 @@ Run this command in the PowerShell window the same as before:
 
 * `composer install --prefer-source --no-interaction`
 
-The command may fail with a warning about missing required extensions. This alternate should work:
-
-* `composer install --prefer-source --no-interaction --ignore-platform-req=ext-intl --ignore-platform-req=ext-gettext`
-
 This will likely take some time, you may see some warnings about files not being up to date. These are safe to ignore.
 
 From this point, Ampache is now completely installed, and ready to perform the setup
