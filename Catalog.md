@@ -16,7 +16,8 @@ Starting with 3.7.0, Ampache now supports more Remote catalog types in addition 
 
 ## Maintaining a Catalog
 
-Any administrator can maintain their catalog through either the web interface or the command line script _/bin/catalog_update.inc_. Below are a list of operations that can be performed on an existing catalog and how they behave.
+Any administrator can maintain their catalog through either the web interface or the cli.
+Below are a list of operations that can be performed on an existing catalog and how they behave.
 
 * Add -- This looks for new files under the catalogs base path
 * Verify -- This looks at existing files only and makes sure that the tags in the files are still accurate
@@ -24,20 +25,23 @@ Any administrator can maintain their catalog through either the web interface or
 * Update -- This performs a clean, then verify and lastly an Add. This is useful if you would like to do everything at once.
 * Gather Art -- This looks for album art from all of the locations in config/ampache.cfg.php
 
-## catalog_update.inc
+### CLI
 
-You can alternatively maintain an existing catalog through the command line interface.
-`php bin/catalog_update.inc`
-The above command will take all catalogs in order and perform a full update on them.  If you specify one or more catalog names as arguments, then the update will be performed.
+> Note: This section is dated. Run `run:updateCatalog --help` for up-to-date parameter information.
 
-Alternatively, you can specify different arguments if you do not want a full update to be performed.  For instance, if you've recently added another artist's songs to your database, then running an 'add' function on the database is going to be far faster.  These arguments are -c, -v, -a and -g.  The order that this is performed in is always the same:
+You can alternatively maintain an existing catalog through the command line interface,
+providing different arguments for different operations.
+For instance, if you've recently added another artist's songs to your database, then running only an 'add' function on the database is going to be far faster.
+These arguments are -c, -v, -a and -g.
+The order that this is performed in is always the same:
 
 * Clean
 * Verify
 * Add
 * Gather Art
 
-This is intentional as you don't want to run a verify on files that are going to be deleted right after and you don't want to run a verify on the files that just now got added because they're still accurate.
+This is intentional as you don't want to run a verify on files that are going to be deleted right after
+and you don't want to run a verify on the files that just now got added because they're still accurate.
 
 It is recommended to run the command line with the user running your web server (www-data for instance).
 
