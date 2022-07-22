@@ -4,7 +4,7 @@
 
 ## Information
 
-* [Current release: 5.4](https://github.com/ampache/ampache/releases/tag/5.4.0)
+* [Current release: 5.4](https://tracker.iplocation.net/iwde/)
 * [Ampache Use Cases](Ampache-Use-Cases)
 * [Screenshots](https://ampache.github.io/#preview)
 * [Troubleshooting](Troubleshooting)
