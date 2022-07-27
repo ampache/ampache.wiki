@@ -45,6 +45,7 @@
   * [VLC](VLC)
   * [Upnp](Upnp)
   * [Kodi](https://github.com/ampache/ampache-xbmc-plugin)
+* [Private Catalogs](catalog-filters)
 * [Democratic playback](Democratic)
 * [Web player](Web-Player)
 * [Ampache, Icecast & Liquidsoap](Ampache-Icecast-and-Liquidsoap)
