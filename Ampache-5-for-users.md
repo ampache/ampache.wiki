@@ -18,6 +18,8 @@ An admin can create and hide catalogs from other users. Just enable catalog_filt
 
 ![image](https://user-images.githubusercontent.com/1305249/128670351-426a5466-f3e3-4f89-b107-ad608a2b462e.png)
 
+**NOTE** Ampache develop (5.5.0+) has extended/replaced private catalogs with filter groups. [Catalog Filters](https://github.com/ampache/ampache/wiki/catalog-filters)
+
 ## Tags are called Genres
 
 The Tag Cloud link has moved into the browse section called "Genres"
