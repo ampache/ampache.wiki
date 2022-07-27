@@ -111,12 +111,34 @@ Remove test database and access to it? [Y/n] Y
 Reload privilege tables now? [Y/n] Y
 ```
 
-Once the MariaDB is secured, log in to MariaDB shell with the following command:
-```shell
-mysql -u root -p
+**NOTE** It seems that setting the password above may not be enforced on Ubuntu...
+
+After running through this step you can enforce the localhost password by logging into MariaDB and setting your password manually
+```
+mysql -u root mysql
 ```
 
-Did it work? ctrl + z to exit and lets move on
+You should get to the MariaDB console
+
+![image](https://user-images.githubusercontent.com/1305249/181388497-94824be3-88e7-4e52-a598-189c15f02be9.png)
+
+Set your password for root and reload the privilege tables.
+
+![image](https://user-images.githubusercontent.com/1305249/181388769-67014c62-f979-4ce1-b872-29c492171f80.png)
+
+```
+ALTER USER 'root'@'localhost' IDENTIFIED BY 'YOURPASSWORD';
+flush privileges;
+```
+
+Use ctrl + c to exit the MariaDB shell and log in to MariaDB shell with your new password:
+```shell
+mysql -u root -pYOURPASSWORD
+```
+
+Did it work? ctrl + c to exit and lets move on
+
+![image](https://user-images.githubusercontent.com/1305249/181388861-f7e4bb49-32ea-4ce5-9339-7ef2efe99a39.png)
 
 ### Download Ampache
 
