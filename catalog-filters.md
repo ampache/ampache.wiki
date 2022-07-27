@@ -36,7 +36,7 @@ Lets say you have a server with 4 users; 'administrator', 'wifeuser', 'kiduser' 
 
 If you previously had private catalogs these will be migrated to new groups.
 
-Lets say you have a number of catalogs:
+In this example you have 4 catalogs:
 
 * shared music - 'Public Catalog'
 * wife music - 'wifeuser'
