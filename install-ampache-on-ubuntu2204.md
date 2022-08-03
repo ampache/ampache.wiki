@@ -140,6 +140,20 @@ Did it work? ctrl + c to exit and lets move on
 
 ![image](https://user-images.githubusercontent.com/1305249/181388861-f7e4bb49-32ea-4ce5-9339-7ef2efe99a39.png)
 
+Another thing is make sure your database server is running on a port instead of the socket
+```
+nano /etc/mysql/my.cnf
+```
+
+make sure you're running on the port **not** the socketand then restart the server
+```shell
+systemctl restart mysql
+```
+
+![image](https://user-images.githubusercontent.com/1305249/182529190-92b8adcf-29d3-47d8-88a5-79cca90b06ac.png)
+
+
+
 ### Download Ampache
 
 Now we will download the latest Ampache [release](https://github.com/ampache/ampache/releases) and extract it.
