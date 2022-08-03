@@ -127,7 +127,7 @@ Set your password for root and reload the privilege tables.
 ![image](https://user-images.githubusercontent.com/1305249/181388769-67014c62-f979-4ce1-b872-29c492171f80.png)
 
 ```
-ALTER USER 'root'@'localhost' IDENTIFIED BY 'YOURPASSWORD';
+GRANT ALL ON *.* TO 'root'@'localhost' IDENTIFIED BY 'YOURPASSWORD' WITH GRANT OPTION;
 flush privileges;
 ```
 
