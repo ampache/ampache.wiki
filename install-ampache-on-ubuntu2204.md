@@ -146,12 +146,12 @@ Now we will download the latest Ampache [release](https://github.com/ampache/amp
 
 You can download the latest version (for php8.0) of the Ampache using the following command:
 ```shell
-wget https://github.com/ampache/ampache/releases/download/5.3.1/ampache-5.3.1_all_php8.0.zip
+wget https://github.com/ampache/ampache/releases/download/5.4.1/ampache-5.4.1_all_php8.0.zip
 ```
 
 Once the download is completed, unzip the downloaded file to the Apache web root directory:
 ```shell
-unzip ampache-5.3.1_all_php8.0.zip -d /var/www/ampache
+unzip ampache-5.4.1_all_php8.0.zip -d /var/www/ampache
 ```
 
 ## HERE CHOICES BE
