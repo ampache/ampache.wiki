@@ -32,9 +32,9 @@ Simply assign the group to the user and save
 
 ## I used to have private catalogs what do I do
 
-Lets say you have a server with 4 users; 'administrator', 'wifeuser', 'kiduser' and 'generic'
-
 If you previously had private catalogs these will be migrated to new groups.
+
+Lets say you have a server with 4 users; 'administrator', 'wifeuser', 'kiduser' and 'generic'
 
 In this example you have 4 catalogs:
 
