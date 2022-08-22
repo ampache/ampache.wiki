@@ -4,7 +4,7 @@ Want to organize catalogs so your kids can't hear your music or your wife can sa
 
 Previously Ampache5 allowed private catalogs which were tied to a single user OR public to everyone.
 
-In develop (which will be Ampache 5.5.0+) you can assign catalogs into filter groups and then assign users to these new groups.
+In Ampache 5.5.0+ you can assign catalogs into filter groups and then assign users to these new groups.
 
 ## Enable catalog_filter in your config
 
