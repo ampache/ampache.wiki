@@ -1,5 +1,7 @@
 # Channels
 
+Channels have been removed from develop. Check out the [alternatives](https://github.com/ampache/ampache/wiki/Ampache-Icecast-and-Liquidsoap) but you might also just like to use Random/Democratic play.
+
 Channels are running server-side and never stop if *random* or *loop* parameters are enabled. Based on existing Ampache playlists and Icecast compatible, it's a good way to play the same non-stop music to several third party applications / clients, without any additional server software requirement.
 
 ## Limitations
