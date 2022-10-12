@@ -48,7 +48,7 @@ Originally released in 2001, Ampache has maintained a somewhat small but fiercel
 
 ## Features
 
-* Modern HTML5 [Web Player](WebPlayer) (embedded or popup)
+* Modern HTML5 [Web Player](https://github.com/ampache/ampache/wiki/Web-Player) (embedded or popup)
 * [Subsonic Backend](API#subsonic-api) - Compatibility with any Subsonic client
 * [DAAP Backend](API#daap-api)
 * [UPnP Backend](API#upnp-api)
