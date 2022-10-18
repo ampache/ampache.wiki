@@ -1,6 +1,6 @@
 # Ampache6 is a major change
 
-The develop branch will become Ampache6. There are now major differences between Ampache 5 and 6 that you should consider.
+The develop branch will become Ampache6. There are now major differences between Ampache 5 and 6 that you should consider. (**NOTE** this is work in progress)
 
 ## The album table is now per-album instead of per-disk
 
