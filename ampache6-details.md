@@ -10,7 +10,7 @@ Database update 6.0.0 build 5 contains a major structural change to the table.
 
 The update itself can take a long time to process but is required to provide this change.
 
-On my personal server it takes about **5 seconds** per album to process. At a guess most catalogs may have about 500 album disks to update per 100k songs. (obviously mileage may vary but you can expect this update to take at least half an hour right now for those 500 items.)
+On my personal server it takes about **3 albums** per second to process. At a guess most catalogs may have about 500 album disks to update per 100k songs. (obviously mileage may vary but you can expect this update to take about 3 minutes for those 500 items.)
 
 You can find out how many you have by running this sql command:
 
