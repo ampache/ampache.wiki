@@ -1,0 +1,1 @@
+https://github.com/ampache/ampache/wiki/ampache6-details
