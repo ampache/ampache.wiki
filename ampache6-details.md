@@ -34,7 +34,7 @@ php bin/cli admin:updateDatabase -e
 
 ## Channels are gone
 
-Channels have been removed. This feature just isn't comparable to using other streaming servers like icecast.
+Channels have been removed. This feature just isn't comparable to using other streaming servers like [Icecast](https://github.com/ampache/ampache/wiki/Ampache-Icecast-and-Liquidsoap).
 
 While updating from git there may be some left over files that are not deleted due to the structural change.
 
