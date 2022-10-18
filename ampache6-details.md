@@ -18,6 +18,9 @@ You can find out how many you have by running this sql command:
 SELECT COUNT(`id`) AS `album_count` FROM `album` WHERE `id` IN (SELECT MIN(`id`) AS `id` FROM `album` WHERE `id` in (SELECT `album` from `song`) GROUP BY `album`.`prefix`, `album`.`name`, `album`.`album_artist`, `album`.`release_type`, `album`.`release_status`, `album`.`mbid`, `album`.`year`, `album`.`original_year`, `album`.`mbid_group` HAVING COUNT(`id`) > 1);
 ```
 
+This query will tell you how many albums there are to be compacted but does not include the number of disks.
+(e.g. one of these albums may have 50 disks)
+
 Please try to avoid any issues with this update by using the php cli updater.
 
 Check for updates with this command
