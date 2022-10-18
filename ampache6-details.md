@@ -53,5 +53,3 @@ It should run but it's good to manually check.
 ```shell
 composer install
 ```
-
-Composer 1 and 2 are both supported now so it should not matter which version you use.
