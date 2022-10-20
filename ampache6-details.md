@@ -44,7 +44,8 @@ While updating from git there may be some left over files that are not deleted d
 You can manually delete these folders and files (these should mostly not exist but this should be all of them)
 
 ```shell
-rm -rf ./public/channel
+rm -rf ./public/channel/
+rm -rf ./src/Module/Application/Channel/
 rm ./docs/examples/channel_restart.service
 rm ./docs/examples/channel_restart.timer
 rm ./docs/examples/channel_run.service
@@ -54,7 +55,6 @@ rm ./public/templates/show_channel_row.inc.php
 rm ./public/templates/show_channels.inc.php
 rm ./public/templates/show_edit_channel_row.inc.php
 rm ./src/Module/Application/Browse/ChannelAction.php
-rm ./src/Module/Application/Channel/
 ```
 
 ## Don't forget to re-run composer
