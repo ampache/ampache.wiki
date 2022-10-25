@@ -82,7 +82,7 @@ An AlbumDisk is essentially a sub-type of a parent Album object. It's has it's o
 
 To make this less confusing as an API developer we are going to stop providing disks to the API as albums.
 
-There will be backward compatibility for people who used it before but moving forward the disks are only going to be available in the WebUI
+There will be backward compatibility in API3, API4 and API5 for people who used it before but moving forward the disks are only going to be available in the WebUI
 
 So now as an API developer you can expect and album to always be an album
 
