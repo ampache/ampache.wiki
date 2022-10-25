@@ -43,7 +43,7 @@ For those who have album_group disabled the function in the web interface should
 
 ![image](https://user-images.githubusercontent.com/1305249/197695508-b0d25ce8-ef8e-40fd-8ec3-c35610f1f63b.png)
 
-Access to this mode is set by the preference `album_group`.
+Access to this mode is set by disabling the preference `album_group`.
 
 Set it for a single user
 
