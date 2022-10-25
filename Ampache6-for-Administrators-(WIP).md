@@ -61,7 +61,7 @@ Tick `Apply to All` to overwrite all user preferences
 
 ![image](https://user-images.githubusercontent.com/1305249/197697373-47af0132-64f4-4251-826b-c94c6801c8b1.png)
 
-An AlbumDisk is essentially a sub-type of a parent Album object with some of it's own data with some of the data being retrieved from the master object. You can not edit an individual AlbumDisk; the data is edited from the Album object.
+An AlbumDisk is essentially a sub-type of a parent Album object. It's has it's own data with additional data retrieved from the master object. You can not edit an individual AlbumDisk; the data is edited from the Album object.
 
 * AlbumDisk data read from the Album object
   * name
