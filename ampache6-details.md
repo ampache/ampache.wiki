@@ -51,13 +51,15 @@ Set it for a single user
 preferences.php?tab=interface
 ````
 
-Set the default in system preferences. (Tick `Apply to All` to overwrite all user preferences)
+Set the default in system preferences
 
 ```
 preferences.php?action=admin&tab=interface
 ```
 
-![image](https://user-images.githubusercontent.com/1305249/197695119-17db1da9-9e8d-479b-85a8-5ed79a48e7a3.png)
+Tick `Apply to All` to overwrite all user preferences
+
+![image](https://user-images.githubusercontent.com/1305249/197697373-47af0132-64f4-4251-826b-c94c6801c8b1.png)
 
 An AlbumDisk is essentially a sub-type the Album object with some of it's own data with some of the data being retrieved from the master object. You can not edit an individual AlbumDisk; the data is edited from the Album object.
 
