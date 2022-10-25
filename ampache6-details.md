@@ -1,6 +1,8 @@
 # Ampache6 is a major change
 
-The develop branch will become Ampache6. There are now major differences between Ampache 5 and 6 that you should consider. (**NOTE** this is work in progress)
+The develop branch will become Ampache6. There are now major differences between Ampache 5 and 6 that you should consider.
+
+(**NOTE** this is work in progress)
 
 ## The album table is now per-album instead of per-disk
 
@@ -34,6 +36,63 @@ Execute the update using the -e parameter
 ```shell
 php bin/cli admin:updateDatabase -e
 ```
+
+## AlbumDisk objects now store per-disk information
+
+For those who have album_group disabled the function in the web interface should be exactly the same as before.
+
+![image](https://user-images.githubusercontent.com/1305249/197695508-b0d25ce8-ef8e-40fd-8ec3-c35610f1f63b.png)
+
+Access to this mode is set by the preference `album_group`.
+
+Set it for a single user
+
+```
+preferences.php?tab=interface
+````
+
+Set the default in system preferences. (Tick `Apply to All` to overwrite all user preferences)
+
+```
+preferences.php?action=admin&tab=interface
+```
+
+![image](https://user-images.githubusercontent.com/1305249/197695119-17db1da9-9e8d-479b-85a8-5ed79a48e7a3.png)
+
+An AlbumDisk is essentially a sub-type the Album object with some of it's own data with some of the data being retrieved from the master object. You can not edit an individual AlbumDisk; the data is edited from the Album object.
+
+* AlbumDisk data read from the Album object
+  * name
+  * prefix
+  * mbid
+  * year
+  * disk_count
+  * mbid_group
+  * release_type
+  * album_artist
+  * original_year
+  * barcode
+  * catalog_number	
+  * release_status
+  * addition_time
+
+## AlbumDisk objects will not be available in API6
+
+To make this less confusing as an API developer we are going to stop providing disks to the API as albums.
+
+There will be backward compatibility for people who used it before but moving forward the disks are only going to be available in the WebUI
+
+So now as an API developer you can expect and album to always be an album
+
+## New Config options
+
+Now that albums and album_disks have been split they are no longer the same object type
+
+If you want to allow downloads for single disks add `album_disk` to your config file.
+
+![image](https://user-images.githubusercontent.com/1305249/197692163-a4e077fe-8a3f-41d0-bb54-54ea8a25d299.png)
+
+If you allow album downloads you should add this even if you keep `album_group` enabled.
 
 ## Channels are gone
 
