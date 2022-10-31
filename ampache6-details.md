@@ -1,6 +1,6 @@
 # Ampache6 is a major change
 
-The develop branch will become Ampache6. There are now major differences between Ampache 5 and 6 that you should consider.
+The develop branch will become Ampache6. There are now major differences in the develop branch that you should consider because once you update there isn't a way to go back without a database backup.
 
 (**NOTE** this is work in progress)
 
@@ -8,7 +8,7 @@ The develop branch will become Ampache6. There are now major differences between
 
 This change will be transparent to the user in most cases but it is a major structural change to the backend.
 
-Database update 6.0.0 build 5 contains a major structural change to the table.
+Database update 6.0.0 build 5 (600005) contains a major structural change to the table.
 
 The update itself can take a long time to process but is required to provide this change.
 
@@ -57,7 +57,7 @@ Set the default in system preferences
 preferences.php?action=admin&tab=interface
 ```
 
-Tick `Apply to All` to overwrite all user preferences
+In the system preferences page you can tick `Apply to All` to overwrite all user preferences
 
 ![image](https://user-images.githubusercontent.com/1305249/197697373-47af0132-64f4-4251-826b-c94c6801c8b1.png)
 
@@ -80,11 +80,12 @@ An AlbumDisk is essentially a sub-type of a parent Album object. It's has it's o
 
 ## AlbumDisk objects will not be available in API6
 
-To make this less confusing as an API developer we are going to stop providing disks to the API as albums. (Unless we add separate methods for disks)
+To make this less confusing as an API developer we are going to stop providing disks to the API as albums.
+(Unless we add separate methods for disks)
 
 There **may** be backward compatibility in API3, API4 and API5 for people who used it before but we want to make sure that when you ask for an album you get one. So for the most past; album disks are only going to be available in the WebUI.
 
-As an API developer you can expect and album to always be an album.
+That means as an API developer you can expect an album to always be an album.
 
 ## New Config options
 
@@ -94,7 +95,7 @@ If you want to allow downloads for single disks add `album_disk` to your config 
 
 ![image](https://user-images.githubusercontent.com/1305249/197692163-a4e077fe-8a3f-41d0-bb54-54ea8a25d299.png)
 
-If you allow album downloads you should add this even if you keep `album_group` enabled.
+If you allow album downloads you should add this even if you keep `album_group` enabled otherwise you won't be able to download individual disks on a multi-disk album.
 
 ## Channels are gone
 
@@ -126,4 +127,10 @@ It should run but it's good to manually check.
 
 ```shell
 composer install
+```
+
+When coming from Ampache5.x.x you should do a composer update to get some of the new packages updated
+
+```shell
+composer update
 ```
