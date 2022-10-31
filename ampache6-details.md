@@ -97,6 +97,14 @@ If you want to allow downloads for single disks add `album_disk` to your config 
 
 If you allow album downloads you should add this even if you keep `album_group` enabled otherwise you won't be able to download individual disks on a multi-disk album.
 
+## API6 is (probably) going to differ slightly from API5
+
+I want API6 to basically be API5+ but work has really only just started.
+
+The response structure shouldn't really change but as a warning there may be some things that change like method parameters or mandatory data.
+
+This will all be [documented](https://ampache.org/api/) beforehand and API5 will remain fully supported the same as API3 and API4.
+
 ## Channels are gone
 
 Channels have been removed. This feature just isn't comparable to using other streaming servers like [Icecast](https://github.com/ampache/ampache/wiki/Ampache-Icecast-and-Liquidsoap).
