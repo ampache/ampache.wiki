@@ -41,7 +41,7 @@ php bin/cli admin:updateDatabase -e
 
 For those who have album_group disabled the function in the web interface should be exactly the same as before.
 
-![image](https://user-images.githubusercontent.com/1305249/197695508-b0d25ce8-ef8e-40fd-8ec3-c35610f1f63b.png)
+![image](https://user-images.githubusercontent.com/1305249/198910278-7188c937-bbdb-447f-b213-42b64f6589b3.png)
 
 Access to this mode is set by disabling the preference `album_group`.
 
@@ -82,9 +82,9 @@ An AlbumDisk is essentially a sub-type of a parent Album object. It's has it's o
 
 To make this less confusing as an API developer we are going to stop providing disks to the API as albums. (Unless we add separate methods for disks)
 
-There will be backward compatibility in API3, API4 and API5 for people who used it before but moving forward the disks are only going to be available in the WebUI
+There **may** be backward compatibility in API3, API4 and API5 for people who used it before but we want to make sure that when you ask for an album you get one. So for the most past; album disks are only going to be available in the WebUI.
 
-So now as an API developer you can expect and album to always be an album
+As an API developer you can expect and album to always be an album.
 
 ## New Config options
 
