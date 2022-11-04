@@ -14,7 +14,7 @@ This allows streams without the risk of the session expiring by using a static t
 
 Once a user has been given a session token all Democratic, Song, Podcast Episode and Video Streams will use this session token.
 
-e.g. `https://music.com.au/play/index.php?ssid=supercoolstreamingtoken&type=song&oid=1511&uid=1&player=api&name=The%20Smashing%20Pumpkins%20-%20Wound.flac`)
+e.g. `https://music.com.au/play/index.php?ssid=supercoolstreamingtoken&type=song&oid=1511&uid=1&player=api&name=The%20Smashing%20Pumpkins%20-%20Wound.flac`
 
 This token does not allow a user to do anything except stream music but (for now) it requires an Admin to create the token for the user.
 
