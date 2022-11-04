@@ -4,6 +4,26 @@ The develop branch will become Ampache6. There are now major differences in the 
 
 (**NOTE** this is work in progress)
 
+## Allow permalink user streams
+
+As an admin you can add a stream token to your users from the edit user pages.
+
+![image](https://user-images.githubusercontent.com/1305249/199862299-a514f7fb-dd63-491d-87b5-802ec26e132a.png)
+
+This allows streams without the risk of the session expiring by using a static token.
+
+Once a user has been given a session token all Democratic, Song, Podcast Episode and Video Streams will use this session token.
+
+e.g. `https://music.com.au/play/index.php?ssid=supercoolstreamingtoken&type=song&oid=1511&uid=1&player=api&name=The%20Smashing%20Pumpkins%20-%20Wound.flac`)
+
+This token does not allow a user to do anything except stream music but (for now) it requires an Admin to create the token for the user.
+
+## You can delete user tokens
+
+You previously had to edit the database to remove the API Key from a user; now there's an option for removal
+
+![image](https://user-images.githubusercontent.com/1305249/199866770-d47b5979-7f54-465b-989e-c3cfefd4f9e3.png)
+
 ## The album table is now per-album instead of per-disk
 
 This change will be transparent to the user in most cases but it is a major structural change to the backend.
