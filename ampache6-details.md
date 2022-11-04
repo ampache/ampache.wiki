@@ -16,7 +16,7 @@ Once a user has been given a session token all Democratic, Song, Podcast Episode
 
 e.g. `https://music.com.au/play/index.php?ssid=supercoolstreamingtoken&type=song&oid=1511&uid=1&player=api&name=The%20Smashing%20Pumpkins%20-%20Wound.flac`
 
-This token does not allow a user to do anything except stream music but (for now) it requires an Admin to create the token for the user.
+This token does not allow a user to do anything except stream music and it requires an Admin to create the token for the user.
 
 ## You can delete user tokens
 
