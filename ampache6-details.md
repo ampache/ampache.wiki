@@ -4,6 +4,22 @@ The develop branch will become Ampache6. There are now major differences in the 
 
 (**NOTE** this is work in progress)
 
+## Album disk version/subtitles added to the grouping
+
+For albums that have been duplicated in your library there is now an additional column for version.
+
+![image](https://user-images.githubusercontent.com/1305249/200208505-760bf49f-d3b8-4eb2-bbe4-d4d4bdf5319b.png)
+
+If you use picard for tagging you can add the version tag for grouping to your client using a tagging script
+
+![image](https://user-images.githubusercontent.com/1305249/200208401-a82530ae-539e-41bf-bfec-127c78cfbf4e.png)
+
+This will add the tag using the picard `_releasecomment` and create the Version tag.
+
+```shell
+$set(Version,%_releasecomment%)
+```
+
 ## Allow permalink user streams
 
 As an admin you can add a stream token to your users from the edit user pages.
