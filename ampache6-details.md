@@ -163,6 +163,13 @@ rm ./public/templates/show_edit_channel_row.inc.php
 rm ./src/Module/Application/Browse/ChannelAction.php
 ```
 
+## the Newest page has been split into objects
+
+The page used to be one large list of objects but it's not really how most of the other pages work. so it's been split up into separate pages.
+
+![image](https://user-images.githubusercontent.com/1305249/202120329-d4ebf7f2-0a57-449c-9e36-6ea7ae694af7.png)
+
+
 ## Don't forget to re-run composer
 
 You will need to make sure you've run composer install again.
