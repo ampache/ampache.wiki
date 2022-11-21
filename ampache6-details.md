@@ -165,6 +165,10 @@ rm ./src/Module/Application/Browse/ChannelAction.php
 
 ## Information pages have been split into object types
 
+The information group was an odd one compared to other pages by listing lots of things on a single page
+
+![image](https://user-images.githubusercontent.com/1305249/202939385-dcbda2d6-0fd1-4962-a8e0-b9eb3e2a70f7.png)
+
 Instead of showing long lists of multiple object types we've split these pages into types like browse pages.
 
 Recent
