@@ -163,12 +163,19 @@ rm ./public/templates/show_edit_channel_row.inc.php
 rm ./src/Module/Application/Browse/ChannelAction.php
 ```
 
-## the Newest page has been split into objects
+## Information pages have been split into object types
 
-The page used to be one large list of objects but it's not really how most of the other pages work. so it's been split up into separate pages.
+Instead of showing long lists of multiple object types we've split these pages into types like browse pages.
 
-![image](https://user-images.githubusercontent.com/1305249/202120329-d4ebf7f2-0a57-449c-9e36-6ea7ae694af7.png)
+Recent
 
+![image](https://user-images.githubusercontent.com/1305249/202938981-3e29268c-d2f7-43ef-b48b-93caf9813a26.png)
+
+Newest
+
+![image](https://user-images.githubusercontent.com/1305249/202939002-98827ead-833c-414a-baa4-a27a42af9686.png)
+
+This matches how other pages in the site work as it's not really expected to have different object types on the same page in other areas
 
 ## Don't forget to re-run composer
 
