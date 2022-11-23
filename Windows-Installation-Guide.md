@@ -38,7 +38,7 @@ There are a few different software options for installing Apache, MySQL, and PHP
 
 #### Download WAMP
 
-1. Navigate to [https://bitnami.com/stack/wamp/installer](https://tracker.iplocation.net/iwda/)
+1. Navigate to https://bitnami.com/stack/wamp/installer
 2. Scroll down and click the orange/yellow button, **Download for Windows 64-bit**
 3. It will prompt to sign-in, just click on **No thanks, just take me to the download** at the bottom
 4. Save anywhere on your computer
