@@ -60,7 +60,7 @@ Composer is required to setup some dependencies for Ampache. When run, it automa
 
 #### Download Composer
 
-Navigate to the [Download Page](https://tracker.iplocation.net/iwdb) and click the link for **Composer-Setup.exe**.
+Navigate to https://getcomposer.org/download/ and click the link for **Composer-Setup.exe**.
 
 #### Install Composer
 
@@ -82,7 +82,7 @@ Git is a popular version control system. Software downloaded from Git is stored 
 
 #### Installing Git
 
-1. Navigate to Git's [download page for Windows](https://tracker.iplocation.net/iwdc/) where it will download automatically, then run the installer
+1. Navigate to Git's Windows Download page https://git-scm.com/download/win where it will download automatically, then run the installer
 2. Click **Next** through all the screens as defaults should work fine.
 3. Click **Finish** at the end.
 
