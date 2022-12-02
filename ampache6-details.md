@@ -163,6 +163,14 @@ rm ./public/templates/show_edit_channel_row.inc.php
 rm ./src/Module/Application/Browse/ChannelAction.php
 ```
 
+## Admin users can now browse ALL user uploads
+
+It was odd but you could only ever browse your own uploads. Now there is an option to browse uploads for all users.
+
+This was added to the 'User Tools' section on the sidebar admin tab.
+
+![image](https://user-images.githubusercontent.com/1305249/205232144-ee337956-e5ef-42c0-8145-6f97a8f50a90.png)
+
 ## Information pages have been split into object types
 
 The information group was an odd one compared to other pages by listing lots of things on a single page
