@@ -53,6 +53,6 @@ Make sure you have selected a catalog in System preferences (`preferences.php?ac
 
 ### Uploads don't move to the right place
 
-I've seen some bugs regarding the movement of files when you enable `Rename Uploaded Files`.
+I've seen some bugs regarding the movement of files when you enable `Rename uploaded file according to catalog pattern`.
 
 Ampache develop fixes these but have not made it to a stable release yet.
