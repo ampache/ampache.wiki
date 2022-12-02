@@ -65,7 +65,7 @@ In the user preferences tab
 
 As an Admin you can browse uploads for all users using `Browse Uploads` in the admin tab
 
-![image](https://user-images.githubusercontent.com/1305249/205219309-ea09b2ed-42b5-464f-bb36-5904d46aac11.png)
+![image](https://user-images.githubusercontent.com/1305249/205219681-1819349b-0380-4560-b733-41af65fc30b5.png)
 
 ### Uploads don't move to the right place
 
