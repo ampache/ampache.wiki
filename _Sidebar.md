@@ -89,3 +89,7 @@
 * [Ampache Plugins](plugins)
 * [Translating Ampache](https://github.com/ampache/ampache/blob/master/locale/base/TRANSLATIONS.md)
 * [Enhancement Requests](Enhancement-Requests)
+
+## Help
+
+* [Upload Catalogs](upload-catalogs)
