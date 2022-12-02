@@ -63,12 +63,13 @@ In the user preferences tab
 
 ![image](https://user-images.githubusercontent.com/1305249/205211002-fcf5f461-c710-45a9-9faa-7b7146d8d199.png)
 
-As an Admin you can browse uploads for all users using `Browse Uploads` in the admin tab
+As an Admin you can browse uploads for all users using `Browse Uploads` in the admin tab (Ampache Develop only)
 
 ![image](https://user-images.githubusercontent.com/1305249/205219681-1819349b-0380-4560-b733-41af65fc30b5.png)
 
 ### Uploads don't move to the right place
 
-I've seen some bugs regarding the movement of files when you enable `Rename uploaded file according to catalog pattern`.
+I've seen some bugs regarding the movement of files when you enable
+ `Rename uploaded file according to catalog pattern`.
 
 Ampache develop fixes these but have not made it to a stable release yet.
