@@ -53,9 +53,7 @@ Make sure you have selected a catalog in System preferences (`preferences.php?ac
 
 ### Where are my files
 
-It should be noted that there isn't a way as an admin to easily browse uploads. The browse pages will only show uploads for your user.
-
-You can browse uploads (`stats.php?action=upload`) in 2 places.
+As a User you can browse uploads (`stats.php?action=upload`) in 2 places.
 
 On the main sidebar.
 
@@ -64,6 +62,10 @@ On the main sidebar.
 In the user preferences tab
 
 ![image](https://user-images.githubusercontent.com/1305249/205211002-fcf5f461-c710-45a9-9faa-7b7146d8d199.png)
+
+As an Admin you can browse uploads for all users using `Browse Uploads` in the admin tab
+
+![image](https://user-images.githubusercontent.com/1305249/205219309-ea09b2ed-42b5-464f-bb36-5904d46aac11.png)
 
 ### Uploads don't move to the right place
 
