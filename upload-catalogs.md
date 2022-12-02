@@ -18,24 +18,24 @@ To configure these settings, navigate to the `System` settings page `preferences
 
 Lets explain the settings:
 
-* Allow user uploads
+* **Allow user uploads**
   * Enable or disable uploads
-* Allow users to edit uploaded songs
+* **Allow users to edit uploaded songs**
   * Allow a user to edit their own uploads (Even if they don't have the user permissions)
-* Allow users to remove uploaded songs
+* **Allow users to remove uploaded songs**
   * Same as Edit this will allow delete permissions for user uploads
-* Consider the user sender as the track's artist
+* **Consider the user sender as the track's artist**
   * Ignore the tags or manual selection and set the user as the artist
-* Create a subdirectory per user
+* **Create a subdirectory per user**
   * When you upload a song it will be saved in a directory named after the user who uploaded it
 
 ![image](https://user-images.githubusercontent.com/1305249/205209152-9bdbb9fe-2e52-43e9-bfcc-cd3ed78d6bd1.png)
 
-* Destination catalog
+* **Destination catalog**
   * Which catalog is used for uploads? Must be a music folder
-* Post-upload script (current directory = upload target directory)
+* **Post-upload script (current directory = upload target directory)**
   * Run a script from the server after each upload. (Probably shouldn't set this but it's available if you trust everyone)
-* Rename uploaded file according to catalog pattern
+* **Rename uploaded file according to catalog pattern**
   * This will use the song sorter to read file tags and name itself according to the file tags.
   * If Ampache can't replace all the variables it will be stored in the root directory (or user directory if configured)
 
