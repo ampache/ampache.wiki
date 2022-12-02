@@ -59,7 +59,7 @@ You can browse uploads (`stats.php?action=upload`) in 2 places.
 
 On the main sidebar.
 
-![image](https://user-images.githubusercontent.com/1305249/205211038-c7cac2e5-a46f-4ac5-a8cb-751b50430c51.png)
+![image](https://user-images.githubusercontent.com/1305249/205215335-c7d067a0-9612-4767-a289-e9cfe4d251cd.png)
 
 In the user preferences tab
 
