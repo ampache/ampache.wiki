@@ -51,6 +51,20 @@ This tells us that you haven't selected the catalog where the uploaded files wil
 
 Make sure you have selected a catalog in System preferences (`preferences.php?action=admin&tab=system`)
 
+### Where are my files
+
+It should be noted that there isn't a way as an admin to easily browse uploads. The browse pages will only show uploads for your user.
+
+You can browse uploads (`stats.php?action=upload`) in 2 places.
+
+On the main sidebar.
+
+![image](https://user-images.githubusercontent.com/1305249/205211038-c7cac2e5-a46f-4ac5-a8cb-751b50430c51.png)
+
+In the user preferences tab
+
+![image](https://user-images.githubusercontent.com/1305249/205211002-fcf5f461-c710-45a9-9faa-7b7146d8d199.png)
+
 ### Uploads don't move to the right place
 
 I've seen some bugs regarding the movement of files when you enable `Rename uploaded file according to catalog pattern`.
