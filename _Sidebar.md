@@ -93,3 +93,4 @@
 ## Help
 
 * [Upload Catalogs](upload-catalogs)
+* [Understanding Preferences](preferences-explained)
