@@ -141,6 +141,26 @@ The response structure shouldn't really change but as a warning there may be som
 
 This will all be [documented](https://ampache.org/api/) beforehand and API5 will remain fully supported the same as API3 and API4.
 
+## New webplayer options
+
+The Ampache (jPlayer) webplayer has had a few new options added
+
+### Remove played tracks from the playlist
+
+With this option you can remove a number of songs before the currently playing track
+
+![image](https://user-images.githubusercontent.com/1305249/205819857-c077d35f-dc8a-4f89-9798-7cb4b5c95c9d.png)
+
+This will happen when a song is played so you can pause and move objects around the playlist without them being lost
+
+### Loop Playlist
+
+In the webplayer you can now loop back to the start of your current playlist after it's finished
+
+![image](https://user-images.githubusercontent.com/1305249/205819512-23f80a87-4ef8-4230-8ceb-d2fb8436294d.png)
+
+When you enable this setting the playlist will **not** remove played files
+
 ## Channels are gone
 
 Channels have been removed. This feature just isn't comparable to using other streaming servers like [Icecast](https://github.com/ampache/ampache/wiki/Ampache-Icecast-and-Liquidsoap).
