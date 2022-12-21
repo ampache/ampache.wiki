@@ -31,6 +31,7 @@
 ## Configuration
 
 * [Basic configuration](Basic)
+  * [Explaining Server Config](server-config-options)
   * [Access Control Lists](ACL)
   * [Ampache remote catalogs](API-RPC)
   * [LDAP authentication](LDAP)
