@@ -6,19 +6,21 @@ The develop branch will become Ampache6. There are now major differences in the 
 
 ## Album disk version/subtitles added to the grouping
 
-For albums that have been duplicated in your library there is now an additional column for version.
+For albums that have been duplicated in your library there is now an additional column for version called Release Comment.
 
-![image](https://user-images.githubusercontent.com/1305249/200208505-760bf49f-d3b8-4eb2-bbe4-d4d4bdf5319b.png)
+![image](https://user-images.githubusercontent.com/1305249/208829993-1d64dfcb-1016-4e67-852f-d3c1d4952742.png)
 
 If you use picard for tagging you can add the version tag for grouping to your client using a tagging script
 
-![image](https://user-images.githubusercontent.com/1305249/200209090-56b9cafe-64a4-46c2-8458-c33753c40c5a.png)
+![image](https://user-images.githubusercontent.com/1305249/208824780-8c9deb8f-9b23-4367-8b5e-059b0d9199bd.png)
+
+```shell
+$set(discsubtitle,%_releasecomment%)
+```
 
 This will add the tag using the picard `_releasecomment` and create the Version tag.
 
-```shell
-$set(Version,%_releasecomment%)
-```
+![image](https://user-images.githubusercontent.com/1305249/208825074-afbabec2-383c-455e-8a6c-b8cc4d12f8fb.png)
 
 ## Allow permalink user streams
 
