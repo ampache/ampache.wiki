@@ -14,7 +14,7 @@ Simply change your playback type to `Stream`
 
 ![image](https://user-images.githubusercontent.com/1305249/212818609-1e07f4d7-43e8-49c6-b528-439a06e7c1f5.png)
 
-And then next time you play an item (sometimes you need to reload) the `Play` and `Random Play` buttons will now generate a playlist file
+And then next time you play an item (some items don't update automatically so you might need to reload the page) the `Play` and `Random Play` buttons will now generate a playlist file
 
 ![image](https://user-images.githubusercontent.com/1305249/212818526-975fa25a-7486-47e3-ba0c-97432d047926.png)
 
