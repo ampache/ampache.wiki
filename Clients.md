@@ -6,7 +6,7 @@ Thanks to its API, Ampache has also been integrated and can be used with many cl
 
 ## Playlist only clients
 
-Ampache can generate a URL to stream everything you can play on the site to be used anywhre that supports http streams.
+Ampache can generate a URL to stream everything you can play on the site to be used anywhere that supports HTTP streams.
 
 These URL's can be guessed and generated if you know what you're doing but an easy way is to use the playlist generation in Ampache itself.
 
@@ -18,7 +18,15 @@ And then next time you play an item (some items don't update automatically so yo
 
 ![image](https://user-images.githubusercontent.com/1305249/212818526-975fa25a-7486-47e3-ba0c-97432d047926.png)
 
-This file can be used in any media player or used  to copy the url to import into different players directly.
+This file can be used in any media player or used  to copy the URL to import into different players directly.
+
+If you can use the playlist simply import it into your player. If you're using Ampache6+ you can use a [Streaming Token](https://github.com/ampache/ampache/wiki/ampache6-details#allow-permalink-user-streams) to make these link permanent.
+
+```
+https://music.com.au/play/index.php?ssid=streamingtoken&type=song&oid=123&uid=1&action=stream&name=Dad%20Rocks-%20-%20Weapons.mp3
+https://music.com.au/play/index.php?ssid=streamingtoken&uid=1&random=1&random_type=search&random_id=123
+https://music.com.au/play/ssid/streamingtoken/uid/1/random/1/random_type/search/random_id/123
+```
 
 |                                       Client Name                                       |      Operating Systems       |                  Description                   |
 | :-------------------------------------------------------------------------------------: | :--------------------------: | :--------------------------------------------: |
