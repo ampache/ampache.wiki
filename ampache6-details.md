@@ -4,6 +4,26 @@ The develop branch will become Ampache6. There are now major differences in the 
 
 (**NOTE** this is work in progress)
 
+## Searches and smartlists consider the owner of the list instead of the current User
+
+Previously, Ampache would run searches based on the user running the search. 'My Rating' was always you and 'Another User' allowed you to search for different user ratings.
+
+### What's changed
+
+When a user owns the playlist, it will always make searches using their user ID instead of yours.
+
+In the below example the playlist is owned by a user called tom. Tom has shared this playlist with me and When I load it up I can see his 4/5 star rated songs.
+
+So in Ampache6; this search:
+
+![image](https://user-images.githubusercontent.com/1305249/212792678-d719a763-dc6a-4bcd-b7f7-3bb3e43ee15b.png)
+
+Is the same as running this search:
+
+![image](https://user-images.githubusercontent.com/1305249/212792720-506b4330-7e5f-4a82-8149-6dddf0439ac7.png)
+
+If the playlist is owned by the System user, the results will function the same way as before and use your user for the results.
+
 ## Album disk version/subtitles added to the grouping
 
 For albums that have been duplicated in your library there is now an additional column for version called Release Comment.
