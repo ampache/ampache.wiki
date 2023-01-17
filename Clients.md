@@ -6,11 +6,26 @@ Thanks to its API, Ampache has also been integrated and can be used with many cl
 
 ## Playlist only clients
 
-|                                       Client Name                                       |      Operating Systems       |              Description              |
-| :-------------------------------------------------------------------------------------: | :--------------------------: | :-----------------------------------: |
-|                               [VLC](http://www.videolan.org/)                               |    Linux / Windows / MAC     | Free and open source cross-platform multimedia player |
-|                        [Foobar2000](http://www.foobar2000.org/)                         |           Windows            |    Advanced freeware audio player    |
-| [Windows Media Player](http://windows.microsoft.com/en-us/windows/windows-media-player) |           Windows            |      Media player from Microsoft      |
+Ampache can generate a URL to stream everything you can play on the site to be used anywhre that supports http streams.
+
+These URL's can be guessed and generated if you know what you're doing but an easy way is to use the playlist generation in Ampache itself.
+
+Simply change your playback type to `Stream`
+
+![image](https://user-images.githubusercontent.com/1305249/212818609-1e07f4d7-43e8-49c6-b528-439a06e7c1f5.png)
+
+And then next time you play an item (sometimes you need to reload) the `Play` and `Random Play` buttons will now generate a playlist file
+
+![image](https://user-images.githubusercontent.com/1305249/212818526-975fa25a-7486-47e3-ba0c-97432d047926.png)
+
+This file can be used in any media player or used  to copy the url to import into different players directly.
+
+|                                       Client Name                                       |      Operating Systems       |                  Description                   |
+| :-------------------------------------------------------------------------------------: | :--------------------------: | :--------------------------------------------: |
+|        [GoodVibes](https://goodvibes.readthedocs.io/en/stable/installation.html)        |        Linux / Flatpak       |      Free Software Streaming Radio Player      |
+|                             [VLC](http://www.videolan.org/)                             |    Linux / Windows / MAC     | Free Software cross-platform multimedia player |
+|                        [Foobar2000](http://www.foobar2000.org/)                         |           Windows            |         Advanced freeware audio player         |
+| [Windows Media Player](http://windows.microsoft.com/en-us/windows/windows-media-player) |           Windows            |          Media player from Microsoft           |
 
 And almost any media player able to play http streams.
 
