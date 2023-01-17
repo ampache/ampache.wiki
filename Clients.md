@@ -20,7 +20,9 @@ And then next time you play an item (some items don't update automatically so yo
 
 This file can be used in any media player or used  to copy the URL to import into different players directly.
 
-If you can use the playlist simply import it into your player. If you're using Ampache6+ you can use a [Streaming Token](https://github.com/ampache/ampache/wiki/ampache6-details#allow-permalink-user-streams) to make these link permanent.
+If you can use the playlist simply import it into your player.
+
+If you're using Develop (Ampache 6.0.0+) you can use a [Streaming Token](https://github.com/ampache/ampache/wiki/ampache6-details#allow-permalink-user-streams) to make these link permanent.
 
 ```
 https://music.com.au/play/index.php?ssid=streamingtoken&type=song&oid=123&uid=1&action=stream&name=Dad%20Rocks-%20-%20Weapons.mp3
