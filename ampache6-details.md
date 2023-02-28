@@ -60,7 +60,7 @@ This token does not allow a user to do anything except stream music and it requi
 
 You previously had to edit the database to remove the API Key from a user; now there's an option for removal
 
-![image](https://user-images.githubusercontent.com/1305249/199866770-d47b5979-7f54-465b-989e-c3cfefd4f9e3.png)
+![image](https://user-images.githubusercontent.com/1305249/221723720-87984aa2-92fd-4e11-9873-f326cfe937d4.png)
 
 ## The album table is now per-album instead of per-disk
 
