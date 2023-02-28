@@ -59,7 +59,7 @@
 ## Ampache API
 
 * [Information](API)
-* [Ampache API 5](https://ampache.org/api/)
+* [Ampache API 5](https://ampache.org/api/api-5/)
 * [Ampache API 4](https://ampache.org/api/api-4)
 * [Old Versions](https://ampache.org/api/versions/)
 * [API Examples](https://ampache.org/api/api-examples)
