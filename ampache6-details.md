@@ -183,6 +183,12 @@ In the webplayer you can now loop back to the start of your current playlist aft
 
 When you enable this setting the playlist will **not** remove played files
 
+## Upload catalogs suport music only
+
+Uploads are designed to allow only song uploads so this has been enforced and you can only select a music catalog as your destination.
+
+![image](https://user-images.githubusercontent.com/1305249/221724656-b7e826e9-1736-4714-be01-060054f9be40.png)
+
 ## Channels are gone
 
 Channels have been removed. This feature just isn't comparable to using other streaming servers like [Icecast](https://github.com/ampache/ampache/wiki/Ampache-Icecast-and-Liquidsoap).
