@@ -28,7 +28,7 @@ If the playlist is owned by the System user, the results will function the same 
 
 For albums that have been duplicated in your library there is now an additional column for version called Release Comment.
 
-![image](https://user-images.githubusercontent.com/1305249/208829993-1d64dfcb-1016-4e67-852f-d3c1d4952742.png)
+![image](https://user-images.githubusercontent.com/1305249/221723870-b4a7fc02-632e-44f0-a109-bc1c612b5ca0.png)
 
 If you use picard for tagging you can add the version tag for grouping to your client using a tagging script
 
