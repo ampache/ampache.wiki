@@ -4,6 +4,14 @@ The develop branch will become Ampache6. There are now major differences in the 
 
 (**NOTE** this is work in progress)
 
+## PHP 8.2 support
+
+When we change to Ampache6 php7.4 will be dropped form official support. To allow maintenance of so many versions we've had to split the php8.2 composer file out from the regular files.
+
+If you are using php8.2 and git you need to replace the `composer.json` file with the `composer_php8.2.json` file.
+
+Release zips already take care of this step for you so if you're using the zips just make sure you grab the correct zip for your PHP version.
+
 ## Searches and smartlists consider the owner of the list instead of the current User
 
 Previously, Ampache would run searches based on the user running the search. 'My Rating' was always you and 'Another User' allowed you to search for different user ratings.
@@ -42,6 +50,8 @@ This will add the tag using the picard `_releasecomment` and create the Version 
 
 ![image](https://user-images.githubusercontent.com/1305249/208825074-afbabec2-383c-455e-8a6c-b8cc4d12f8fb.png)
 
+Note that `_releasecomment` may be different between disks on the same album. (Live, Instrumental, etc) so this may split your albums up. Check the edit window to look up your tags for albums that get split. 
+
 ## Allow permalink user streams
 
 As an admin you can add a stream token to your users from the edit user pages.
@@ -61,6 +71,14 @@ This token does not allow a user to do anything except stream music and it requi
 You previously had to edit the database to remove the API Key from a user; now there's an option for removal
 
 ![image](https://user-images.githubusercontent.com/1305249/221723720-87984aa2-92fd-4e11-9873-f326cfe937d4.png)
+
+## New Upload links and settings
+
+The upload page on the home tab will only list uploads for your user.
+
+A new link in the admin page has been added to allow you to browse uploads for all users.
+
+![image](https://user-images.githubusercontent.com/1305249/228985025-b7512418-9483-4580-8268-5a6660c7f39f.png)
 
 ## The album table is now per-album instead of per-disk
 
@@ -155,13 +173,29 @@ If you want to allow downloads for single disks add `album_disk` to your config 
 
 If you allow album downloads you should add this even if you keep `album_group` enabled otherwise you won't be able to download individual disks on a multi-disk album.
 
-## API6 is (probably) going to differ slightly from API5
+## API6 is (mostly) API5+
 
-I want API6 to basically be API5+ but work has really only just started.
+I wanted API6 to basically be API5+ with minor changes where required.
 
-The response structure shouldn't really change but as a warning there may be some things that change like method parameters or mandatory data.
+This is all documented [here](https://ampache.org/api/) and API5 documents have been moved [here](https://ampache.org/api/api-5/). All API versions remain fully supported.
 
-This will all be [documented](https://ampache.org/api/) beforehand and API5 will remain fully supported the same as API3 and API4.
+* Changes of note are
+  * Renamed `user_update` to `user_edit` (user_update still works and will be depreciated in API7)
+  * Albums with no album_artist may now return 0 artist called 'Various'
+  * Api6 XML success and error response messages are put in a `message` element (like json)
+  * For data responses id is the only attribute and everything else is an element
+  * Name was not set as an attribute OR an element so now it's always an element
+  * Return original XML output (that may be malformed) when loadxml fails.
+  * Api6::get_indexes: This method is depreciated and will be removed in Ampache 7.0.0 (Use Api6::list instead)
+  * `preciserating` removed from all objects (use rating)
+  * Api6::album_songs remove `exact` as a parameter
+  * Api6::stream remove `podcast` as a valid `type` value
+
+## Subsonic 1.16.1 support
+
+Ampache has always had a semi correct Subsonic implementation. Now in Ampache6 the API has been updated to the last released version (1.16.1 released with Subsonic 6.1.6)
+
+Documentation is available from the [subsonic.org](http://www.subsonic.org/pages/api.jsp) and example files from an official server and Ampache server are kept [here](https://ampache.org/api/subsonic).
 
 ## New webplayer options
 
