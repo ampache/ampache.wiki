@@ -6,7 +6,9 @@ The develop branch will become Ampache6. There are now major differences in the 
 
 ## PHP 8.2 support
 
-When we change to Ampache6 php7.4 will be dropped form official support. To allow maintenance of so many versions we've had to split the php8.2 composer file out from the regular files.
+When we change to Ampache6 php7.4 will be dropped form official support.
+
+To allow maintenance of so many versions we've had to split the php8.2 composer file out from the regular files.
 
 If you are using php8.2 and git you need to replace the `composer.json` file with the `composer_php8.2.json` file.
 
@@ -50,7 +52,8 @@ This will add the tag using the picard `_releasecomment` and create the Version 
 
 ![image](https://user-images.githubusercontent.com/1305249/208825074-afbabec2-383c-455e-8a6c-b8cc4d12f8fb.png)
 
-Note that `_releasecomment` may be different between disks on the same album. (Live, Instrumental, etc) so this may split your albums up. Check the edit window to look up your tags for albums that get split. 
+**Note** that `_releasecomment` may be different between disks on the same album. (Live, Instrumental, etc) so this may split your albums up.
+Check the edit window to look up your tags for albums that get split. 
 
 ## Allow permalink user streams
 
@@ -81,6 +84,10 @@ A new link in the admin page has been added to allow you to browse uploads for a
 ![image](https://user-images.githubusercontent.com/1305249/228985025-b7512418-9483-4580-8268-5a6660c7f39f.png)
 
 ## The album table is now per-album instead of per-disk
+
+Ampache used to split up albums into disks and treat them as albums. The way this worked in the background made album's a very confusing object type as it could be multiple things at a time.
+
+Over time the code has gotten more complicated and would constantly break at minor changes. By splitting Albums and Disks into separate object this has made the code faster and easier to manage.
 
 This change will be transparent to the user in most cases but it is a major structural change to the backend.
 
@@ -157,9 +164,7 @@ An AlbumDisk is essentially a sub-type of a parent Album object. It's has it's o
 ## AlbumDisk objects will not be available in API6
 
 To make this less confusing as an API developer we are going to stop providing disks to the API as albums.
-(Unless we add separate methods for disks)
-
-There **may** be backward compatibility in API3, API4 and API5 for people who used it before but we want to make sure that when you ask for an album you get one. So for the most past; album disks are only going to be available in the WebUI.
+So Unless we add separate methods for disks album disks are only going to be available in the WebUI
 
 That means as an API developer you can expect an album to always be an album.
 
