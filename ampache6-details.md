@@ -83,7 +83,9 @@ A new link in the admin page has been added to allow you to browse uploads for a
 
 ![image](https://user-images.githubusercontent.com/1305249/228985025-b7512418-9483-4580-8268-5a6660c7f39f.png)
 
-You can now also set a minimum access level to upload pages using `upload_access_filter`. This will hide links and disallow access to upload pages when you do not meet that access level. (Ampache5 allowed for anyone User (25) and above)
+You can now also set a minimum access level to upload pages using `upload_access_filter`.
+
+This will hide links and disallow access to upload pages when you do not meet that access level. (Ampache5 allowed for anyone User (25) and above)
 
 ![image](https://user-images.githubusercontent.com/1305249/229011250-3762e2a8-8542-41f6-b511-a51ebbe72ad6.png)
 
