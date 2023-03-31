@@ -83,6 +83,10 @@ A new link in the admin page has been added to allow you to browse uploads for a
 
 ![image](https://user-images.githubusercontent.com/1305249/228985025-b7512418-9483-4580-8268-5a6660c7f39f.png)
 
+You can now also set a minimum access level to upload pages using `upload_access_filter`. This will hide links and disallow access to upload pages when you do not meet that access level. (Ampache5 allowed for anyone User (25) and above)
+
+![image](https://user-images.githubusercontent.com/1305249/229011250-3762e2a8-8542-41f6-b511-a51ebbe72ad6.png)
+
 ## The album table is now per-album instead of per-disk
 
 Ampache used to split up albums into disks and treat them as albums. The way this worked in the background made album's a very confusing object type as it could be multiple things at a time.
@@ -177,6 +181,10 @@ If you want to allow downloads for single disks add `album_disk` to your config 
 ![image](https://user-images.githubusercontent.com/1305249/197692163-a4e077fe-8a3f-41d0-bb54-54ea8a25d299.png)
 
 If you allow album downloads you should add this even if you keep `album_group` enabled otherwise you won't be able to download individual disks on a multi-disk album.
+
+If you're using the CLI to export playlists with web links you should add your site url as the `fallback_url` in your config.
+
+![image](https://user-images.githubusercontent.com/1305249/229010778-9cc34ca3-7755-42fb-8b08-353a26f6bf57.png)
 
 ## API6 is (mostly) API5+
 
