@@ -26,11 +26,11 @@ In the below example the playlist is owned by a user called tom. Tom has shared 
 
 So in Ampache6; this search:
 
-![image](https://user-images.githubusercontent.com/1305249/212792678-d719a763-dc6a-4bcd-b7f7-3bb3e43ee15b.png)
+![image](https://user-images.githubusercontent.com/1305249/228990674-56d83dfb-978f-48c9-84c2-7a4674350902.png)
 
 Is the same as running this search:
 
-![image](https://user-images.githubusercontent.com/1305249/212792720-506b4330-7e5f-4a82-8149-6dddf0439ac7.png)
+![image](https://user-images.githubusercontent.com/1305249/228990685-5be70fff-0282-4c5f-80b2-e622686f2c51.png)
 
 If the playlist is owned by the System user, the results will function the same way as before and use your user for the results.
 
