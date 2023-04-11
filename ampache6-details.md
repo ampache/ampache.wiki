@@ -34,7 +34,7 @@ Is the same as running this search:
 
 If the playlist is owned by the System user, the results will function the same way as before and use your user for the results.
 
-## Album disk version/subtitles added to the grouping
+## Album version/set subtitle/releasecomment added to the grouping
 
 For albums that have been duplicated in your library there is now an additional column for version called Release Comment.
 
