@@ -49,9 +49,15 @@ If you use picard for tagging you can add the version tag for grouping to your c
 $set(Set Subtitle,%_releasecomment%)
 ```
 
-This will add the tag using the picard `_releasecomment` and create the Version tag.
+This will add the tag using the picard `_releasecomment` and create the Set Subtitle tag.
 
-![image](https://user-images.githubusercontent.com/1305249/231024640-9bc8ef02-0d20-43c9-bb9f-03cedd2e0591.png)
+Now that you have this tag set you can hide or show the release comment using `Show Album subtitle on links (if available)`
+
+![image](https://user-images.githubusercontent.com/1305249/231027119-d50a0073-3039-4046-8ffe-311a853e54ca.png)
+
+This will allow you to identify Weezer albums without having to pull your hair out
+
+![image](https://user-images.githubusercontent.com/1305249/231028247-79d29f12-382f-4d81-9e92-151331724a1d.png)
 
 ## Allow permalink user streams
 
