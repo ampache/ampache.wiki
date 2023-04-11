@@ -42,10 +42,10 @@ For albums that have been duplicated in your library there is now an additional 
 
 If you use picard for tagging you can add the version tag for grouping to your client using a tagging script
 
-![image](https://user-images.githubusercontent.com/1305249/208824780-8c9deb8f-9b23-4367-8b5e-059b0d9199bd.png)
+![image](https://user-images.githubusercontent.com/1305249/231023344-4f50f98b-1b30-44de-8276-9f7acae67e7b.png)
 
 ```shell
-$set(discsubtitle,%_releasecomment%)
+$set(set subtitle,%_releasecomment%)
 ```
 
 This will add the tag using the picard `_releasecomment` and create the Version tag.
