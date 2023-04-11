@@ -40,7 +40,8 @@ For albums that have been duplicated in your library there is now an additional 
 
 ![image](https://user-images.githubusercontent.com/1305249/221723870-b4a7fc02-632e-44f0-a109-bc1c612b5ca0.png)
 
-If you use picard for tagging you can add the version tag for grouping to your client using a tagging script. (Note the capitalization)
+If you use picard for tagging you can add the version tag for grouping to your client using a tagging script.
+(Note the capitalization)
 
 ![image](https://user-images.githubusercontent.com/1305249/231023634-35c84b24-c150-4047-be3d-e1b8b185976a.png)
 
@@ -50,10 +51,7 @@ $set(Set Subtitle,%_releasecomment%)
 
 This will add the tag using the picard `_releasecomment` and create the Version tag.
 
-![image](https://user-images.githubusercontent.com/1305249/208825074-afbabec2-383c-455e-8a6c-b8cc4d12f8fb.png)
-
-**Note** that `_releasecomment` may be different between disks on the same album. (Live, Instrumental, etc) so this may split your albums up.
-Check the edit window to look up your tags for albums that get split. 
+![image](https://user-images.githubusercontent.com/1305249/231024640-9bc8ef02-0d20-43c9-bb9f-03cedd2e0591.png)
 
 ## Allow permalink user streams
 
