@@ -110,6 +110,8 @@ You should have an export of all your playlists exported to the playlists folder
 ls /usr/share/liquidsoap/playlists/
 ```
 
+_Note: Ampache 6 add the possibility to export juste one playlist. Think about it if you have a lot of playlists._
+
 ### Create a liq file for Liquidsoap
 
 Now that you're installed and have your playlists with a working Icecast you can start streaming!
