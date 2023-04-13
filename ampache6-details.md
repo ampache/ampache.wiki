@@ -8,9 +8,12 @@ The develop branch will become Ampache6. There are now major differences in the 
 
 When we change to Ampache6 php7.4 will be dropped form official support.
 
-To allow maintenance of so many versions we've had to split the php8.2 composer file out from the regular files.
+To allow maintenance of so many versions the composer.json has been split into 2 files.
 
-If you are using php8.2 and git you need to replace the `composer.json` file with the `composer_php8.2.json` file.
+* `composer.json` supports PHP 8.2 **only**
+* `composer_old.json` supports PHP 7.4, 8.0 and 8.1
+
+If you are not using php8.2 and you need to replace the `composer.json` file with the `composer_old.json` file.
 
 Release zips already take care of this step for you so if you're using the zips just make sure you grab the correct zip for your PHP version.
 
