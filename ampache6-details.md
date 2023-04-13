@@ -6,7 +6,7 @@ The develop branch will become Ampache6. There are now major differences in the 
 
 ## PHP 8.2 support
 
-When we change to Ampache6 php7.4 will be dropped form official support.
+When we change to Ampache6 php7.4 will be dropped from official support.
 
 To allow maintenance of so many versions the composer.json has been split into 2 files.
 
