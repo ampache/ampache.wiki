@@ -4,6 +4,21 @@ The develop branch will become Ampache6. There are now major differences in the 
 
 (**NOTE** this is work in progress)
 
+## Try it out early
+
+You can checkout the latest builds of Ampache6 using [docker](https://github.com/ampache/ampache-docker).
+
+Just check out the ampache/ampache:preview tag to get these builds.
+
+Check out the patch6 branch using git to try it out on your own server. (Don't replace your existing Ampache5 database if you want to go back!)
+
+[wiki - Installation](https://github.com/ampache/ampache/wiki/Installation)
+```
+git clone -b patch6 https://github.com/ampache/ampache.git ampache
+```
+
+When we get closer to release, preview release zips will be built to allow people to preview the incoming release.
+
 ## PHP 8.2 support
 
 When we change to Ampache6 php7.4 will be dropped from official support.
