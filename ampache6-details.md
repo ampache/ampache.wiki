@@ -28,9 +28,9 @@ To allow maintenance of so many versions the composer.json has been split into 2
 * `composer.json` supports PHP 8.2 **only**
 * `composer_old.json` supports PHP 7.4, 8.0 and 8.1
 
-If you are not using php8.2 and you need to replace the `composer.json` file with the `composer_old.json` file.
+If you are on git and not using php8.2 you need to replace the `composer.json` file with the `composer_old.json` file. Then you can run `composer update` to get the correct packages for you php version.
 
-Release zips already take care of this step for you so if you're using the zips just make sure you grab the correct zip for your PHP version.
+Release zips will take care of this step for you so if you're using the zips just make sure you grab the correct zip for your PHP version.
 
 ## Searches and smartlists consider the owner of the list instead of the current User
 
