@@ -32,6 +32,14 @@ If you are on git and not using php8.2 you need to replace the `composer.json` f
 
 Release zips will take care of this step for you so if you're using the zips just make sure you grab the correct zip for your PHP version.
 
+## Removed features
+
+As we move things forward some things just don't make the cut for continued support the following features have been removed.
+
+* Art from share page (looked TERRIBLE)
+* Soundcloud catalogs (The library was removed from github and looks like Soundcloud has removed access)
+* The Movie Database (TMDB) metadata plugin (major version upgrade and dependency hell)
+
 ## Searches and smartlists consider the owner of the list instead of the current User
 
 Previously, Ampache would run searches based on the user running the search. 'My Rating' was always you and 'Another User' allowed you to search for different user ratings.
