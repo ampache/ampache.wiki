@@ -314,7 +314,7 @@ $HTTP["host"] == "example.com" {
 }
 ```
 
-### Caddy
+### Caddy v1
 
 Working caddy configuration sample for Ampache. It was converted using the nginx config.
 
