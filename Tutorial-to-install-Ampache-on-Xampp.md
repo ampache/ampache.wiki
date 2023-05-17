@@ -17,8 +17,6 @@ http://localhost/ampache/  ( squash version )
 
 # Troubleshooting:
 
-PHP 8.2 support is **unstable**
-
 If a database username doesn't work, the database user is already present.
 Now you have two options:
 
