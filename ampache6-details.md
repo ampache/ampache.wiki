@@ -283,7 +283,9 @@ Enable `Use an alternative playback action for streaming if you have issues with
 
 ![image](https://github.com/ampache/ampache/assets/1305249/f1773d8b-c7b8-4827-95d3-0807a21d2447)
 
+## Podcast Episode data has been extended
 
+There are now bitrate, mode, rate and channel columns in the podcast_episode table. Do a catalog verify on your podcast catalogs so you can fill in all the missing data.
 
 ## Channels are gone
 
