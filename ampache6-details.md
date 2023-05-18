@@ -37,7 +37,7 @@ Release zips will take care of this step for you so if you're using the zips jus
 As we move things forward some things just don't make the cut for continued support the following features have been removed.
 
 * Art from share page (looked TERRIBLE)
-* Soundcloud catalogs (The library was removed from github and looks like Soundcloud has removed access)
+* Soundcloud catalogs (The library was removed from GitHub and looks like Soundcloud has removed access)
 * The Movie Database (TMDB) metadata plugin (major version upgrade and dependency hell)
 
 ## Searches and smartlists consider the owner of the list instead of the current User
@@ -60,24 +60,24 @@ Is the same as running this search:
 
 If the playlist is owned by the System user, the results will function the same way as before and use your user for the results.
 
-## Album version/set subtitle/releasecomment added to the grouping
+## Album version/releasecomment added to the grouping
 
 For albums that have been duplicated in your library there is now an additional column for version called Release Comment.
 
-This field looks for the tag `Version` or `Set Subtitle`.
+This field looks for the tag `Version`.
 
 ![image](https://user-images.githubusercontent.com/1305249/221723870-b4a7fc02-632e-44f0-a109-bc1c612b5ca0.png)
 
-If you use picard for tagging you can add the version tag for grouping to your client using a tagging script.
+If you use Picard for tagging you can add the version tag for grouping to your client using a tagging script.
 (Note the capitalization)
 
-![image](https://user-images.githubusercontent.com/1305249/231023634-35c84b24-c150-4047-be3d-e1b8b185976a.png)
+![image](https://github.com/ampache/ampache/assets/1305249/0f0164dc-df2e-406b-b09b-4e95e9947b7b)
 
 ```shell
-$set(Set Subtitle,%_releasecomment%)
+$set(Version,%_releasecomment%)
 ```
 
-This will add the tag using the picard `_releasecomment` and create the Set Subtitle tag.
+This will add the tag using the Picard `_releasecomment` and create the Version tag.
 
 Now that you have this tag set you can hide or show the release comment using `Show Album subtitle on links (if available)`
 
@@ -270,6 +270,18 @@ Uploads are designed to allow only song uploads so this has been enforced and yo
 
 ![image](https://user-images.githubusercontent.com/1305249/221724656-b7e826e9-1736-4714-be01-060054f9be40.png)
 
+## Alternative playback url
+
+Do you have issues with playback when transcoding? There is an alternative PlayAction in the streaming menu which redirects play URL's to the new version.
+
+Some configurations don't seem to like this new version as much as the original so it's an optional choice depending on how your server reacts to streams.
+
+Enable `Use an alternative playback action for streaming if you have issues with playing music` in your Streaming menu
+
+![image](https://github.com/ampache/ampache/assets/1305249/f1773d8b-c7b8-4827-95d3-0807a21d2447)
+
+
+
 ## Channels are gone
 
 Channels have been removed. This feature just isn't comparable to using other streaming servers like [Icecast](https://github.com/ampache/ampache/wiki/Ampache-Icecast-and-Liquidsoap).
@@ -306,15 +318,15 @@ The information group was an odd one compared to other pages by listing lots of 
 
 ![image](https://user-images.githubusercontent.com/1305249/202939385-dcbda2d6-0fd1-4962-a8e0-b9eb3e2a70f7.png)
 
-Instead of showing long lists of multiple object types we've split these pages into types like browse pages.
+Instead of showing long lists of multiple object types we've split these pages into browse pages by object type.
 
 Recent
 
-![image](https://user-images.githubusercontent.com/1305249/202938981-3e29268c-d2f7-43ef-b48b-93caf9813a26.png)
+![image](https://github.com/ampache/ampache/assets/1305249/19e349ec-70ed-42ae-a387-aeecb97316c0)
 
 Newest
 
-![image](https://user-images.githubusercontent.com/1305249/202939002-98827ead-833c-414a-baa4-a27a42af9686.png)
+![image](https://github.com/ampache/ampache/assets/1305249/5e19f1d4-8fc3-428d-a50d-9481918801ac)
 
 This matches how other pages in the site work as it's not really expected to have different object types on the same page in other areas
 
