@@ -19,6 +19,8 @@ git clone -b patch6 https://github.com/ampache/ampache.git ampache
 
 When we get closer to release, preview release zips will be built to allow people to preview the incoming release.
 
+**NOTE** For existing servers; please consider using the CLI update command (`php bin/cli admin:updateDatabase -e`) database update 600005 is a massive change to the structure of the database.
+
 ## PHP 8.2 support
 
 When we change to Ampache6 php7.4 will be dropped from official support.
@@ -36,6 +38,7 @@ Release zips will take care of this step for you so if you're using the zips jus
 
 As we move things forward some things just don't make the cut for continued support the following features have been removed.
 
+* Releases will drop "-release" from now on (e.g. 6.0.0, 6.0.1)
 * Art from share page (looked TERRIBLE)
 * Soundcloud catalogs (The library was removed from GitHub and looks like Soundcloud has removed access)
 * The Movie Database (TMDB) metadata plugin (major version upgrade and dependency hell)
