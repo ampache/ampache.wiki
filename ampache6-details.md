@@ -6,7 +6,7 @@ The develop branch will become Ampache6. There are now major differences in the 
 
 ## Try it out early
 
-You can checkout the latest builds of Ampache6 using [docker](https://github.com/ampache/ampache-docker).
+You can check out the latest builds of Ampache6 using [docker](https://github.com/ampache/ampache-docker).
 
 Just check out the ampache/ampache:preview tag to get these builds.
 
