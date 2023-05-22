@@ -112,17 +112,29 @@ You previously had to edit the database to remove the API Key from a user; now t
 
 ## New Upload links and settings
 
-The upload page on the home tab will only list uploads for your user.
+The uploads access and process has been worked on to make things a bit clearer
 
-A new link in the admin page has been added to allow you to browse uploads for all users.
-
-![image](https://user-images.githubusercontent.com/1305249/228985025-b7512418-9483-4580-8268-5a6660c7f39f.png)
+### Added a minimum user access level
 
 You can now also set a minimum access level to upload pages using `upload_access_filter`.
 
 This will hide links and disallow access to upload pages when you do not meet that access level. (Ampache5 allowed for anyone User (25) and above)
 
 ![image](https://user-images.githubusercontent.com/1305249/229011250-3762e2a8-8542-41f6-b511-a51ebbe72ad6.png)
+
+### Admin users can now browse ALL user uploads
+
+The upload page on the home tab will only list uploads for your user.
+
+A new link in the admin page has been added to allow you to browse uploads for all users. This was added to the 'User Tools' section on the sidebar admin tab.
+
+![image](https://user-images.githubusercontent.com/1305249/228985025-b7512418-9483-4580-8268-5a6660c7f39f.png)
+
+### Upload catalogs support music only
+
+Uploads are designed to allow only song uploads so this has been enforced and you can only select a music catalog as your destination.
+
+![image](https://user-images.githubusercontent.com/1305249/221724656-b7e826e9-1736-4714-be01-060054f9be40.png)
 
 ## The album table is now per-album instead of per-disk
 
@@ -204,10 +216,9 @@ An AlbumDisk is essentially a sub-type of a parent Album object. It's has it's o
 
 ## AlbumDisk objects will not be available in API6
 
-To make this less confusing as an API developer we are going to stop providing disks to the API as albums.
-So Unless we add separate methods for disks album disks are only going to be available in the WebUI
+Don't worry about these new objects if you're an API developer, this is going to be made available as part of the album methods.
 
-That means as an API developer you can expect an album to always be an album.
+An album is an album. Disks may come in as a separate object later but there is no merging or duplication in the album methods.
 
 ## New Config options
 
@@ -267,12 +278,6 @@ In the webplayer you can now loop back to the start of your current playlist aft
 
 When you enable this setting the playlist will **not** remove played files
 
-## Upload catalogs suport music only
-
-Uploads are designed to allow only song uploads so this has been enforced and you can only select a music catalog as your destination.
-
-![image](https://user-images.githubusercontent.com/1305249/221724656-b7e826e9-1736-4714-be01-060054f9be40.png)
-
 ## Alternative playback url
 
 Do you have issues with playback when transcoding? There is an alternative PlayAction in the streaming menu which redirects play URL's to the new version.
@@ -308,14 +313,6 @@ rm ./public/templates/show_channels.inc.php
 rm ./public/templates/show_edit_channel_row.inc.php
 rm ./src/Module/Application/Browse/ChannelAction.php
 ```
-
-## Admin users can now browse ALL user uploads
-
-It was odd but you could only ever browse your own uploads. Now there is an option to browse uploads for all users.
-
-This was added to the 'User Tools' section on the sidebar admin tab.
-
-![image](https://user-images.githubusercontent.com/1305249/205232144-ee337956-e5ef-42c0-8145-6f97a8f50a90.png)
 
 ## Information pages have been split into object types
 
