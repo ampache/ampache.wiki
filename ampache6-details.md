@@ -36,6 +36,54 @@ If you are on git and not using php8.2 you need to replace the `composer.json` f
 
 Release zips will take care of this step for you so if you're using the zips just make sure you grab the correct zip for your PHP version.
 
+## New CLI commands and parameters
+
+We've added a few new commands to the cli files.
+
+### Recreate htaccess files using the installer
+
+With the installer you can now recreate missing htaccess files for an Apache server
+
+Use the command `bin/installer htaccess` to recreate missing files
+
+### New option for run:updateCatalog
+
+The final table updates for run:updateCatalog can be really slow for some people. To aleviate this we've separated the update process into a new option. (-t|--garbage)
+
+e.g. `bin/cli run:updateCatalog music -cagt`
+
+This moves all the catalog map and update functions out of run:updateCatalog clean, add and verify commands
+
+### Add new options to export:playlist
+
+There are some new things you can do with the export command.
+
+* Added playlistid (export a single playlist instead of all of them) `bin/cli export:playlist /tmp playlists m3u 2554`
+* Added smartplaylists as an export type. e.g. `bin/cli export:playlist ~/playlists/ smartlists`
+* Add -w|--web to export:playlist (Get a play URL instead of the file name)
+
+Make sure you use the new `fallback_url` in the config if you're using the CLI to export URL's. The CLI can't detect the web address from the webserver.
+
+### New CLI command run:updateCatalogFolder
+
+A new command has been added to allow you to update an entire folder in the same way run:updateCatalogFile will update a single file path.
+
+### Minor CLI changes
+
+* Make admin:updateDatabase display more information about the version and required changes
+* Chunk the cleanup:sortSongs to give you more information
+
+## New config file options
+
+Minor changes to config default values so check out your options for these settings.
+
+* Reset the art_order defaults (replace lastfm with spotify)
+* Set a default `album_art_min_width` and `album_art_min_height` (30px)
+* Add `album_disk` to allow_zip_types
+* Add `fallback_url` for CLI actions which can't detect the URL from web requests
+* Updated `additional_genre_delimiters` to `"[/]{2}|[/\\|,;]"` (Split on "//", "/", "\", "|", "," and ";")
+* Updated `encode_args_opus` settings
+
 ## Removed features
 
 As we move things forward some things just don't make the cut for continued support the following features have been removed.
