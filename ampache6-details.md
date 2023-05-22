@@ -368,3 +368,7 @@ When coming from Ampache5.x.x you should do a composer update to get some of the
 ```shell
 composer update
 ```
+
+Also remember that if you're not using php8.2 you need to overwrite the `composer.json` with `composer_old.json`
+
+https://github.com/ampache/ampache/wiki/ampache6-details#php-82-support
