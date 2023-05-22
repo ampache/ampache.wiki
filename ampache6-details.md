@@ -237,7 +237,9 @@ An AlbumDisk is essentially a sub-type of a parent Album object. It's has it's o
 
 Don't worry about these new objects if you're an API developer, this is going to be made available as part of the album methods.
 
-An album is an album. Disks may come in as a separate object later but there is no merging or duplication in the album methods.
+Disks may come in as a separate object later but there is no merging or duplication in the album methods.
+
+An album is an album.
 
 ## New Config options
 
