@@ -40,10 +40,27 @@ Release zips will take care of this step for you so if you're using the zips jus
 
 As we move things forward some things just don't make the cut for continued support the following features have been removed.
 
-* Releases will drop "-release" from now on (e.g. 6.0.0, 6.0.1)
-* Art from share page (looked TERRIBLE)
-* Soundcloud catalogs (The library was removed from GitHub and looks like Soundcloud has removed access)
-* The Movie Database (TMDB) metadata plugin (major version upgrade and dependency hell)
+### Drop "-release" from the version numbers
+
+This might have worked if we had multiple build types or kept squashed development but from now on we'll use purely semantic versioning. (e.g. 6.0.0, 6.0.1)
+
+![image](https://github.com/ampache/ampache/assets/1305249/167c4f14-7a17-41b1-9b97-25d5cdd49d06)
+
+### Art from share page
+
+I looked at ways to make this cleaner but it just looked terrible. So it's been removed to keep as a simple player.
+
+![image](https://github.com/ampache/ampache/assets/1305249/ddf96e28-5c84-4de8-83e6-ec18f8e6260e)
+
+### Soundcloud catalogs
+
+The library was removed from GitHub and looks like Soundcloud has removed access to this feature. (This was also removed in Ampache 5.6.1)
+
+### The Movie Database (TMDB) metadata plugin
+
+Upgrading this plugin was such a low priority that it's been removed instead. Movies are not really what Ampache is for.
+
+I would recommend Jellyfin over Ampache for movie watchers.
 
 ## Searches and smartlists consider the owner of the list instead of the current User
 
