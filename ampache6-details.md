@@ -17,7 +17,9 @@ Check out the patch6 branch using git to try it out on your own server. (Don't r
 git clone -b patch6 https://github.com/ampache/ampache.git ampache
 ```
 
-When we get closer to release, preview release zips will be built to allow people to preview the incoming release.
+Preview releases for Ampache6 have now started!
+
+https://github.com/ampache/ampache/releases/tag/6.0.0-preview1
 
 **NOTE** For existing servers; please consider using the CLI update command (`php bin/cli admin:updateDatabase -e`) database update 600005 is a massive change to the structure of the database.
 
