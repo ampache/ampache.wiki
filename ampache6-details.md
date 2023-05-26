@@ -40,6 +40,16 @@ Release zips will take care of this step for you so if you're using the zips jus
 
 We've added a few new commands to the cli files.
 
+### Show errors when updating the database
+
+This is a really good reason to use the CLI to update your databases instead of the web UI.
+
+When running admin:updateDatabase we now display much more information about the version and required changes.
+
+The command will also display the specific query that failed and will help us all out when trying to work out update issues.
+
+![image](https://github.com/ampache/ampache/assets/1305249/a116d773-88bb-45ed-a4d2-cdbb7a8d04ef)
+
 ### Recreate htaccess files using the installer
 
 With the installer you can now recreate missing htaccess files for an Apache server
@@ -70,8 +80,8 @@ A new command has been added to allow you to update an entire folder in the same
 
 ### Minor CLI changes
 
-* Make admin:updateDatabase display more information about the version and required changes
 * Chunk the cleanup:sortSongs to give you more information
+* run:channel has been removed
 
 ## New config file options
 
