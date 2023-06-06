@@ -3,7 +3,11 @@
 Plugins are placed in modules/plugins; the name of the file must be "./Name/Name.plugin.php". e.g. Dummy/Dummy.plugin.php.
 The file must declare a corresponding class and the name of the class must be prefixed with Ampache, e.g. AmpacheDummy.
 
-Copying an existing plugin is the easiest way to write a new one. (**A template needs to be created**)
+Copying an existing plugin is the easiest way to write a new one.
+
+There is an empty example template available [here.](https://github.com/ampache/ampache/blob/patch6/docs/examples/AmpacheExample.php)
+
+This should let you expand and develop your own plugin quickly.
 
 ## Minimum Plugin Requirements
 
