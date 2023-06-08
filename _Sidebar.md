@@ -8,9 +8,8 @@
 * [Ampache Use Cases](Ampache-Use-Cases)
 * [Screenshots](https://ampache.github.io/#preview)
 * [Troubleshooting](Troubleshooting)
-  * [Ampache5 for Admins](Ampache-next-Changes)
-  * [Ampache5 for Users](Ampache-5-for-users)
-  * [Ampache5 cli](cli-faq)
+  * [Ampache6 for Admins](ampache6-details)
+  * [Ampache6 for Users](ampache6-for-users)
   * [Frequently Asked Questions](FAQ)
   * [Enabling Charts and Graphs](chart-faq)
 * [Template for submitting issues](Issues)
@@ -82,8 +81,6 @@
 
 ## Development
 
-* [Ampache6 for Admins](ampache6-details)
-* [Ampache6 for Users](ampache6-for-users)
 * [Coding standards](Coding-Standards)
 * [Code philosophy](Code-Philosophy)
 * [Contributing](https://github.com/ampache/ampache/blob/develop/CONTRIBUTING.md)
@@ -96,3 +93,9 @@
 
 * [Upload Catalogs](upload-catalogs)
 * [Understanding Preferences](preferences-explained)
+
+## Older information
+
+* [Ampache5 for Admins](Ampache-next-Changes)
+* [Ampache5 for Users](Ampache-5-for-users)
+* [Ampache5 cli](cli-faq)
