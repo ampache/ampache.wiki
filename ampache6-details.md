@@ -1,10 +1,8 @@
 # Ampache6 is a major change
 
-The develop branch will become Ampache6. There are now major differences in the develop branch that you should consider because once you update there isn't a way to go back without a database backup.
+The develop branch is now Ampache6. There are now major differences that you should consider because once you update there isn't a way to go back without a database backup.
 
-(**NOTE** this is work in progress)
-
-## Try it out early
+## Try it out
 
 You can check out the latest builds of Ampache6 using [docker](https://github.com/ampache/ampache-docker).
 
@@ -20,6 +18,8 @@ git clone -b patch6 https://github.com/ampache/ampache.git ampache
 Preview releases for Ampache6 have now started!
 
 https://github.com/ampache/ampache/releases/tag/6.0.0-preview1
+
+https://github.com/ampache/ampache/releases/tag/6.0.0-preview2
 
 **NOTE** For existing servers; please consider using the CLI update command (`php bin/cli admin:updateDatabase -e`) database update 600005 is a massive change to the structure of the database.
 
