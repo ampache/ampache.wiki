@@ -82,7 +82,8 @@
 
 ## Development
 
-* [Ampache6 details](ampache6-details)
+* [Ampache6 for Admins](ampache6-details)
+* [Ampache6 for Users](ampache6-for-users)
 * [Coding standards](Coding-Standards)
 * [Code philosophy](Code-Philosophy)
 * [Contributing](https://github.com/ampache/ampache/blob/develop/CONTRIBUTING.md)
