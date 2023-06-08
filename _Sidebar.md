@@ -7,7 +7,6 @@
 * [Current release](https://github.com/ampache/ampache/releases)
 * [Ampache Use Cases](Ampache-Use-Cases)
 * [Screenshots](https://ampache.github.io/#preview)
-* [Ampache6 details](ampache6-details)
 * [Troubleshooting](Troubleshooting)
   * [Ampache5 for Admins](Ampache-next-Changes)
   * [Ampache5 for Users](Ampache-5-for-users)
@@ -83,6 +82,7 @@
 
 ## Development
 
+* [Ampache6 details](ampache6-details)
 * [Coding standards](Coding-Standards)
 * [Code philosophy](Code-Philosophy)
 * [Contributing](https://github.com/ampache/ampache/blob/develop/CONTRIBUTING.md)
