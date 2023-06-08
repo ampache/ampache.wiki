@@ -7,10 +7,11 @@
 * [Current release](https://github.com/ampache/ampache/releases)
 * [Ampache Use Cases](Ampache-Use-Cases)
 * [Screenshots](https://ampache.github.io/#preview)
+* [Ampache6 details](ampache6-details)
 * [Troubleshooting](Troubleshooting)
-  * [Ampache 5 for Admins](Ampache-next-Changes)
-  * [Ampache 5 for Users](Ampache-5-for-users)
-  * [Ampache 5 cli](cli-faq)
+  * [Ampache5 for Admins](Ampache-next-Changes)
+  * [Ampache5 for Users](Ampache-5-for-users)
+  * [Ampache cli](cli-faq)
   * [Frequently Asked Questions](FAQ)
   * [Enabling Charts and Graphs](chart-faq)
 * [Template for submitting issues](Issues)
@@ -18,7 +19,7 @@
 ## Installation
 
 * [General installation](Installation)
-  * [Ampache 4 installation](Installation-v4)
+  * [Ampache4 installation](Installation-v4)
   * [Windows installation guide](Windows-Installation-Guide)
   * [SePHTaN's server setup](Sephtan-Installation-Guide)
   * [Cloudron installation](Cloudron-Installation-Guide)
@@ -59,8 +60,9 @@
 ## Ampache API
 
 * [Information](API)
-* [Ampache API 5](https://ampache.org/api/api-5/)
-* [Ampache API 4](https://ampache.org/api/api-4)
+* [Ampache API6](https://ampache.org/api/)
+* [Ampache API5](https://ampache.org/api/api-5/)
+* [Ampache API4](https://ampache.org/api/api-4)
 * [Old Versions](https://ampache.org/api/versions/)
 * [API Examples](https://ampache.org/api/api-examples)
 
@@ -81,7 +83,6 @@
 
 ## Development
 
-* [Ampache6 details](ampache6-details)
 * [Coding standards](Coding-Standards)
 * [Code philosophy](Code-Philosophy)
 * [Contributing](https://github.com/ampache/ampache/blob/develop/CONTRIBUTING.md)
