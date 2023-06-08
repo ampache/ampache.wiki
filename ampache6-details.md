@@ -1,8 +1,12 @@
 # Ampache6 for Admins
 
-The develop branch is now Ampache6. A stable release isn't far off now.
+This page will cover the backend and Admin specific changes to Ampache.
 
-There are major differences between Ampache 5 and 6 that you should consider before upgrading because once you update there isn't a way to go back without a database backup.
+For information about what you'll see and changed behavior's check out [Ampache6 for Users](https://github.com/ampache/ampache/wiki/ampache6-for-users)
+
+There are major differences between Ampache 5 and 6 that you should consider before upgrading.
+
+The backend changes are significant enough that once you update there isn't a way to go back without a database backup.
 
 ## Try it out
 
@@ -10,9 +14,11 @@ You can check out the latest builds of Ampache6 using [docker](https://github.co
 
 Just check out the ampache/ampache:preview tag to get these builds.
 
-Check out the patch6 branch using git to try it out on your own server. (Don't replace your existing Ampache5 database if you want to go back!)
+Check out the patch6 branch using git to try it out on your own server.
 
-[wiki - Installation](https://github.com/ampache/ampache/wiki/Installation)
+(Don't replace your existing Ampache5 database if you want to go back!)
+
+Check out the [wiki - Installation](https://github.com/ampache/ampache/wiki/Installation) page for more information
 ```
 git clone -b patch6 https://github.com/ampache/ampache.git ampache
 ```
@@ -23,17 +29,21 @@ https://github.com/ampache/ampache/releases/tag/6.0.0-preview1
 
 https://github.com/ampache/ampache/releases/tag/6.0.0-preview2
 
-**NOTE** For existing servers; please consider using the CLI update command (`php bin/cli admin:updateDatabase -e`)
+## You should use the cli when upgrading
+
+For existing servers; please consider using the CLI update command (`php bin/cli admin:updateDatabase -e`)
 
 Update 600005 is a massive change to the structure of the database and may take a while depending on your music catalog.
 
+I've put an [example](https://github.com/ampache/ampache/blob/develop/docs/examples/update_from_git.sh) script that I use to update my server in the docs folder. If you use git I really recommend setting it up.
+
 ## Dropped support of PHP 7.4
 
-Now that it's out of support officially, php7.4 has been dropped from official support by Ampache.
+Now that it's out of support, php7.4 has been dropped from official support by Ampache as well.
 
-The code is still php7.4 compatible and it will keep being built with 6 releases for the foreseeable future.
+The project code is still php7.4 compatible and it will keep being built with 6.x.x releases for the foreseeable future.
 
-Once I can't build a php7.4 zip easily those builds will be dropped from future releases.
+Once I can't build a php7.4 zip easily those builds will be dropped from future releases and the code will be updated to support PHP8.x+
 
 ## PHP 8.2 support
 
@@ -47,6 +57,49 @@ If you are on git and not using php8.2 you need to replace the `composer.json` f
 `cp -f ./composer_old.json ./composer.json`
 
 Release zips will take care of this step for you so if you're using the zips just make sure you grab the correct zip for your PHP version.
+
+![image](https://github.com/ampache/ampache/assets/1305249/a8e7f622-812e-44e8-b35f-0ed1ed790199)
+
+## The album table is now per-album instead of per-disk
+
+Ampache used to split up albums into disks and treat them as albums.
+
+The way this worked in the background made album's a very confusing object type as it could be multiple things at a time.
+
+Over time the code has gotten more complicated and would constantly break at minor changes.
+
+By splitting Albums and Disks into separate object this has made the code faster and easier to manage.
+
+This change will be transparent to the user in most cases but it is a major structural change to the backend.
+
+Database update 6.0.0 build 5 (600005) contains a major structural change to the table.
+
+The update itself can take a long time to process but is required to provide this change.
+
+On my personal server it takes about **3 albums** per second to process. At a guess most catalogs may have about 500 album disks to update per 100k songs. (obviously mileage may vary but you can expect this update to take about 3 minutes for those 500 items.)
+
+You can find out how many you have by running this sql command:
+
+```sql
+SELECT COUNT(`id`) AS `album_count` FROM `album` WHERE `id` IN (SELECT MIN(`id`) AS `id` FROM `album` WHERE `id` in (SELECT `album` from `song`) GROUP BY `album`.`prefix`, `album`.`name`, `album`.`album_artist`, `album`.`release_type`, `album`.`release_status`, `album`.`mbid`, `album`.`year`, `album`.`original_year`, `album`.`mbid_group` HAVING COUNT(`id`) > 1);
+```
+
+This query will tell you how many albums there are to be compacted but does not include the number of disks.
+(e.g. one of these albums may have 50 disks)
+
+Please try to avoid any issues with this update by using the php cli updater.
+
+Check for updates with this command
+
+```shell
+php bin/cli admin:updateDatabase
+```
+
+Execute the update using the -e parameter
+
+```shell
+php bin/cli admin:updateDatabase -e
+```
 
 ## New config file options
 
@@ -110,31 +163,11 @@ This command will print the current Ampache version string. (e.g. `6.0.0`) this 
 * Chunk the cleanup:sortSongs to give you more information
 * run:channel has been removed
 
-## Removed features
-
-As we move things forward some things just don't make the cut for continued support the following features have been removed.
-
-### Drop "-release" from the version numbers
+## Drop "-release" from the version numbers
 
 This might have worked if we had multiple build types or kept squashed development but from now on we'll use purely semantic versioning. (e.g. 6.0.0, 6.0.1)
 
 ![image](https://github.com/ampache/ampache/assets/1305249/167c4f14-7a17-41b1-9b97-25d5cdd49d06)
-
-### Art from share page
-
-I looked at ways to make this cleaner but it just looked terrible. So it's been removed to keep as a simple player.
-
-![image](https://github.com/ampache/ampache/assets/1305249/ddf96e28-5c84-4de8-83e6-ec18f8e6260e)
-
-### Soundcloud catalogs
-
-The library was removed from GitHub and looks like Soundcloud has removed access to this feature. (This was also removed in Ampache 5.6.1)
-
-### The Movie Database (TMDB) metadata plugin
-
-Upgrading this plugin was such a low priority that it's been removed instead. Movies are not really what Ampache is for.
-
-I would recommend Jellyfin over Ampache for movie watchers.
 
 ## Album version/releasecomment tags added to album grouping
 
@@ -200,43 +233,6 @@ A new link in the admin page has been added to allow you to browse uploads for a
 Uploads are designed to allow only song uploads so this has been enforced and you can only select a music catalog as your destination.
 
 ![image](https://user-images.githubusercontent.com/1305249/221724656-b7e826e9-1736-4714-be01-060054f9be40.png)
-
-## The album table is now per-album instead of per-disk
-
-Ampache used to split up albums into disks and treat them as albums. The way this worked in the background made album's a very confusing object type as it could be multiple things at a time.
-
-Over time the code has gotten more complicated and would constantly break at minor changes. By splitting Albums and Disks into separate object this has made the code faster and easier to manage.
-
-This change will be transparent to the user in most cases but it is a major structural change to the backend.
-
-Database update 6.0.0 build 5 (600005) contains a major structural change to the table.
-
-The update itself can take a long time to process but is required to provide this change.
-
-On my personal server it takes about **3 albums** per second to process. At a guess most catalogs may have about 500 album disks to update per 100k songs. (obviously mileage may vary but you can expect this update to take about 3 minutes for those 500 items.)
-
-You can find out how many you have by running this sql command:
-
-```sql
-SELECT COUNT(`id`) AS `album_count` FROM `album` WHERE `id` IN (SELECT MIN(`id`) AS `id` FROM `album` WHERE `id` in (SELECT `album` from `song`) GROUP BY `album`.`prefix`, `album`.`name`, `album`.`album_artist`, `album`.`release_type`, `album`.`release_status`, `album`.`mbid`, `album`.`year`, `album`.`original_year`, `album`.`mbid_group` HAVING COUNT(`id`) > 1);
-```
-
-This query will tell you how many albums there are to be compacted but does not include the number of disks.
-(e.g. one of these albums may have 50 disks)
-
-Please try to avoid any issues with this update by using the php cli updater.
-
-Check for updates with this command
-
-```shell
-php bin/cli admin:updateDatabase
-```
-
-Execute the update using the -e parameter
-
-```shell
-php bin/cli admin:updateDatabase -e
-```
 
 ## AlbumDisk objects now store per-disk information
 
