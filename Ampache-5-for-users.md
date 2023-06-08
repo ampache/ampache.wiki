@@ -96,10 +96,6 @@ Be warned that this will **delete the playlist contents** before refreshing!
 
 ![image](https://user-images.githubusercontent.com/1305249/128667401-3faabc21-142c-44b5-8731-b9e1372032e9.png)
 
-There is also an option to do this from the smart list page (If the playlist exists it will also delete the contents first)
-
-![image](https://user-images.githubusercontent.com/1305249/129135263-aa9ad8e1-8919-4694-9813-2e9d3bcd5234.png)
-
 ## Label information has been expanded
 
 Show more detail about labels and allow you to select from the categories available from musicbrainz
