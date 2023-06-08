@@ -62,10 +62,6 @@ When you have a stream token **all** Democratic, Song, Podcast Episode and Video
 
 This token does not allow a user to do anything except stream music so don't worry about it being used to access your account.
 
-## New Upload links and settings
-
-The uploads access and process has been worked on to make things a bit clearer
-
 ## Subsonic 1.16.1 support
 
 Ampache has always had a semi correct Subsonic implementation. Now in Ampache6 the API has been updated to the last released version (1.16.1 released with Subsonic 6.1.6)
