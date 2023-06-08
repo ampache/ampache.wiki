@@ -136,27 +136,7 @@ Upgrading this plugin was such a low priority that it's been removed instead. Mo
 
 I would recommend Jellyfin over Ampache for movie watchers.
 
-## Searches and smartlists consider the owner of the list instead of the current User
-
-Previously, Ampache would run searches based on the user running the search. 'My Rating' was always you and 'Another User' allowed you to search for different user ratings.
-
-### What's changed
-
-When a user owns the playlist, it will always make searches using their user ID instead of yours.
-
-In the below example the playlist is owned by a user called tom. Tom has shared this playlist with me and When I load it up I can see his 4/5 star rated songs.
-
-So in Ampache6; this search:
-
-![image](https://user-images.githubusercontent.com/1305249/228990674-56d83dfb-978f-48c9-84c2-7a4674350902.png)
-
-Is the same as running this search:
-
-![image](https://user-images.githubusercontent.com/1305249/228990685-5be70fff-0282-4c5f-80b2-e622686f2c51.png)
-
-If the playlist is owned by the System user, the results will function the same way as before and use your user for the results.
-
-## Album version/releasecomment added to the grouping
+## Album version/releasecomment tags added to album grouping
 
 For albums that have been duplicated in your library there is now an additional column for version called Release Comment.
 
@@ -174,14 +154,6 @@ $set(Version,%_releasecomment%)
 ```
 
 This will add the tag using the Picard `_releasecomment` and create the Version tag.
-
-Now that you have this tag set you can hide or show the release comment using `Show Album subtitle on links (if available)`
-
-![image](https://user-images.githubusercontent.com/1305249/231027119-d50a0073-3039-4046-8ffe-311a853e54ca.png)
-
-This will allow you to identify Weezer albums without having to pull your hair out
-
-![image](https://user-images.githubusercontent.com/1305249/231028247-79d29f12-382f-4d81-9e92-151331724a1d.png)
 
 ## Allow permalink user streams
 
@@ -353,26 +325,6 @@ Ampache has always had a semi correct Subsonic implementation. Now in Ampache6 t
 
 Documentation is available from the [subsonic.org](http://www.subsonic.org/pages/api.jsp) and example files from an official server and Ampache server are kept [here](https://ampache.org/api/subsonic).
 
-## New webplayer options
-
-The Ampache (jPlayer) webplayer has had a few new options added
-
-### Remove played tracks from the playlist
-
-With this option you can remove a number of songs before the currently playing track
-
-![image](https://user-images.githubusercontent.com/1305249/205819857-c077d35f-dc8a-4f89-9798-7cb4b5c95c9d.png)
-
-This will happen when a song is played so you can pause and move objects around the playlist without them being lost
-
-### Loop Playlist
-
-In the webplayer you can now loop back to the start of your current playlist after it's finished
-
-![image](https://user-images.githubusercontent.com/1305249/205819512-23f80a87-4ef8-4230-8ceb-d2fb8436294d.png)
-
-When you enable this setting the playlist will **not** remove played files
-
 ## Alternative playback url
 
 Do you have issues with playback when transcoding? There is an alternative PlayAction in the streaming menu which redirects play URL's to the new version.
@@ -408,24 +360,6 @@ rm ./public/templates/show_channels.inc.php
 rm ./public/templates/show_edit_channel_row.inc.php
 rm ./src/Module/Application/Browse/ChannelAction.php
 ```
-
-## Information pages have been split into object types
-
-The information group was an odd one compared to other pages by listing lots of things on a single page
-
-![image](https://user-images.githubusercontent.com/1305249/202939385-dcbda2d6-0fd1-4962-a8e0-b9eb3e2a70f7.png)
-
-Instead of showing long lists of multiple object types we've split these pages into browse pages by object type.
-
-Recent
-
-![image](https://github.com/ampache/ampache/assets/1305249/19e349ec-70ed-42ae-a387-aeecb97316c0)
-
-Newest
-
-![image](https://github.com/ampache/ampache/assets/1305249/5e19f1d4-8fc3-428d-a50d-9481918801ac)
-
-This matches how other pages in the site work as it's not really expected to have different object types on the same page in other areas
 
 ## Don't forget to re-run composer
 
