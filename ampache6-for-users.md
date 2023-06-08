@@ -1,12 +1,10 @@
 # Ampache6 for Users
 
-This page will cover the visual and User specific changes to Ampache.
+This page will cover some of the visual and feature changes you'll see in Ampache6
 
 For information about Admin and backend changes check out [Ampache6 for Admins](https://github.com/ampache/ampache/wiki/ampache6-details)
 
 As an Ampache user, it might not seem like a lot has changed.
-
-Here we'll go through some of the visual and feature changes you'll see in Ampache6
 
 So let's start with probably the biggest user facing change you'll see.
 
