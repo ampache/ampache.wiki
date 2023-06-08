@@ -1,6 +1,8 @@
-# Ampache6 is a major change
+# Ampache6
 
-The develop branch is now Ampache6. There are now major differences that you should consider because once you update there isn't a way to go back without a database backup.
+The develop branch is now Ampache6. A stable release isn't far off now.
+
+There are major differences between Ampache 5 and 6 that you should consider before upgrading because once you update there isn't a way to go back without a database backup.
 
 ## Try it out
 
@@ -21,11 +23,19 @@ https://github.com/ampache/ampache/releases/tag/6.0.0-preview1
 
 https://github.com/ampache/ampache/releases/tag/6.0.0-preview2
 
-**NOTE** For existing servers; please consider using the CLI update command (`php bin/cli admin:updateDatabase -e`) database update 600005 is a massive change to the structure of the database.
+**NOTE** For existing servers; please consider using the CLI update command (`php bin/cli admin:updateDatabase -e`)
+
+Update 600005 is a massive change to the structure of the database and may take a while depending on your music catalog.
+
+## Dropped support of PHP 7.4
+
+Now that it's out of support officially, php7.4 has been dropped from official support by Ampache.
+
+The code is still php7.4 compatible and it will keep being built with 6 releases for the foreseeable future.
+
+Once I can't build a php7.4 zip easily those builds will be dropped from future releases.
 
 ## PHP 8.2 support
-
-When we change to Ampache6 php7.4 will be dropped from official support.
 
 To allow maintenance of so many versions the composer.json has been split into 2 files.
 
@@ -34,7 +44,20 @@ To allow maintenance of so many versions the composer.json has been split into 2
 
 If you are on git and not using php8.2 you need to replace the `composer.json` file with the `composer_old.json` file. Then you can run `composer update` to get the correct packages for you php version.
 
+`cp -f ./composer_old.json ./composer.json`
+
 Release zips will take care of this step for you so if you're using the zips just make sure you grab the correct zip for your PHP version.
+
+## New config file options
+
+Minor changes to config default values so check out your options for these settings.
+
+* Reset the art_order defaults (replace lastfm with spotify)
+* Set a default `album_art_min_width` and `album_art_min_height` (30px)
+* Add `album_disk` to allow_zip_types
+* Add `fallback_url` for CLI actions which can't detect the URL from web requests
+* Updated `additional_genre_delimiters` to `"[/]{2}|[/\\|,;]"` (Split on "//", "/", "\", "|", "," and ";")
+* Updated `encode_args_opus` settings
 
 ## New CLI commands and parameters
 
@@ -78,21 +101,14 @@ Make sure you use the new `fallback_url` in the config if you're using the CLI t
 
 A new command has been added to allow you to update an entire folder in the same way run:updateCatalogFile will update a single file path.
 
+### New CLI command show:version
+
+This command will print the current Ampache version string. (e.g. `6.0.0`) this will help with scripting
+
 ### Minor CLI changes
 
 * Chunk the cleanup:sortSongs to give you more information
 * run:channel has been removed
-
-## New config file options
-
-Minor changes to config default values so check out your options for these settings.
-
-* Reset the art_order defaults (replace lastfm with spotify)
-* Set a default `album_art_min_width` and `album_art_min_height` (30px)
-* Add `album_disk` to allow_zip_types
-* Add `fallback_url` for CLI actions which can't detect the URL from web requests
-* Updated `additional_genre_delimiters` to `"[/]{2}|[/\\|,;]"` (Split on "//", "/", "\", "|", "," and ";")
-* Updated `encode_args_opus` settings
 
 ## Removed features
 
