@@ -64,23 +64,13 @@ This token does not allow a user to do anything except stream music so don't wor
 
 The uploads access and process has been worked on to make things a bit clearer
 
-### Admin users can now browse ALL user uploads
-
-The upload page on the home tab will only list uploads for your user.
-
-A new link in the admin page has been added to allow browsing uploads for all users. This was added to the 'User Tools' section on the sidebar admin tab.
-
-![image](https://user-images.githubusercontent.com/1305249/228985025-b7512418-9483-4580-8268-5a6660c7f39f.png)
-
 ## Subsonic 1.16.1 support
 
 Ampache has always had a semi correct Subsonic implementation. Now in Ampache6 the API has been updated to the last released version (1.16.1 released with Subsonic 6.1.6)
 
-Documentation is available from the [subsonic.org](http://www.subsonic.org/pages/api.jsp) and example files from an official server and Ampache server are kept [here](https://ampache.org/api/subsonic).
-
 ## New webplayer options
 
-The Ampache (jPlayer) webplayer has had a few new options added
+The Ampache webplayer (jPlayer) has had a few new options added
 
 ### Remove played tracks from the playlist
 
@@ -97,16 +87,6 @@ In the webplayer you can now loop back to the start of your current playlist aft
 ![image](https://user-images.githubusercontent.com/1305249/205819512-23f80a87-4ef8-4230-8ceb-d2fb8436294d.png)
 
 When you enable this setting the playlist will **not** remove played files
-
-## Alternative playback url
-
-Do you have issues with playback when transcoding? There is an alternative PlayAction in the streaming menu which redirects play URL's to the new version.
-
-Some configurations don't seem to like this new version as much as the original so it's an optional choice depending on how your server reacts to streams.
-
-Enable `Use an alternative playback action for streaming if you have issues with playing music` in your Streaming menu
-
-![image](https://github.com/ampache/ampache/assets/1305249/f1773d8b-c7b8-4827-95d3-0807a21d2447)
 
 ## Channels are gone
 
