@@ -11,7 +11,7 @@
 * [Troubleshooting](Troubleshooting)
   * [Ampache5 for Admins](Ampache-next-Changes)
   * [Ampache5 for Users](Ampache-5-for-users)
-  * [Ampache cli](cli-faq)
+  * [Ampache5 cli](cli-faq)
   * [Frequently Asked Questions](FAQ)
   * [Enabling Charts and Graphs](chart-faq)
 * [Template for submitting issues](Issues)
