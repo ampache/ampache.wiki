@@ -1,4 +1,4 @@
-# Ampache6
+# Ampache6 for Admins
 
 The develop branch is now Ampache6. A stable release isn't far off now.
 
