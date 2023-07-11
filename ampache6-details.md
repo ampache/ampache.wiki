@@ -335,6 +335,34 @@ Enable `Use an alternative playback action for streaming if you have issues with
 
 There are now bitrate, mode, rate and channel columns in the podcast_episode table. Do a catalog verify on your podcast catalogs so you can fill in all the missing data.
 
+## Configure Democratic playlist options directly
+
+When configuring democratic play there was an option to force all users to use the configured democratic playlist.
+
+![image](https://github.com/ampache/ampache/assets/1305249/6282a65d-3fc1-4e37-8697-ea6f2c95e17f)
+
+'Force Democratic Play' has been removed from the options as it would alter preferences you may not have noticed or understood would be changed by clicking that box.
+
+To force democratic playback for all users you should set the following options.
+
+Make sure democratic play is enabled `preferences.php?action=admin&tab=options`
+
+![image](https://github.com/ampache/ampache/assets/1305249/da4a5b06-3ac1-419f-9b34-bb8431a5fa8f)
+
+Then open the streaming tab `preferences.php?action=admin&tab=streaming` and set Playback Type.
+
+Play type is the default output in the Webplayer. Set it to democratic and if you raise the permission level to Admin or manager regular users will not be able to change it.
+
+![image](https://github.com/ampache/ampache/assets/1305249/28b14832-a517-4408-971d-e466b13d875c)
+
+Finally open the playlist settings `preferences.php?action=admin&tab=playlist`
+
+Make sure it's set to 'Clear on send' and set the permissions as above. If you don't clear the playlist after each vote you'll end up with multiple and repeated votes for songs
+
+![image](https://github.com/ampache/ampache/assets/1305249/e19f2f5e-b088-4c59-bebc-bf327d27de12)
+
+
+
 ## Channels are gone
 
 Channels have been removed. This feature just isn't comparable to using other streaming servers like [Icecast](https://github.com/ampache/ampache/wiki/Ampache-Icecast-and-Liquidsoap).
