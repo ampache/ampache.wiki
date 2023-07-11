@@ -337,13 +337,21 @@ There are now bitrate, mode, rate and channel columns in the podcast_episode tab
 
 ## Configure Democratic playlist options directly
 
-When configuring democratic play there was an option to force all users to use the configured democratic playlist.
+Democratic play is a system where the users vote on songs.
+
+Think of it like a shared jukebox where the votes are the requests. More votes = more likely to be played next.
+
+When configuring democratic play there was an option to force all users to use democratic as their play type.
 
 ![image](https://github.com/ampache/ampache/assets/1305249/6282a65d-3fc1-4e37-8697-ea6f2c95e17f)
 
-'Force Democratic Play' has been removed from the options as it would alter preferences you may not have noticed or understood would be changed by clicking that box.
+Ticking this box altered settings and user permission levels without telling you what was changed.
+
+You should be the one making these changes and understand what's happening.
 
 To force democratic playback for all users you should set the following options.
+
+### Enable Democratic playback
 
 Make sure democratic play is enabled `preferences.php?action=admin&tab=options`
 
@@ -351,9 +359,13 @@ Make sure democratic play is enabled `preferences.php?action=admin&tab=options`
 
 Then open the streaming tab `preferences.php?action=admin&tab=streaming` and set Playback Type.
 
+### Enforce Democratic play type
+
 Play type is the default output in the Webplayer. Set it to democratic and if you raise the permission level to Admin or manager regular users will not be able to change it.
 
 ![image](https://github.com/ampache/ampache/assets/1305249/28b14832-a517-4408-971d-e466b13d875c)
+
+### Enforce clear on send to stop extra votes
 
 Finally open the playlist settings `preferences.php?action=admin&tab=playlist`
 
