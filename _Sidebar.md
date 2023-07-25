@@ -38,6 +38,7 @@
   * [Command Line Tools](cli-faq)
   * [Cron and Caching](cron)
 * [Transcoding](Transcoding)
+* [Transcoding Caching](Transcode-Caching)
 * [Localplay](Localplay)
   * [MPD](MPD)
   * [HttpQ](HttpQ)
