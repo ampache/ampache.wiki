@@ -23,11 +23,11 @@ Check out the [wiki - Installation](https://github.com/ampache/ampache/wiki/Inst
 git clone -b patch6 https://github.com/ampache/ampache.git ampache
 ```
 
-Preview releases for Ampache6 have now started!
+Preview releases for Ampache6 have now ~~started!~~ ended. Release incoming soon!
 
-https://github.com/ampache/ampache/releases/tag/6.0.0-preview1
+~~https://github.com/ampache/ampache/releases/tag/6.0.0-preview1~~
 
-https://github.com/ampache/ampache/releases/tag/6.0.0-preview2
+~~https://github.com/ampache/ampache/releases/tag/6.0.0-preview2~~
 
 ## You should use the cli when upgrading
 
@@ -101,7 +101,7 @@ Execute the update using the -e parameter
 php bin/cli admin:updateDatabase -e
 ```
 
-## New config file options
+## Config file changes
 
 Minor changes to config default values so check out your options for these settings.
 
@@ -111,6 +111,21 @@ Minor changes to config default values so check out your options for these setti
 * Add `fallback_url` for CLI actions which can't detect the URL from web requests
 * Updated `additional_genre_delimiters` to `"[/]{2}|[/\\|,;]"` (Split on "//", "/", "\", "|", "," and ";")
 * Updated `encode_args_opus` settings
+
+There are also some config options as well
+
+Now that albums and album_disks have been split they are no longer the same object type
+
+If you want to allow downloads for single disks add `album_disk` to your config file.
+
+![image](https://user-images.githubusercontent.com/1305249/197692163-a4e077fe-8a3f-41d0-bb54-54ea8a25d299.png)
+
+If you allow album downloads you should add this even if you keep `album_group` enabled otherwise you won't be able to download individual disks on a multi-disk album.
+
+If you're using the CLI to export playlists with web links you should add your site url as the `fallback_url` in your config.
+
+![image](https://user-images.githubusercontent.com/1305249/229010778-9cc34ca3-7755-42fb-8b08-353a26f6bf57.png)
+
 
 ## New CLI commands and parameters
 
@@ -282,20 +297,6 @@ Don't worry about these new objects if you're an API developer, this is going to
 Disks may come in as a separate object later but there is no merging or duplication in the album methods.
 
 An album is an album.
-
-## New Config options
-
-Now that albums and album_disks have been split they are no longer the same object type
-
-If you want to allow downloads for single disks add `album_disk` to your config file.
-
-![image](https://user-images.githubusercontent.com/1305249/197692163-a4e077fe-8a3f-41d0-bb54-54ea8a25d299.png)
-
-If you allow album downloads you should add this even if you keep `album_group` enabled otherwise you won't be able to download individual disks on a multi-disk album.
-
-If you're using the CLI to export playlists with web links you should add your site url as the `fallback_url` in your config.
-
-![image](https://user-images.githubusercontent.com/1305249/229010778-9cc34ca3-7755-42fb-8b08-353a26f6bf57.png)
 
 ## API6 is (mostly) API5+
 
