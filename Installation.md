@@ -1,4 +1,4 @@
-# Installing Ampache 5
+# Installing Ampache 5+
 
 This document is built to help you install to your local server.
 
@@ -15,7 +15,7 @@ A pre-built [docker](https://github.com/ampache/ampache-docker) repo is also ava
   * lighttpd
   * nginx
   * IIS
-* PHP = 7.4|8.0|8.1 (PHP 8.1 support is **unstable**)
+* PHP = 7.4|8.0|8.1|8.2
 
 * PHP modules:
   * PDO
@@ -59,6 +59,7 @@ Management of your deployment can be much easier if you use a git checkout rathe
 
 These commands will check out the latest Ampache code without having to download or unpack a zip file:
 
+* `git clone -b release6 https://github.com/ampache/ampache.git ampache`
 * `git clone -b release5 https://github.com/ampache/ampache.git ampache`
 * `git clone -b develop https://github.com/ampache/ampache.git ampache`
 
@@ -66,11 +67,11 @@ These commands will check out the latest Ampache code without having to download
 
 [Composer2](https://getcomposer.org/) is used to manage dependencies. Composer1 has a few issues now and is likely to cause you issues.
 
-Download it and install it (e.g: mv composer.phar /usr/local/bin/composer)
+Download it and install it (e.g: `mv composer.phar /usr/local/bin/composer`)
 
 If you cannot use Composer, you should download the release archive *ampache-x.x.x_all.zip* which contains all dependencies.
 
-For Mac users ( High Sierra & Mojave) - brew install composer
+For Mac users (High Sierra & Mojave) - brew install composer
 
 ## Emplacement
 
@@ -80,7 +81,7 @@ The new folder is public which is a subfolder of the project root.
 
 ![image](https://user-images.githubusercontent.com/1305249/129305685-ba0c0b6f-35cd-4085-8a4b-4aa2585d8b23.png)
 
-To install Ampache 5 it's basically the same but you have to have a bit better understanding of how the webserver serves your folders
+To install Ampache 5+ it's basically the same but you have to have a bit better understanding of how the webserver serves your folders
 
 The simple way is just to chuck it all in /var/www and link to your default html/httpd folder (if you're serving more than one website this will overwrite everything)
 
