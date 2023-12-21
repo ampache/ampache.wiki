@@ -1,5 +1,7 @@
 # Coherence DLNA/UPNP MediaServer
 
+## Coherence is abandoned, [Cohen3](https://github.com/opacam/Cohen3) is an untested alternative
+
 What is Coherence?
 
 * a DLNA/UPnP MediaServer stand-alone application, which exports local/home or online media files via its backends to other UPnP clients.
