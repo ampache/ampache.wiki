@@ -24,9 +24,6 @@ The following public methods must be implemented:
 * install
 * uninstall
 * load
-
-The following public methods may be implemented:
-
 * upgrade
 
 ## Possible Plugin methods
