@@ -19,6 +19,7 @@
 * [General installation](Installation)
   * [Ampache4 installation](Installation-v4)
   * [Windows installation guide](Windows-Installation-Guide)
+  * [Windows installation guide IIS7.5](Windows-installation-on-IIS7.5-(from-he99))
   * [SePHTaN's server setup](Sephtan-Installation-Guide)
   * [Cloudron installation](Cloudron-Installation-Guide)
   * [Tutorial to install Ampache on Xampp](Tutorial-to-install-Ampache-on-Xampp)
