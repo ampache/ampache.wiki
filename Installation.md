@@ -15,7 +15,7 @@ A pre-built [docker](https://github.com/ampache/ampache-docker) repo is also ava
   * lighttpd
   * nginx
   * IIS
-* PHP = 7.4|8.0|8.1|8.2
+* PHP = 7.4|8.0|8.1|8.2|8.3
 
 * PHP modules:
   * PDO
@@ -24,10 +24,10 @@ A pre-built [docker](https://github.com/ampache/ampache-docker) repo is also ava
   * session
   * intl
   * json (for php8.0+ php-json is part of the base php package)
-  * curl (optional)
+  * curl
+  * simplexml
   * gd (optional)
   * ldap (optional)
-  * simplexml (optional)
   * zip (optional)
 
 * For FreeBSD The following php modules must be loaded:
