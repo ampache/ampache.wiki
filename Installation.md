@@ -92,7 +92,7 @@ wget https://getcomposer.org/download/latest-stable/composer.phar
 sudo mv composer.phar /usr/local/bin/composer
 sudo chmod +x /usr/local/bin/composer
 sudo su - www-data -s /bin/bash
-git clone -b release5 https://github.com/ampache/ampache.git ampache
+git clone -b release6 https://github.com/ampache/ampache.git ampache
 rm -rf /var/www/html
 ln -s /var/www/ampache/public /var/www/html
 cd ampache
