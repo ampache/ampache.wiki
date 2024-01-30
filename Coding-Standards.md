@@ -1,5 +1,9 @@
 # Coding Standards
 
+**SEE** https://github.com/ampache/ampache/blob/develop/CONTRIBUTING.md
+
+This data is way out of date so the contributing file will be updated.
+
 ## Abstract
 
 The purpose of this document is to establish a standard for all PHP and HTML code written for Ampache. This document will outline stylistic standards for code such as indentation and spacing. It will also detail naming conventions for functions and files as well as the logical layout of files under the web space. It will also outline some basic coding practices, or standards that all new Ampache PHP code should meet.
