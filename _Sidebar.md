@@ -83,8 +83,6 @@
 
 ## Development
 
-* [Coding standards](Coding-Standards)
-* [Code philosophy](Code-Philosophy)
 * [Contributing](https://github.com/ampache/ampache/blob/develop/CONTRIBUTING.md)
 * [Branch Layout](Branch-Layout)
 * [Ampache Plugins](plugins)
