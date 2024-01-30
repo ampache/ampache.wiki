@@ -1,5 +1,9 @@
 # Code Philosophy
 
+**SEE** https://github.com/ampache/ampache/blob/develop/CONTRIBUTING.md
+
+This data is way out of date so the contributing file will be updated.
+
 ## Abstract
 
 This document is meant to give potential developers or anyone who would like to see a feature added to Ampache an idea of the current focus, and goals of the project. This should allow the above mentioned individuals to better frame their requests, patches to meet the philosophy of the project.
