@@ -5,7 +5,7 @@
 |[SubMusic](https://apps.garmin.com/en-US/apps/600bd75f-6ccf-4ca5-bc7a-0a4fcfdcf794) |   apps.garmin.com   |Synchronize playlists from your own music server: Nextcloud - Subsonic - Ampache - Airsonic|
 |[Volusonic](https://volumio.org) Plugin for Volumio|   [Volumio](https://volumio.org)   | Allows any subsonic API (1.10.2 minimum, full features >=1.14.0) capable server (subsonic / airsonic / ampache / owncloud / nextcloud / etc..) to be used as a backend for Volumio (install directly from volumio)|
 |[foam](https://github.com/Andrew-McGee/foam)|Web browser|A Fomantic UI styled web music player frontend for Ampache. Designed to be minimal, tidy and usable.|
-|[Ample](https://github.com/mitchray/ample)|Web browser|A web browser music client for Ampache, built with Svelte & wavesurfer.js|
+|[Ample](https://github.com/mitchray/ample)|Web browser|A simple web browser music client for Ampache|
 
 ## XML-API clients
 
