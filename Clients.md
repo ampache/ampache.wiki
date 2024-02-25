@@ -61,4 +61,4 @@ Ampache provides a [DAAP](https://en.wikipedia.org/wiki/Digital_Audio_Access_Pro
 
 ## Web clients
 
-[Ample](https://github.com/mitchray/ample) - A simple web browser client for Ampache with music-only libraries 
+[Ample](https://github.com/mitchray/ample) - A simple web browser client for Ampache
