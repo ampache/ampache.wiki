@@ -16,7 +16,6 @@ User and system preferences are split into 6 categories
 
 ![image](https://user-images.githubusercontent.com/1305249/205497979-c66adec9-9ebe-4231-bd90-de3f9101e3d5.png)
 
-Config Preferences are set in the config file in the Ampache install folder `config/ampache.cfg.php`
 
 ## System Preferences
 
@@ -31,3 +30,5 @@ These preferences are copied to a new user when they are created. (Excluding sys
 User preferences are the
 
 ## Config Preferences
+
+Config Preferences are set in the config file in the Ampache install folder `config/ampache.cfg.php`
