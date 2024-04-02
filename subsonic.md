@@ -77,3 +77,8 @@ The following are typical error messages:
 In `ampache.cfg.php` set `local_web_path` to `localhost`.
 There are various discussions and issues with more detail on this,
 see for example: https://github.com/ampache/ampache/issues/1639
+
+### Make sure you are not accessing an https site in http
+Changing `server preferences` can solve that problem :
+> forcing http streaming must be set to `inactive`
+![image](https://github.com/ampache/ampache/assets/3218235/cd40a343-ba37-422d-bf0e-1c2eec678bce)
