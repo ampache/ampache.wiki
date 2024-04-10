@@ -51,17 +51,17 @@ Check out [update_from_git.sh](https://github.com/ampache/ampache/blob/patch7/do
 
 ## There is no API7 only API6! (...and 5, 4 and 3 too)
 
-The Ampache API is not changing with this release. We are just extending the API without any breaking changes.
+The Ampache API is not breaking anything with this release.
 
-This will mark the first time that the API and Ampache do not have the same version.
+This will be the first time that the API and Ampache do not have the same version number.
 
-If you send a version 7 API call you will be downgraded to API6.
+Ampache versions will be 7.x.x and API6 will remain the default API version. (Currently 6.4.0)
+
+If you send a version 7 API call you will be downgraded to API6 instead of getting an error.
 
 ![image](https://github.com/ampache/ampache/assets/1305249/9e4c3629-80ce-495e-b25f-285389c995a4)
 
-In the future if Ampache8 requires Major API changes the version will bump from 6 to 8 to match the next major release again.
-
-While Ampache7 is the latest version, API6 will remain the default API version and will not break anything!
+If Ampache8 requires major changes the version will bump from 6 to 8 to match the next major release and skipping API7 entirely.
 
 ## Image links for user's have changed
 
@@ -92,6 +92,6 @@ It's been decided to keep the `errorMessage` in US English and **NOT** translate
 
 This is a change in behaviour but is not considered breaking as the `errorMessage` could not be considered consistent.
 
-Now it can be relied on for error handling in error responses.
+Now it can be used for more complicated error handling.
 
 
