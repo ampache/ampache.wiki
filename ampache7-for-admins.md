@@ -10,7 +10,11 @@ There are a few changes in Ampache7 that might block you upgrading. Consider all
 
 ## Try it out
 
-You can check out the latest builds of Ampache7 using git.
+You can check out the latest builds of Ampache7 using [docker](https://github.com/ampache/ampache-docker).
+
+Just check out the ampache/ampache:preview tag to get these builds.
+
+You can also check out the latest builds of Ampache7 using git.
 
 Check out the patch7 branch to try it out on your own server.
 
