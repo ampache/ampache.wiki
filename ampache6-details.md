@@ -10,10 +10,6 @@ The backend changes are significant enough that once you update there isn't a wa
 
 ## Try it out
 
-You can check out the latest builds of Ampache6 using [docker](https://github.com/ampache/ampache-docker).
-
-Just check out the ampache/ampache:preview tag to get these builds.
-
 Check out the patch6 branch using git to try it out on your own server.
 
 (Don't replace your existing Ampache5 database if you want to go back!)
