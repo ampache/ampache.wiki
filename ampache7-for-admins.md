@@ -79,7 +79,7 @@ https://music.com.au/image.php?action=show_user_avatar&object_id=1&thumb=4
 
 ## API errorMessage fields are not translated
 
-[API6 Errors](https://ampache.org/api/api-errors) has the following parts:
+[API6 Errors](https://ampache.org/api/api-errors) return an error object with the following parts:
 
 * `errorCode`: numeric code
 * `errorAction`: method that caused the error
