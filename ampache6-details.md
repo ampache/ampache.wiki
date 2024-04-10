@@ -19,12 +19,6 @@ Check out the [wiki - Installation](https://github.com/ampache/ampache/wiki/Inst
 git clone -b patch6 https://github.com/ampache/ampache.git ampache
 ```
 
-Preview releases for Ampache6 have now ~~started!~~ ended. Release incoming soon!
-
-~~https://github.com/ampache/ampache/releases/tag/6.0.0-preview1~~
-
-~~https://github.com/ampache/ampache/releases/tag/6.0.0-preview2~~
-
 ## You should use the cli when upgrading
 
 For existing servers; please consider using the CLI update command (`php bin/cli admin:updateDatabase -e`)
