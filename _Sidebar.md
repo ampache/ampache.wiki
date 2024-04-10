@@ -12,6 +12,7 @@
   * [Ampache6 for Users](ampache6-for-users)
   * [Frequently Asked Questions](FAQ)
   * [Enabling Charts and Graphs](chart-faq)
+  * [Ampache7 for Admins](ampache7-for-admins)
 * [Template for submitting issues](Issues)
 
 ## Installation
