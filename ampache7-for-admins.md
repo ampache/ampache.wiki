@@ -12,7 +12,7 @@ There are a few changes in Ampache7 that might block you upgrading. Consider all
 
 ~~You can check out the latest builds of Ampache7 using [docker](https://github.com/ampache/ampache-docker).~~
 
-**note** There is an error with a library that is amd64 only which prevents docker builds on arm.
+**note** There is an error with a library that is amd64 only which prevents docker builds of Ampache7 on arm.
 
 ~~Just check out the ampache/ampache:preview tag to get these builds.~~
 
