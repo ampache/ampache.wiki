@@ -1,0 +1,72 @@
+# Ampache7 for Admins
+
+This page will cover the backend and Admin specific changes to Ampache.
+
+For information about what you'll see and changed behavior's check out ~~`Ampache7 for Users`~~ (if it needs to exist later)
+
+There are a few changes in Ampache7 that might block you upgrading. Consider all the changes before upgrading.
+
+## Try it out
+
+You can check out the latest builds of Ampache7 using git.
+
+Check out the patch7 branch to try it out on your own server.
+
+(Don't replace your existing Ampache database if you want to go back!)
+
+Check out the [wiki - Installation](https://github.com/ampache/ampache/wiki/Installation) page for more information
+```
+git clone -b patch7 https://github.com/ampache/ampache.git ampache
+```
+
+## PHP Version support
+
+The first major change is that Ampache7 supports PHP8.2+ **only**!
+
+Builds will no longer support other versions. Stay on Ampache6 until you can move your server.
+
+## NPM is required for JS package installation
+
+When you update Ampache you need to add another step to the update processes.
+
+In addition to composer install you need to update the NPM packages.
+
+So now when you're updating from git just add it at the end of your scripts.
+```
+cd /var/www/ampache
+git pull
+composer install --prefer-source --no-interaction
+npm install
+```
+
+Check out [update_from_git.sh](https://github.com/ampache/ampache/blob/patch7/docs/examples/update_from_git.sh) for an updated example.
+
+## There is no API7 only API6! (...and 5, 4 and 3 too)
+
+The Ampache API is not changing with this release. We are just extending the API without any breaking changes.
+
+This will mark the first time that the API and Ampache do not have the same version.
+
+If you send a version 7 API call you will be downgraded to API6.
+
+![image](https://github.com/ampache/ampache/assets/1305249/9e4c3629-80ce-495e-b25f-285389c995a4)
+
+In the future if Ampache8 requires Major API changes the version will bump from 6 to 8 to match the next major release again.
+
+While Ampache7 is the latest version, API6 will remain the default API version and will not break anything!
+
+## Image links for user's have changed
+
+Do you use your user profile picture in other areas? (I like my custom logo up there in the corner.)
+
+![image](https://github.com/ampache/ampache/assets/1305249/cd8dcb22-9da2-42c5-b8c3-cf2a746c8be7)
+
+The old links used the show action like all other objects
+```
+https://music.com.au/image.php?action=show&object_id=1&thumb=4
+```
+
+Ampache7 user avatar links now use their own action
+```
+https://music.com.au/image.php?action=show_user_avatar&object_id=1&thumb=4
+```
