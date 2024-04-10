@@ -76,3 +76,20 @@ Ampache7 user avatar links now use their own action
 ```
 https://music.com.au/image.php?action=show_user_avatar&object_id=1&thumb=4
 ```
+
+## API errorMessage fields are not translated
+
+[API6 Errors](https://ampache.org/api/api-errors) has the following parts:
+
+* `errorCode`: numeric code
+* `errorAction`: method that caused the error
+* `errorType`: further information such as the type of data missing or access level required
+* `errorMessage`: translated error message
+
+It's been decided to keep the `errorMessage` in US English and **NOT** translate the messages.
+
+This is a change in behaviour but is not considered breaking as the `errorMessage` could not be considered consistent.
+
+Now it can be relied on for error handling in error responses.
+
+
