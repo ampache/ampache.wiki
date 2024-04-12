@@ -32,6 +32,11 @@ The first major change is that Ampache7 supports PHP8.2+ **only**!
 Builds will no longer support other versions. Stay on Ampache6 until you can move your server.
 
 ## PHP zip extension is required
+
+To make sure zip downloads are still available cross platform, the core php zip module is being used.
+
+On Linux the module is usually called `php-zip` and is now required whether you enable zip downloads or not in the config.
+
 ## NPM is required for JS package installation
 
 When you update Ampache you need to add another step to the update processes.
