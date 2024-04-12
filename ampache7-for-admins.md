@@ -10,11 +10,9 @@ There are a few changes in Ampache7 that might block you upgrading. Consider all
 
 ## Try it out
 
-~~You can check out the latest builds of Ampache7 using [docker](https://github.com/ampache/ampache-docker).~~
+You can check out the latest builds of Ampache7 using [docker](https://github.com/ampache/ampache-docker).
 
-**note** There is an error with a library that is amd64 only which prevents docker builds of Ampache7 on arm.
-
-~~Just check out the ampache/ampache:preview tag to get these builds.~~
+Just check out the ampache/ampache:preview tag to get these builds.
 
 You can also check out the latest builds of Ampache7 using git.
 
@@ -33,6 +31,7 @@ The first major change is that Ampache7 supports PHP8.2+ **only**!
 
 Builds will no longer support other versions. Stay on Ampache6 until you can move your server.
 
+## PHP zip extension is required
 ## NPM is required for JS package installation
 
 When you update Ampache you need to add another step to the update processes.
