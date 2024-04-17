@@ -82,6 +82,13 @@ Ampache7 user avatar links now use their own action
 ```
 https://music.com.au/image.php?action=show_user_avatar&object_id=1&thumb=4
 ```
+## Material Icons have replaced a lot of the old PNG files
+
+We're using goodl [Material Symbols & Icons](https://fonts.google.com/icons) to refresh some of the older icons on the site.
+
+If you see the question mark, it means the requested SVG was not found.
+
+![image](https://github.com/ampache/ampache/assets/1305249/214f57dd-6abe-4757-9354-1ce9ea15318e)
 
 ## API errorMessage fields are not translated
 
