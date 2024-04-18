@@ -84,7 +84,7 @@ https://music.com.au/image.php?action=show_user_avatar&object_id=1&thumb=4
 ```
 ## Material Icons have replaced a lot of the old PNG files
 
-We're using goodl [Material Symbols & Icons](https://fonts.google.com/icons) to refresh some of the older icons on the site.
+We're now using Google [Material Symbols & Icons](https://fonts.google.com/icons) to refresh some of the older icons on the site.
 
 If you see the question mark, it means the requested SVG was not found.
 
