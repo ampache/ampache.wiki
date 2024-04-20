@@ -1,7 +1,7 @@
 This is a sample config for using Alsa and MPD on a Raspeberry P3 or P4.   This conjuration Allows correction of those who might have song that will not play with MPD but fine whit Gnome which is good to use for testing MPD.. 
  
 
-
+```shell
 # Files and directories #######################################################
 #
 # This is your Music directory's topmost level and needs to match your Ampache Catalogs starting directory
@@ -367,7 +367,7 @@ replaygain			"track"
 filesystem_charset		"UTF-8"
 #
 ###############################################################################
-
+```
 
 Hope this helps the Large Database people with skipping issues  If you find a skipping song check with Gnome for File integrity.  This config does not make on the fly Adjestments other than a Gain in replay.
 
