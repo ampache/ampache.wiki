@@ -49,6 +49,7 @@ cd /var/www/ampache
 git pull
 composer install --prefer-source --no-interaction
 npm install
+npm run build
 ```
 
 Check out [update_from_git.sh](https://github.com/ampache/ampache/blob/patch7/docs/examples/update_from_git.sh) for an updated example.
