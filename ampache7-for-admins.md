@@ -70,7 +70,7 @@ If Ampache8 requires major changes the version will bump from 6 to 8 to match th
 
 ## Image links for user's have changed
 
-Do you use your user profile picture in other areas? (I like my custom logo up there in the corner.)
+Do you use your user profile picture in other areas? (I like to use may avatar as a custom logo up there in the corner.)
 
 ![image](https://github.com/ampache/ampache/assets/1305249/cd8dcb22-9da2-42c5-b8c3-cf2a746c8be7)
 
@@ -91,6 +91,10 @@ If you see the question mark, it means the requested SVG was not found.
 
 ![image](https://github.com/ampache/ampache/assets/1305249/214f57dd-6abe-4757-9354-1ce9ea15318e)
 
+Instead of loading from URL's the icons are loaded from the XML and they look pretty good!
+
+![image](https://github.com/ampache/ampache/assets/1305249/f49d7718-a8e9-4295-8d6f-f25e40bf2520)
+
 ## API errorMessage fields are not translated
 
 [API6 Errors](https://ampache.org/api/api-errors) return an error object with the following parts:
@@ -106,4 +110,16 @@ This is a change in behaviour but is not considered breaking as the `errorMessag
 
 Now it can be used for more complicated error handling.
 
+## New Options
 
+You can now hide areas from the main sidebar including the arrows to switch between light and full sidebars.
+
+![image](https://github.com/ampache/ampache/assets/1305249/63b61d42-d673-42b0-8376-ef07278a856f)
+
+When enabled the menu groups will be skipped from the HTML entirely. (Not just hidden with CSS)
+
+![image](https://github.com/ampache/ampache/assets/1305249/8f0943fc-0397-4522-b648-3292fd3d2786)
+
+You can also hide everything if you want.
+
+![image](https://github.com/ampache/ampache/assets/1305249/c28d2acb-0789-44e3-bf2a-5556ba83ba30)
