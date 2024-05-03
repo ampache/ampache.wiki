@@ -116,8 +116,11 @@ You can now hide areas from the main sidebar including the arrows to switch betw
 
 ![image](https://github.com/ampache/ampache/assets/1305249/63b61d42-d673-42b0-8376-ef07278a856f)
 
-When enabled the menu groups will be skipped from the HTML entirely. (Not just hidden with CSS) 
+When enabled the menu groups will be skipped from the HTML entirely. (Not just hidden with CSS)
+
+![image](https://github.com/ampache/ampache/assets/1305249/faffbead-357f-42dc-acf8-1b14f00127c7)
+
 You can also hide everything if you want without affecting the other layouts
 
-![image](https://github.com/ampache/ampache/assets/1305249/8f0943fc-0397-4522-b648-3292fd3d2786) ![image](https://github.com/ampache/ampache/assets/1305249/bf0c4294-d4f0-40c8-b0ed-c222e2b9a3d4)
+![image](https://github.com/ampache/ampache/assets/1305249/bf0c4294-d4f0-40c8-b0ed-c222e2b9a3d4)
 
