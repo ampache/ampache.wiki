@@ -12,7 +12,7 @@ There are a few changes in Ampache7 that might block you upgrading. Consider all
 
 You can check out the latest builds of Ampache7 using [docker](https://github.com/ampache/ampache-docker).
 
-Just check out the ampache/ampache:preview tag to get these builds.
+Just check out the `ampache/ampache:preview` or `ampache/ampache:nosql-preview` tag to get these builds.
 
 You can also check out the latest builds of Ampache7 using git.
 
@@ -21,6 +21,7 @@ Check out the patch7 branch to try it out on your own server.
 (Don't replace your existing Ampache database if you want to go back!)
 
 Check out the [wiki - Installation](https://github.com/ampache/ampache/wiki/Installation) page for more information
+
 ```
 git clone -b patch7 https://github.com/ampache/ampache.git ampache
 ```
@@ -30,6 +31,12 @@ git clone -b patch7 https://github.com/ampache/ampache.git ampache
 The first major change is that Ampache7 supports PHP8.2+ **only**!
 
 Builds will no longer support other versions. Stay on Ampache6 until you can move your server.
+
+You can stay on the `patch6` or `release6` branch by checking out the git branch.
+
+```
+git checkout origin/patch6
+```
 
 ## PHP zip extension is required
 
@@ -44,6 +51,7 @@ When you update Ampache you need to add another step to the update processes.
 In addition to composer install you need to update the NPM packages.
 
 So now when you're updating from git just add it at the end of your scripts.
+
 ```
 cd /var/www/ampache
 git pull
@@ -60,7 +68,7 @@ The Ampache API is not breaking anything with this release.
 
 This will be the first time that the API and Ampache do not have the same version number.
 
-Ampache versions will be 7.x.x and API6 will remain the default API version. (Currently 6.4.0)
+Ampache versions will be 7.x.x and API6 will remain the default API version. (Currently 6.5.0)
 
 If you send a version 7 API call you will be downgraded to API6 instead of getting an error.
 
@@ -75,14 +83,17 @@ Do you use your user profile picture in other areas? (I like to use may avatar a
 ![image](https://github.com/ampache/ampache/assets/1305249/cd8dcb22-9da2-42c5-b8c3-cf2a746c8be7)
 
 The old links used the show action like all other objects
+
 ```
 https://music.com.au/image.php?action=show&object_id=1&thumb=4
 ```
 
 Ampache7 user avatar links now use their own action
+
 ```
 https://music.com.au/image.php?action=show_user_avatar&object_id=1&thumb=4
 ```
+
 ## Material Icons have replaced a lot of the old PNG files
 
 We're now using Google [Material Symbols & Icons](https://fonts.google.com/icons) to refresh some of the older icons on the site.
@@ -93,7 +104,7 @@ If you see the question mark, it means the requested SVG was not found.
 
 Instead of loading from URL's the icons are loaded from the XML and they look pretty good!
 
-![image](https://github.com/ampache/ampache/assets/1305249/f49d7718-a8e9-4295-8d6f-f25e40bf2520)
+![image](https://github.com/ampache/ampache/assets/1305249/0d5bb39e-bb84-4a53-83da-ca7744572898)
 
 ## API errorMessage fields are not translated
 
