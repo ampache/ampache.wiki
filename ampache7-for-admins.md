@@ -1,6 +1,6 @@
 # Ampache7 for Admins
 
-**WORK IN PROGRESS**
+**DEVELOP BRANCH WILL MERGE PATCH7 ON JULY 1 2024** [pull](https://github.com/ampache/ampache/pull/3969)
 
 This page will cover the backend and Admin specific changes to Ampache.
 
