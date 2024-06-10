@@ -2,9 +2,7 @@
 
 **DEVELOP BRANCH WILL MERGE PATCH7 ON JULY 1 2024** [pull](https://github.com/ampache/ampache/pull/3969)
 
-This page will cover the backend and Admin specific changes to Ampache.
-
-For information about what you'll see and changed behavior's check out ~~`Ampache7 for Users`~~ (if it needs to exist later)
+This page will cover the visual, backend and Admin specific changes to Ampache.
 
 There are a few changes in Ampache7 that might block you upgrading. Consider all the changes before upgrading.
 
