@@ -1,8 +1,8 @@
 # Ampache7 for Admins
 
-![image](https://github.com/ampache/ampache/assets/1305249/9e02d67a-5dc2-439e-aa54-cf6312856c92)
-
 **DEVELOP BRANCH WILL MERGE PATCH7 ON JULY 1 2024** [pull](https://github.com/ampache/ampache/pull/3969)
+
+![image](https://github.com/ampache/ampache/assets/1305249/9e02d67a-5dc2-439e-aa54-cf6312856c92)
 
 Disable the warning by enabling `hide_ampache_messages` in your config file.
 
