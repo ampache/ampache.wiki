@@ -2,6 +2,8 @@
 
 **DEVELOP BRANCH WILL MERGE PATCH7 ON JULY 1 2024** [pull](https://github.com/ampache/ampache/pull/3969)
 
+Disable the warning by enabling `hide_ampache_messages` in your config file.
+
 This page will cover the visual, backend and Admin specific changes to Ampache.
 
 There are a few changes in Ampache7 that might block you upgrading.
