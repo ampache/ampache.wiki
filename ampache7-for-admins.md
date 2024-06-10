@@ -4,7 +4,9 @@
 
 This page will cover the visual, backend and Admin specific changes to Ampache.
 
-There are a few changes in Ampache7 that might block you upgrading. Consider all the changes before upgrading.
+There are a few changes in Ampache7 that might block you upgrading.
+
+Consider all the changes before upgrading.
 
 ## Try it out
 
