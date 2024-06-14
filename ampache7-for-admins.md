@@ -1,16 +1,18 @@
 # Ampache7 for Admins
 
-**DEVELOP BRANCH WILL MERGE PATCH7 ON JULY 1 2024** [pull](https://github.com/ampache/ampache/pull/3969)
-
-![image](https://github.com/ampache/ampache/assets/1305249/9e02d67a-5dc2-439e-aa54-cf6312856c92)
-
-Disable the warning by enabling `hide_ampache_messages` in your config file.
-
 This page will cover the visual, backend and Admin specific changes to Ampache.
 
 There are a few changes in Ampache7 that might block you upgrading.
 
 Consider all the changes before upgrading.
+
+## Warning for develop users
+
+**DEVELOP BRANCH WILL MERGE PATCH7 ON JULY 1 2024** [pull](https://github.com/ampache/ampache/pull/3969)
+
+![image](https://github.com/ampache/ampache/assets/1305249/9e02d67a-5dc2-439e-aa54-cf6312856c92)
+
+Disable the warning by enabling `hide_ampache_messages` in your config file.
 
 ## Try it out
 
@@ -32,7 +34,7 @@ git clone -b patch7 https://github.com/ampache/ampache.git ampache
 
 ## PHP Version support
 
-The first major change is that Ampache7 supports PHP8.2+ **only**!
+The first major change is that Ampache7 supports PHP8.2+ **ONLY**!
 
 Builds will no longer support other versions. Stay on Ampache6 until you can move your server.
 
@@ -78,7 +80,7 @@ If you send a version 7 API call you will be downgraded to API6 instead of getti
 
 ![image](https://github.com/ampache/ampache/assets/1305249/9e4c3629-80ce-495e-b25f-285389c995a4)
 
-If Ampache8 requires major changes the version will bump from 6 to 8 to match the next major release and skipping API7 entirely.
+If Ampache8 requires major changes the version will bump from 6 to 8 to match the next major release and skipping API7 entirely. (Or continue extending API6 if it lasts that long.)
 
 ## Image links for user's have changed
 
