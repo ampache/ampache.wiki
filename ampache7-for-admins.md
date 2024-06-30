@@ -68,6 +68,14 @@ npm run build
 
 Check out [update_from_git.sh](https://github.com/ampache/ampache/blob/patch7/docs/examples/update_from_git.sh) for an updated example.
 
+## Some untracked files are being tracked by Git again
+
+If you are using Git we have added the package lock to the tree again.
+
+If you see this error you can safely delete the lock file and then try your pull again.
+
+![image](https://github.com/ampache/ampache/assets/1305249/24277173-47a8-463a-b916-23ebd34bc15b)
+
 ## There is no API7 only API6! (...and 5, 4 and 3 too)
 
 The Ampache API is not breaking anything with this release.
