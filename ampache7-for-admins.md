@@ -8,11 +8,11 @@ Consider all the changes before upgrading.
 
 ## Warning for develop users
 
-**DEVELOP BRANCH WILL MERGE PATCH7 ON JULY 1 2024** [pull](https://github.com/ampache/ampache/pull/3969)
+**DEVELOP BRANCH HAS MERGED WITH PATCH7** [pull](https://github.com/ampache/ampache/pull/3969)
 
 ![image](https://github.com/ampache/ampache/assets/1305249/9e02d67a-5dc2-439e-aa54-cf6312856c92)
 
-Disable the warning by enabling `hide_ampache_messages` in your config file.
+~~Disable the warning by enabling `hide_ampache_messages` in your config file.~~
 
 ## Try it out
 
