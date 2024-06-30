@@ -14,6 +14,33 @@ Consider all the changes before upgrading.
 
 ~~Disable the warning by enabling `hide_ampache_messages` in your config file.~~
 
+### Some untracked files are being tracked by Git again
+
+If you are using Git we have added the package lock to the tree again.
+
+If you see this error you can safely delete the lock file and then try your pull again.
+
+![image](https://github.com/ampache/ampache/assets/1305249/24277173-47a8-463a-b916-23ebd34bc15b)
+
+```
+rm ./package-lock.json
+```
+
+You might see other errors in the first composer sync as well.
+
+![image](https://github.com/ampache/ampache/assets/1305249/c8aaae7a-0593-4cba-8bb1-180c0dac3a57)
+
+You can run composer manually with interaction to deal with these
+
+```
+composer install --no-dev --prefer-source
+```
+
+Press `y` and enter to discard the change.
+
+![image](https://github.com/ampache/ampache/assets/1305249/78238033-49c7-4798-988c-55c01e3a7471)
+
+
 ## Try it out
 
 You can check out the latest builds of Ampache7 using [docker](https://github.com/ampache/ampache-docker).
@@ -67,14 +94,6 @@ npm run build
 ```
 
 Check out [update_from_git.sh](https://github.com/ampache/ampache/blob/patch7/docs/examples/update_from_git.sh) for an updated example.
-
-## Some untracked files are being tracked by Git again
-
-If you are using Git we have added the package lock to the tree again.
-
-If you see this error you can safely delete the lock file and then try your pull again.
-
-![image](https://github.com/ampache/ampache/assets/1305249/24277173-47a8-463a-b916-23ebd34bc15b)
 
 ## There is no API7 only API6! (...and 5, 4 and 3 too)
 
