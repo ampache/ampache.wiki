@@ -83,7 +83,16 @@ When you update Ampache you need to add another step to the update processes.
 
 In addition to composer install you need to update the NPM packages.
 
-So now when you're updating from git just add it at the end of your scripts.
+The minimum nodejs version is **v15** or higher and supported packages are available in:
+* Debian bookworm (stable)
+* Ubuntu 23.10
+* Ubuntu LTS 24.04
+
+Check your version prior to upgrading.
+
+![image](https://github.com/ampache/ampache/assets/1305249/4fa526a6-fc68-4890-ac5d-6a44be7a9a2c)
+
+When you're updating from git add the npm commands to the end of your scripts.
 
 ```
 cd /var/www/ampache
