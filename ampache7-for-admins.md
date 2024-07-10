@@ -163,6 +163,22 @@ This is a change in behaviour but is not considered breaking as the `errorMessag
 
 Now it can be used for more complicated error handling.
 
+## Playlist collaboration
+
+To make a shared playlist that other users could add to used to rely on you creating a smartlist and adding public shared lists to the search.
+
+Now you can share a playlist with a user and there is no longer a requirement to make it public.
+
+Select the users you want to share with in the Collaborate list and then save.
+
+![Screenshot 2024-07-10 135218](https://github.com/ampache/ampache/assets/1305249/f2f2f9d4-9de8-45a9-a222-3f053bf89de2)
+
+Now you can share it with other people but not the whole server.
+
+![image](https://github.com/ampache/ampache/assets/1305249/539a773f-2cec-466b-949c-35e14d5d6055)
+
+This allows the users to add and remove songs from the list. (They can not delete or edit other options)
+
 ## New Options
 
 You can now hide areas from the main sidebar including the arrows to switch between light and full sidebars.
