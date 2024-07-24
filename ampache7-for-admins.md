@@ -204,6 +204,29 @@ Now you can share it with other people but not the whole server.
 
 This allows the users to add and remove songs from the list. (They can not delete or edit other options)
 
+## New Config Options
+
+```
+; By defualt Ampache doesn't install dev packages using the --no-dev parameter
+; disable this setting to install dev packages (e.g. composer install --prefer-source --no-interaction)
+; DEFAULT: "true"
+composer_no_dev = "true"
+```
+
+```
+; This value allows to override the npm binary path to distinguish between multiple npm versions
+; Either a binary name in $PATH as well as a fully qualified path is possible
+; DEFAULT: npm
+npm_binary_path = "npm"
+```
+
+```
+; Set a default table engine for your database
+; Don't change this unless you understand how to BACKUP and RESTORE a database!
+; DEFAULT: "InnoDB"
+database_engine = "InnoDB"
+```
+
 ## New Options
 
 You can now hide areas from the main sidebar including the arrows to switch between light and full sidebars.
