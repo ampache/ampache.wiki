@@ -231,6 +231,12 @@ database_engine = "InnoDB"
 
 ## New Options
 
+There is a new user preference to use the user avatar as part of the main page header logo. `Custom URL - Use your avatar for header logo`
+
+When enabled this will use your Avatar and ignore `Custom URL - Logo` if set.
+
+![image](https://github.com/user-attachments/assets/72f23d99-4f17-414c-b868-ef049cc757ab)
+
 You can now hide areas from the main sidebar including the arrows to switch between light and full sidebars.
 
 ![image](https://github.com/ampache/ampache/assets/1305249/63b61d42-d673-42b0-8376-ef07278a856f)
