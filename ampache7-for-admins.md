@@ -231,7 +231,9 @@ database_engine = "InnoDB"
 
 ## New Options
 
-There is a new user preference to use the user avatar as part of the main page header logo. `Custom URL - Use your avatar for header logo`
+There is a new user preference to use the user avatar as part of the main page header logo.
+
+`Custom URL - Use your avatar for header logo`
 
 When enabled this will use your Avatar and ignore `Custom URL - Logo` if set.
 
