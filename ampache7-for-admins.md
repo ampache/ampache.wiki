@@ -104,11 +104,13 @@ npm run build
 
 Check out [update_from_git.sh](https://github.com/ampache/ampache/blob/patch7/docs/examples/update_from_git.sh) for an updated example.
 
-## Movie, TV and Personal Video types have been removed
+## Clips, Movie, TV and Personal Video types have been removed
 
-As Ampache focuses on music, it has been decided to remove all video types that do not apply to music.
+As Ampache focuses on music, it has been decided to remove the additional video types and provide one option for video catalogs.
 
-There are only Clips (Music Videos) as a catalog option. All other types have been removed.
+![image](https://github.com/user-attachments/assets/db49223e-50a0-4eb4-a8b4-b14c54413257)
+
+The removal of these types allow Ampache to continue to offer basic video support.
 
 ![image](https://github.com/user-attachments/assets/a3494023-79dc-4822-ae2d-6e735b0cc05f)
 
