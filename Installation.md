@@ -149,6 +149,16 @@ Some features requires url rewriting to work correctly. It is highly recommended
 * Be sure mod_rewrite is enabled on your Apache installation. Otherwise install/activate it and restart your Apache service
 * Check that Ampache website is allowed to override Apache settings (`AllowOverride All` in vhost config file for instance).
 
+Issues have been reported in recent Apache versions. https://github.com/ampache/ampache/issues/3993#issue-2434020443
+
+In your server conf you can bypass that security measure by enabling `ap_trust_cgilike_cl`
+
+```
+<Directory /var/www/ampache/public/play>
+    SetEnv ap_trust_cgilike_cl 1
+</Directory>
+```
+
 ### Nginx
 
 Working Nginx configuration sample for Ampache.<br>
