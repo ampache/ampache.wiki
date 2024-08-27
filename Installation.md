@@ -42,7 +42,7 @@ A pre-built [docker](https://github.com/ampache/ampache-docker) repo is also ava
 Using Debian? This should cover you
 
 ```Shell
-sudo apt install apache2 cron ffmpeg flac gosu inotify-tools lame libavcodec-extra libev-libevent-dev libfaac-dev libmp3lame-dev libtheora-dev libvorbis-dev libvpx-dev php php-curl php-gd php-json php-ldap php-mysql php-xml php-zip vorbis-tools zip unzip
+sudo apt install apache2 cron ffmpeg flac gosu inotify-tools lame libavcodec-extra libev-libevent-dev libfaac-dev libmp3lame-dev libtheora-dev libvorbis-dev libvpx-dev php php-curl php-gd php-json php-ldap php-mysql php-xml php-zip php-intl vorbis-tools zip unzip
 sudo a2enmod rewrite
 ```
 
@@ -91,7 +91,9 @@ Here's an easy example that covers a Debian/Ubuntu webserver
 wget https://getcomposer.org/download/latest-stable/composer.phar
 sudo mv composer.phar /usr/local/bin/composer
 sudo chmod +x /usr/local/bin/composer
+sudo chwon www-data:www-data /var/www -R
 sudo su - www-data -s /bin/bash
+cd /var/www
 git clone -b release6 https://github.com/ampache/ampache.git ampache
 rm -rf /var/www/html
 ln -s /var/www/ampache/public /var/www/html
@@ -99,7 +101,7 @@ cd ampache
 composer install
 ```
 
-You now have an Ampache 5 server ready to install. (http://localhost if you followed these commands)
+You now have an Ampache 6 server ready to install. (http://localhost if you followed these commands)
 
 ## MySQL database creation
 
