@@ -109,7 +109,7 @@ Don't know how to set up MariaDB? Need it on the same server? Lets install it
 
 ```Shell
 sudo apt install mariadb-server
-sudo mysql_secure_installation
+sudo mariadb-secure-installation
 ```
 You will see the following
 
