@@ -77,3 +77,9 @@ You can also hide everything if you want without affecting the other layouts
 Setting different CSS orders will change the order they are displayed. Setting the preferences to 0 will fall back to their default values
 
 ![image](https://github.com/user-attachments/assets/7dde5a97-fc2f-4933-ac2c-9246ce3d22e7)
+
+### Download a playlist as a file
+
+You can now download a playlist file from the object page. Previously you had to change the play type or use the CLI commands
+
+![image](https://github.com/user-attachments/assets/0f2582c0-0a77-4b0c-afa1-adce26340eab)
