@@ -2,6 +2,8 @@
 
 This page will cover the visual, backend and Admin specific changes to Ampache.
 
+User specific changes are available [here](https://github.com/ampache/ampache/wiki/ampache7-for-users)
+
 There are a few changes in Ampache7 that might block you upgrading.
 
 Consider all the changes before upgrading.
@@ -188,7 +190,6 @@ The preference level defaults to Admin users but can be changed from the options
 Set your access level to allow users to replace their settings or use 'Apply to all' to keep existing behaviour.
 
 ![image](https://github.com/ampache/ampache/assets/1305249/5f3c6f0e-8d3e-4e39-9ccb-12342818cbbb)
-
 
 ## Playlist collaboration
 
