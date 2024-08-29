@@ -232,38 +232,4 @@ database_engine = "InnoDB"
 
 ## New Options
 
-Preferences and options galore!
-
-### User profile picture in the header
-
-There is a new user preference to use the user avatar as part of the main page header logo.
-
-`Custom URL - Use your avatar for header logo`
-
-When enabled this will use your Avatar and ignore `Custom URL - Logo` if set.
-
-![image](https://github.com/user-attachments/assets/72f23d99-4f17-414c-b868-ef049cc757ab)
-
-### Sidebar options to hide and order
-
-Interface preferences related to the sidebar have into their own section.
-
-![image](https://github.com/user-attachments/assets/eaa8880d-fe33-47ca-aabb-245bb5ea02f7)
-
-You can hide areas from the main sidebar including the arrows to switch between light and full sidebars.
-
-You can also change the CSS order of the sidebar. (This was done in CSS but has been removed)
-
-![image](https://github.com/user-attachments/assets/423cc7a4-4d76-490a-ab18-331979cae53e)
-
-When the hide preferences are enabled; menu groups will be skipped from the HTML entirely. (Not just hidden with CSS)
-
-![image](https://github.com/ampache/ampache/assets/1305249/faffbead-357f-42dc-acf8-1b14f00127c7)
-
-You can also hide everything if you want without affecting the other layouts
-
-![image](https://github.com/ampache/ampache/assets/1305249/bf0c4294-d4f0-40c8-b0ed-c222e2b9a3d4)
-
-Setting different CSS orders will change the order they are displayed. Setting the preferences to 0 will fall back to their default values
-
-![image](https://github.com/user-attachments/assets/7dde5a97-fc2f-4933-ac2c-9246ce3d22e7)
+New site options and preferences are documented in wiki at [ampache7-for-users](https://github.com/ampache/ampache/wiki/ampache7-for-users)
