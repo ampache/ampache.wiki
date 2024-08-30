@@ -151,7 +151,7 @@ Some features requires url rewriting to work correctly. It is highly recommended
 * Be sure mod_rewrite is enabled on your Apache installation. Otherwise install/activate it and restart your Apache service
 * Check that Ampache website is allowed to override Apache settings (`AllowOverride All` in vhost config file for instance)
 
-If you followed the easy example for a Debian/Ubuntu webserver above [Emplacement](#emplacement):
+If you followed the easy example for a Debian/Ubuntu webserver above (see: [Emplacement](#emplacement)):
 
 * mod_rewrite should be enabled, but you can check with `sudo apache2ctl -M` for the line `rewrite_module (shared)`.
 * The server config file is /etc/apache2/sites-enabled/000-default.conf and the following lines need to be added for the .htaccess files to take effect and the url rewriting to work correctly:
