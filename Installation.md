@@ -144,12 +144,22 @@ After you follow the web installation make sure you check out the [Basic Configu
 Go to your web browser and direct it at the Ampache install page. For instance, if the local IP of your Ampache install is on IP 192.168.1.100, you would enter:<br>
 [http://192.168.1.100/install.php](http://192.168.1.100/install.php)<br>
 
-Ampache is developed to work instantly with Apache without additional configuration except setting up a regular vhost.<br>
+Ampache is developed to work instantly with Apache without additional configuration except setting up a regular vhost.
 
 Some features requires url rewriting to work correctly. It is highly recommended to enable it.
 
 * Be sure mod_rewrite is enabled on your Apache installation. Otherwise install/activate it and restart your Apache service
-* Check that Ampache website is allowed to override Apache settings (`AllowOverride All` in vhost config file for instance).
+* Check that Ampache website is allowed to override Apache settings (`AllowOverride All` in vhost config file for instance)
+
+If you followed the easy example for a Debian/Ubuntu webserver above [Emplacement](#emplacement):
+
+* mod_rewrite should be enabled, but you can check with `sudo apache2ctl -M` for the line `rewrite_module (shared)`.
+* The server config file is /etc/apache2/sites-enabled/000-default.conf and the following lines need to be added for the .htaccess files to take effect and the url rewriting to work correctly:
+```
+<Directory /var/www>
+        AllowOverride All
+</Directory>
+```
 
 Issues have been reported in recent Apache versions. https://github.com/ampache/ampache/issues/3993#issue-2434020443
 
