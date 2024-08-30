@@ -2,11 +2,13 @@
 
 This document is built to help you install to your local server.
 
-A pre-built [docker](https://github.com/ampache/ampache-docker) repo is also available.
-
+Alternative installations can be found here:
+* A pre-built [docker](https://github.com/ampache/ampache-docker) repo is also available.
 * [Ampache 4 Installation](https://github.com/ampache/ampache/wiki/Installation-v4)
-* [prerequites](#prerequisites)
-* [Web Server Configuration](#web-server-configuration)
+
+1. Prepare the web server [Prerequisites](#prerequisites)
+2. Configure the web server [Web Server Configuration](#web-server-configuration)
+3. Configure Ampache [Web-based Installer](#web-based-installer)
 
 ## Prerequisites
 
@@ -37,7 +39,7 @@ A pre-built [docker](https://github.com/ampache/ampache-docker) repo is also ava
   * MySQL
 
 * Supported databases:
-  * MySQL 8.x / MariaDB 10.x
+  * MySQL 8.x / MariaDB 10.x 
 
 Using Debian? This should cover you
 
@@ -46,7 +48,7 @@ sudo apt install apache2 cron ffmpeg flac gosu inotify-tools lame libavcodec-ext
 sudo a2enmod rewrite
 ```
 
-## Download
+### Download Ampache
 
 Release tarballs are available [here](https://github.com/ampache/ampache/tags). Depending on the feature and how recently it's changed, support might only be available for git HEAD.
 
@@ -63,7 +65,7 @@ These commands will check out the latest Ampache code without having to download
 * `git clone -b release5 https://github.com/ampache/ampache.git ampache`
 * `git clone -b develop https://github.com/ampache/ampache.git ampache`
 
-## Composer
+### Install Composer
 
 [Composer2](https://getcomposer.org/) is used to manage dependencies. Composer1 has a few issues now and is likely to cause you issues.
 
@@ -73,7 +75,7 @@ If you cannot use Composer, you should download the release archive *ampache-x.x
 
 For Mac users (High Sierra & Mojave) - brew install composer
 
-## Emplacement
+### Emplacement
 
 The project root folder of the Ampache is not the web root anymore.
 
@@ -103,7 +105,7 @@ composer install
 
 You now have an Ampache 6 server ready to install. (http://localhost if you followed these commands)
 
-## MySQL database creation
+### MySQL database creation
 
 Don't know how to set up MariaDB? Need it on the same server? Lets install it
 
