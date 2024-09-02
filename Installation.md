@@ -228,9 +228,6 @@ server {
     root /path/to/ampache/root/directory;
     index index.php;
 
-    # Somebody said this helps, in my setup it doesn't prevent temporary saving in files
-    proxy_max_temp_file_size 0;
-
     # Rewrite rule for Subsonic backend
     if ( !-d $request_filename ) {
         rewrite ^/rest/(.*).view$ /rest/index.php?action=$1 last;
@@ -307,6 +304,9 @@ server {
         # chose as your php-fpm is configured to listen on
         fastcgi_pass unix:/var/run/php-fpm.sock;
         # fastcgi_pass 127.0.0.1:8000/;
+
+        # Prevents buffering to a temp file. May increase memory usage
+        fastcgi_buffering off;
    }
 
    # Rewrite rule for WebSocket
