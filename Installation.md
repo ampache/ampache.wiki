@@ -228,12 +228,6 @@ server {
     root /path/to/ampache/root/directory;
     index index.php;
 
-    # Rewrite rule for Subsonic backend
-    if ( !-d $request_filename ) {
-        rewrite ^/rest/(.*).view$ /rest/index.php?action=$1 last;
-        rewrite ^/rest/fake/(.+)$ /play/$1 last;
-    }
-
     # Rewrite rule for Channels
     if (!-d $request_filename){
       rewrite ^/channel/([0-9]+)/(.*)$ /channel/index.php?channel=$1&target=$2 last;
@@ -265,6 +259,12 @@ server {
    location /rest {
       limit_except GET POST {
          deny all;
+      }
+      # Rewrite rule for Subsonic backend
+      if ( !-e $request_filename ) {
+          rewrite ^/rest/fake/(.+)$ /play/$1 last;
+          rewrite ^/rest/(.*).view$ /rest/index.php?ssaction=$1;
+          rewrite ^/rest/(.*)$ /rest/index.php?ssaction=$1;
       }
    }
 
