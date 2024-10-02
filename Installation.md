@@ -97,7 +97,7 @@ sudo chwon www-data:www-data /var/www -R
 sudo su - www-data -s /bin/bash
 cd /var/www
 git clone -b release6 https://github.com/ampache/ampache.git ampache
-rm -rf /var/www/html
+mv /var/www/html /var/www/html_before_ampache
 ln -s /var/www/ampache/public /var/www/html
 cd ampache
 composer install
