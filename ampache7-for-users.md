@@ -83,3 +83,9 @@ Setting different CSS orders will change the order they are displayed. Setting t
 You can now download a playlist file from the object page. Previously you had to change the play type or use the CLI commands
 
 ![image](https://github.com/user-attachments/assets/0f2582c0-0a77-4b0c-afa1-adce26340eab)
+
+## Warning on the upload page regarding licensing
+
+When you upload music to a public site you have to be sure of the license and the rights you may give away by uploading.
+
+![image](https://github.com/user-attachments/assets/7f028b62-225a-4f9a-9615-29e1a718ff6c)
