@@ -78,6 +78,16 @@ Setting different CSS orders will change the order they are displayed. Setting t
 
 ![image](https://github.com/user-attachments/assets/7dde5a97-fc2f-4933-ac2c-9246ce3d22e7)
 
+## New Plugin - Homepage Dashboard
+
+Show album dashboard rows on the home page
+
+![image](https://github.com/user-attachments/assets/29a9a8e2-1726-486d-8021-deca6b6ba479)
+
+Configurable from the plugin options page
+
+![image](https://github.com/user-attachments/assets/c715d61f-d7c0-4163-98aa-b75d2c67ea6b)
+
 ### Download a playlist as a file
 
 You can now download a playlist file from the object page. Previously you had to change the play type or use the CLI commands
