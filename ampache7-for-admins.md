@@ -183,7 +183,7 @@ You can now use different upload catalogs for different users.
 
 ![image](https://github.com/ampache/ampache/assets/1305249/e2a97ee2-4dcf-4a23-949f-c5de810ef79f)
 
-This change removes the existing preference so you will need to re-add the upload catalog.
+This change removes the existing preference and will try to copy the existing preference value to all users.
 
 The preference level defaults to Admin users but can be changed from the options page `preferences.php?action=admin&tab=options`
 
@@ -229,6 +229,79 @@ npm_binary_path = "npm"
 ; DEFAULT: "InnoDB"
 database_engine = "InnoDB"
 ```
+
+```
+; Webplayer Access Level
+; Set a minimum access level required to access the webplayer.
+; When a user does not meet the access requirements then you
+; are blocked from using the webplayer.
+; NOTE: This setting is ignored if you disable use_auth
+; POSSIBLE VALUES: guest, user, content_manager, manager, admin
+; DEFAULT: "user"
+webplayer_level = "user"
+```
+
+* Other changes of note in the config file
+  * `user_create_streamtoken` is enabled by default now so all new users will have a streaming token.
+  * `waveform_drawflat` was hardcoded to true in and doesn't 'seem' to do anything
+
+## New CLI commands
+
+The CLI has had a lot of updates allowing you to do a lot more admin work without having to log in.
+
+These new commands are geared around being able to do things without manually clicking through the interface.
+
+### admin:updateConfigFile
+
+Update the Ampache config file if there is a version update
+
+`php bin/cli admin:updateConfigFile --execute`
+
+### admin:updatePlugins
+
+Update Plugins automatically if they require an update
+
+`php bin/cli admin:updatePlugins --execute`
+
+### admin:listUsers
+
+Print out a list of active users or an individual user searching by username.
+
+`php bin/cli admin:listUsers some-username`
+
+You can also search by id using `--user` parameter
+
+`php bin/cli admin:listUsers -u 5`
+
+### admin:updatePreferenceAccessLevel
+
+This command will update the preference access level which will block users who do not meet the requirements from changing their values.
+
+You can also reset the access level to the Ampache defaults which copies the levels from a fresh install
+
+* Available `--level` options
+  * default (Ampache database)
+  * guest
+  * user
+  * content_manager
+  * manager
+  * admin
+
+`php bin/cli admin:updatePreferenceAccessLevel --level admin`
+
+### admin:resetPreferences
+
+Reset preference values for a user based on selected presets.
+
+The `system` preset will match the current site preference values from the admin preference pages. (e.g. `preferences.php?action=admin&tab=interface`)
+
+`admin:resetPreferences some-user --preset default`
+
+* Available `--preset` options
+  * system
+  * default
+  * minimalist
+  * community'
 
 ## New Options
 
