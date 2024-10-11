@@ -303,6 +303,19 @@ The `system` preset will match the current site preference values from the admin
   * minimalist
   * community'
 
+## The license list can be reordered
+
+There is now a column for ordering the licenses instead of ordering alphabetically.
+
+![image](https://github.com/user-attachments/assets/1dbc8975-3328-4215-bce4-d7487a8f2ba2)
+
+You can also hide them instead of deleting them completely. (Order 0 = hidden)
+
+You can unhide by following the `Hidden` link on the manage license page
+
+![image](https://github.com/user-attachments/assets/d9783746-18f6-4e7d-8575-e6898d180c9d)
+
+
 ## New Options
 
 New site options and preferences are documented in wiki at [ampache7-for-users](https://github.com/ampache/ampache/wiki/ampache7-for-users)
