@@ -165,20 +165,6 @@ This is a change in behaviour but is not considered breaking as the `errorMessag
 
 Now it can be used for more complicated error handling.
 
-## Upload catalogs are now a per-user choice
-
-You can now use different upload catalogs for different users.
-
-![image](https://github.com/ampache/ampache/assets/1305249/e2a97ee2-4dcf-4a23-949f-c5de810ef79f)
-
-This change removes the existing preference and will try to copy the existing preference value to all users.
-
-The preference level defaults to Admin users but can be changed from the options page `preferences.php?action=admin&tab=options`
-
-Set your access level to allow users to replace their settings or use 'Apply to all' to keep existing behaviour.
-
-![image](https://github.com/ampache/ampache/assets/1305249/5f3c6f0e-8d3e-4e39-9ccb-12342818cbbb)
-
 ## New Config Options
 
 ```
