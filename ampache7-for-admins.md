@@ -47,7 +47,7 @@ Press `y` and enter to discard the change.
 
 You can check out the latest builds of Ampache7 using [docker](https://github.com/ampache/ampache-docker).
 
-Just check out the `ampache/ampache:preview` or `ampache/ampache:nosql-preview` tag to get these builds.
+Just check out the `ampache/ampache:develop` or `ampache/ampache:nosql-develop` tag to get these builds.
 
 You can also check out the latest builds of Ampache7 using git.
 
