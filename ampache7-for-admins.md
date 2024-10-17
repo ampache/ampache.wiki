@@ -152,15 +152,7 @@ https://music.com.au/image.php?action=show_user_avatar&object_id=1&thumb=4
 
 ## Material Icons have replaced a lot of the old PNG files
 
-We're now using [Google Material Symbols & Icons](https://fonts.google.com/icons) to refresh some of the older icons on the site.
-
-If you see the question mark, it means the requested SVG was not found.
-
-![image](https://github.com/ampache/ampache/assets/1305249/214f57dd-6abe-4757-9354-1ce9ea15318e)
-
-Instead of loading from URL's the icons are loaded from the XML and they look pretty good!
-
-![image](https://github.com/ampache/ampache/assets/1305249/0d5bb39e-bb84-4a53-83da-ca7744572898)
+This is a viaual change to default theme icons and the change is documented in wiki at [ampache7-for-users](https://github.com/ampache/ampache/wiki/ampache7-for-users#material-icons-have-replaced-a-lot-of-the-old-png-files)
 
 ## API errorMessage fields are not translated
 
