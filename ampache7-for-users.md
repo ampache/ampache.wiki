@@ -40,9 +40,36 @@ Now you can share it with other people but not the whole server.
 
 This allows the users to add and remove songs from the list. (They can not delete or edit other options)
 
-## New Options
+## Extended user activity media links
+
+Show the parent of the media on the user activity row (If it has one!)
+
+![image](https://github.com/user-attachments/assets/9673d66b-21b8-4ae3-a7e0-adbb718c5a39)
+
+## Added bandcamp search to library item pages
+
+Quick and easy link to bandcamp search based on the current object type
+
+![image](https://github.com/user-attachments/assets/9d3bfb1a-3f5a-4de9-8e85-ffa4974c1619)
+
+## New Database Options / User preferences
 
 Preferences and options galore!
+
+### Show dashboard links on the index instead of browse pages
+
+`Use Dashboard links for the index page header`
+
+If you use the light sidebar you might want users to avoid the browse pages. use this option to swap a brows for a dashboard
+
+![image](https://github.com/user-attachments/assets/8efb2f3a-11cf-4519-b85e-0793913b50a6)
+
+
+### Skip stat recording on API streams
+
+Added `api_always_download` which functions the same way as `subsonic_always_download`
+
+`Force API streams to download. (Enable scrobble in your client to record stats)`
 
 ### User profile picture in the header
 
@@ -53,6 +80,14 @@ There is a new user preference to use the user avatar as part of the main page h
 When enabled this will use your Avatar and ignore `Custom URL - Logo` if set.
 
 ![image](https://github.com/user-attachments/assets/72f23d99-4f17-414c-b868-ef049cc757ab)
+
+### Playlist media link extension
+
+This preference will show you the parent of the object (if applicable) in the playlist media row
+
+`Show extended links for playlist media`
+
+![image](https://github.com/user-attachments/assets/9e6c3207-cbe4-4ead-8756-81fa1f760f01)
 
 ### Sidebar options to hide and order
 
@@ -77,6 +112,12 @@ You can also hide everything if you want without affecting the other layouts
 Setting different CSS orders will change the order they are displayed. Setting the preferences to 0 will fall back to their default values
 
 ![image](https://github.com/user-attachments/assets/7dde5a97-fc2f-4933-ac2c-9246ce3d22e7)
+
+### Hide different search icons from object pages
+
+There are now options to hide search links from library item pages.
+
+![image](https://github.com/user-attachments/assets/61fe42c2-09a2-4f2b-b0a8-6d9fb7dc4ff1)
 
 ## New Plugin - Homepage Dashboard
 
