@@ -73,7 +73,7 @@ If you use the light sidebar you might want users to avoid the browse pages. use
 
 ### Skip stat recording on API streams
 
-Added `api_always_download` which functions the same way as `subsonic_always_download`
+This preference functions the same way as `subsonic_always_download` but for the Ampache API
 
 `Force API streams to download. (Enable scrobble in your client to record stats)`
 
