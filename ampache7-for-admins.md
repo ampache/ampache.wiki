@@ -150,10 +150,6 @@ Ampache7 user avatar links now use their own action
 https://music.com.au/image.php?action=show_user_avatar&object_id=1&thumb=4
 ```
 
-## Material Icons have replaced a lot of the old PNG files
-
-This is a viaual change to default theme icons and the change is documented in wiki at [ampache7-for-users](https://github.com/ampache/ampache/wiki/ampache7-for-users#material-icons-have-replaced-a-lot-of-the-old-png-files)
-
 ## API errorMessage fields are not translated
 
 [API6 Errors](https://ampache.org/api/api-errors) return an error object with the following parts:
@@ -182,22 +178,6 @@ The preference level defaults to Admin users but can be changed from the options
 Set your access level to allow users to replace their settings or use 'Apply to all' to keep existing behaviour.
 
 ![image](https://github.com/ampache/ampache/assets/1305249/5f3c6f0e-8d3e-4e39-9ccb-12342818cbbb)
-
-## Playlist collaboration
-
-To make a shared playlist that other users could add to used to rely on you creating a smartlist and adding public shared lists to the search.
-
-Now you can share a playlist with a user and there is no longer a requirement to make it public.
-
-Select the users you want to share with in the Collaborate list and then save.
-
-![Screenshot 2024-07-10 135218](https://github.com/ampache/ampache/assets/1305249/f2f2f9d4-9de8-45a9-a222-3f053bf89de2)
-
-Now you can share it with other people but not the whole server.
-
-![image](https://github.com/ampache/ampache/assets/1305249/539a773f-2cec-466b-949c-35e14d5d6055)
-
-This allows the users to add and remove songs from the list. (They can not delete or edit other options)
 
 ## New Config Options
 
