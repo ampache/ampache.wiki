@@ -61,6 +61,16 @@ Check out the [wiki - Installation](https://github.com/ampache/ampache/wiki/Inst
 git clone -b patch7 https://github.com/ampache/ampache.git ampache
 ```
 
+## Rollback to Ampache6
+
+There is now the ability to downgrade your database from Ampache7 back to Ampache6 using the cli.
+
+If you want to go back and wait for a newer release simply run the update command and the database will be downgraded to match your version.
+
+`bin/cli admin:updateDatabase -e`
+
+![image](https://github.com/user-attachments/assets/db7bcbdb-de94-4db2-86a3-2151646ae877)
+
 ## PHP Version support
 
 The first major change is that Ampache7 supports PHP8.2+ **ONLY**!
