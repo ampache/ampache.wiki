@@ -67,7 +67,7 @@ There is now the ability to downgrade your database from Ampache7 back to Ampach
 
 If you want to go back and wait for a newer release simply run the update command and the database will be downgraded to match your version.
 
-`bin/cli admin:updateDatabase -e`
+`php bin/cli admin:updateDatabase -e`
 
 ![image](https://github.com/user-attachments/assets/db7bcbdb-de94-4db2-86a3-2151646ae877)
 
