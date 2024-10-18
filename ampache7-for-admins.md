@@ -116,6 +116,8 @@ npm run build
 
 Check out [update_from_git.sh](https://github.com/ampache/ampache/blob/patch7/docs/examples/update_from_git.sh) for an updated example.
 
+**NOTE** The commands to update NPM packages can't be triggered by PHP, so the first time you install from Git you **must** run the npm commands from the cli. (or use a zip package)
+
 ## Clips, Movie, TV and Personal Video types have been removed
 
 As Ampache focuses on music, it has been decided to remove the additional video types and provide one option for video catalogs.
