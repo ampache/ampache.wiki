@@ -6,7 +6,7 @@ Ampache has always encouraged API clients and will one day support the removal o
 
 We've created a new release type for Ampache7 ([client7](https://github.com/ampache/ampache/tree/client7)) that allows you to put your client in the root of the public folder and hide Ampache in a subfolder. (currently `/client`)
 
-We still have to include some of the content in the base folder so hopefully your client can make sure to no overwrite these.
+We still have to include some of the content in the base folder so hopefully your client can make sure you don't overwrite these folders.
 
 ![image](https://github.com/user-attachments/assets/e5226393-4f9e-4139-8776-22302a087c7d)
 
