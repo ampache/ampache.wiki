@@ -118,6 +118,14 @@ Check out [update_from_git.sh](https://github.com/ampache/ampache/blob/patch7/do
 
 **NOTE** The commands to update NPM packages can't be triggered by PHP, so the first time you install from Git you **must** run the npm commands from the cli. (or use a zip package)
 
+## New release type CLIENT
+
+With Ampache7 you can build your own API client and use it in the base url instead of as a sub folder.
+
+This will be documented and expanded further in time but you can use it right now if you're knowledgable enough with a web server
+
+[wiki](https://github.com/ampache/ampache/wiki/Ampache7-client-structure-install-type)
+
 ## Clips, Movie, TV and Personal Video types have been removed
 
 As Ampache focuses on music, it has been decided to remove the additional video types and provide one option for video catalogs.
