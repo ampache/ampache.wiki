@@ -8,12 +8,12 @@
 * [Ampache Use Cases](Ampache-Use-Cases)
 * [Screenshots](https://ampache.github.io/#preview)
 * [Troubleshooting](Troubleshooting)
+  * [Ampache7 for Admins](ampache7-for-admins)
+  * [Ampache7 for Users](ampache7-for-users)
   * [Ampache6 for Admins](ampache6-details)
   * [Ampache6 for Users](ampache6-for-users)
   * [Frequently Asked Questions](FAQ)
   * [Enabling Charts and Graphs](chart-faq)
-  * [Ampache7 for Admins](ampache7-for-admins)
-  * [Ampache7 for Users](ampache7-for-users)
 * [Template for submitting issues](Issues)
 
 ## Installation
