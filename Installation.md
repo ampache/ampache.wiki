@@ -218,7 +218,7 @@ server {
     add_header X-Download-Options noopen;
     add_header X-Permitted-Cross-Domain-Policies none;
     add_header X-Frame-Options "SAMEORIGIN" always;
-    add_header Referrer-Policy "no-referrer";
+    add_header Referrer-Policy "same-origin";
     add_header Content-Security-Policy "script-src 'self' 'unsafe-inline' 'unsafe-eval'; frame-src 'self'; object-src 'self'";
 
     # Avoid information leak
