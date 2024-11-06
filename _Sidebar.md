@@ -10,8 +10,6 @@
 * [Troubleshooting](Troubleshooting)
   * [Ampache7 for Admins](ampache7-for-admins)
   * [Ampache7 for Users](ampache7-for-users)
-  * [Ampache6 for Admins](ampache6-details)
-  * [Ampache6 for Users](ampache6-for-users)
   * [Frequently Asked Questions](FAQ)
   * [Enabling Charts and Graphs](chart-faq)
 * [Template for submitting issues](Issues)
@@ -93,11 +91,14 @@
 
 ## Help
 
+* [Import Last.FM data into Ampache](import-lastfm-data)
 * [Upload Catalogs](upload-catalogs)
 * [Understanding Preferences](preferences-explained)
 
 ## Older information
 
+* [Ampache6 for Admins](ampache6-details)
+* [Ampache6 for Users](ampache6-for-users)
 * [Ampache5 for Admins](Ampache-next-Changes)
 * [Ampache5 for Users](Ampache-5-for-users)
 * [Ampache5 cli](cli-faq)
