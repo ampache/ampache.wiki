@@ -14,12 +14,14 @@ These are all system options which means that you can not set up individual uplo
 
 To configure these settings, navigate to the `System` settings page `preferences.php?action=admin&tab=system`
 
+![image](https://user-images.githubusercontent.com/1305249/205207875-f454f88a-8630-48b4-9991-7f77521655a1.png)
+
 **NOTE** In Ampache7 this was changed to a per-user preference which is available from the options pages.
 
 * Admin `preferences.php?action=admin&tab=options`
 * User `preferences.php?tab=options`
 
-![image](https://user-images.githubusercontent.com/1305249/205207875-f454f88a-8630-48b4-9991-7f77521655a1.png)
+![image](https://github.com/user-attachments/assets/91d89a83-17d4-406e-bf2c-e13e4bc0ea19)
 
 Lets explain the settings:
 
