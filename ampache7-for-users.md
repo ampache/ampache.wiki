@@ -16,6 +16,12 @@ Instead of loading from URL's the icons are loaded from the XML and they look pr
 
 ![image](https://github.com/ampache/ampache/assets/1305249/0d5bb39e-bb84-4a53-83da-ca7744572898)
 
+If you have issues with your icon color or size this is usually because the CSS has been cached and has not updated after the upgrade.
+
+![image](https://github.com/user-attachments/assets/e926f1a2-95d3-4a44-a955-86c0a523bba7)
+
+Clear your site data and cookies to refresh your CSS
+
 ## Upload catalogs are now a per-user choice
 
 You can now use different upload catalogs for different users.
