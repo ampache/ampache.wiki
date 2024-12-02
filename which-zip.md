@@ -4,7 +4,11 @@ Ampache supports a lot of different install options.
 
 Builds are created and tested for all zips but the majority of users will be using the default releases.
 
-## Public, the default release type
+The default Ampache code structure is built around keeping web data in a /public folder outside the project root.
+
+This release type is known as the public structure.
+
+## The default public structure releases
 
 The default Ampache release zips are built and named using this naming convention
 
@@ -22,11 +26,7 @@ e.g. ampache-7.0.1_public.zip
 
 ## Alternative Ampache releases
 
-The default Ampache code structure is built around keeping web data in a /public folder outside the project root.
-
-This release type is known as the public structure.
-
-Besides these releases Ampache also provides 2 alternative code structures.
+In addition to the default public releases; Ampache also provides 2 alternative code structures.
 
 ### Squashed
 
@@ -44,6 +44,6 @@ Documentation for the client release is available in the [wiki](https://github.c
 
 This is the reverse of the squashed structure; putting the client website inside a subfolder in the public web root.
 
-Use this release if you want to use an alternative API client or website for Ampache.
+Use this release if you want to use an alternative API client or website for Ampache on the base URL and use the Ampache website as a backend area.
 
 All zip releases use the `_client` suffix to denote the different structure.
