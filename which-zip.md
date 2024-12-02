@@ -4,7 +4,7 @@ Ampache supports a lot of different install options.
 
 Builds are created and tested for all zips but the majority of users will be using the default releases.
 
-## Defaults
+## Public, the default release type
 
 The default Ampache release zips are built and named using this naming convention
 
