@@ -6,7 +6,23 @@ Builds are created and tested for all zips but the majority of users will be usi
 
 The default Ampache code structure is built around keeping web data in a /public folder outside the project root.
 
-This release type is known as the public structure.
+This release type is known as the `public` structure.
+
+## TLDR
+
+Ampache has three different build types called `public` (default), `squashed` and `client`.
+
+Squashed and Client zips will be listed with a suffix at the end of the filename (e.g. `_squashed`) So the defaults are shown first.
+
+For Ampache 7.3.0 the default release for php8.4 is `./ampache-7.3.0_all_php8.4.zip` and is compiled with composer and NPM packages for php8.4.
+
+The following packages are shipped without PHP or NPM packages installed and require you do do that manually.
+
+* ampache-7.3.0_public.zip
+* ampache-7.3.0_client.zip
+* ampache-7.3.0_squashed.zip
+
+When in doubt got with ./ampache-%VERSION%_all_%PHPVERSION%.zip
 
 ## The default public structure releases
 
