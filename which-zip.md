@@ -22,7 +22,7 @@ The following packages are shipped without PHP or NPM packages installed and req
 * ampache-7.3.0_client.zip
 * ampache-7.3.0_squashed.zip
 
-When in doubt got with ./ampache-%VERSION%_all_%PHPVERSION%.zip
+When in doubt got with `ampache-%VERSION%_all_%PHPVERSION%.zip`
 
 ## The default public structure releases
 
