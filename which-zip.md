@@ -12,7 +12,7 @@ This release type is known as the `public` structure.
 
 Ampache has three different build types called `public` (default), `squashed` and `client`.
 
-Squashed and Client zips will be listed with a suffix at the end of the filename (e.g. `_squashed`) So the defaults are shown first.
+Squashed and Client zips will be listed with a suffix at the end of the filename (e.g. `_squashed`) so the defaults are shown first.
 
 For Ampache 7.3.0 the default release for php8.4 is `./ampache-7.3.0_all_php8.4.zip` and is compiled with composer and NPM packages for php8.4.
 
