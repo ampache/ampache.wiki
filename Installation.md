@@ -93,7 +93,7 @@ Here's an easy example that covers a Debian/Ubuntu webserver
 wget https://getcomposer.org/download/latest-stable/composer.phar
 sudo mv composer.phar /usr/local/bin/composer
 sudo chmod +x /usr/local/bin/composer
-sudo chwon www-data:www-data /var/www -R
+sudo chown www-data:www-data /var/www -R
 sudo su - www-data -s /bin/bash
 cd /var/www
 git clone -b release6 https://github.com/ampache/ampache.git ampache
