@@ -116,7 +116,7 @@ npm run build
 
 Check out [update_from_git.sh](https://github.com/ampache/ampache/blob/patch7/docs/examples/update_from_git.sh) for an updated example.
 
-**NOTE** The commands to update NPM packages can't be triggered by PHP, so the first time you install from Git you **must** run the npm commands from the cli. (or use a zip package)
+**NOTE** ~~The commands to update NPM packages can't be triggered by PHP, so the first time you install from Git you **must** run the npm commands from the cli. (or use a zip package)~~ This should be resolved now in Ampache 7.4.0+
 
 ## New release type CLIENT
 
