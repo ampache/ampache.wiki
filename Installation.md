@@ -61,8 +61,8 @@ Management of your deployment can be much easier if you use a git checkout rathe
 
 These commands will check out the latest Ampache code without having to download or unpack a zip file:
 
+* `git clone -b release7 https://github.com/ampache/ampache.git ampache`
 * `git clone -b release6 https://github.com/ampache/ampache.git ampache`
-* `git clone -b release5 https://github.com/ampache/ampache.git ampache`
 * `git clone -b develop https://github.com/ampache/ampache.git ampache`
 
 ### Install Composer
