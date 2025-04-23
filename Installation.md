@@ -75,6 +75,33 @@ If you cannot use Composer, you should download the release archive *ampache-x.x
 
 For Mac users (High Sierra & Mojave) - brew install composer
 
+## Ampache7 requires NPM for JS package installation
+
+When you update Ampache you need to add another step to the update processes.
+
+In addition to composer install you need to update the NPM packages.
+
+The minimum nodejs version is **v15** or higher and supported packages are available in:
+* Debian bookworm (stable)
+* Ubuntu 23.10
+* Ubuntu LTS 24.04
+
+Check your version prior to upgrading.
+
+![image](https://github.com/ampache/ampache/assets/1305249/4fa526a6-fc68-4890-ac5d-6a44be7a9a2c)
+
+When you're updating from git add the npm commands to the end of your scripts.
+
+```
+cd /var/www/ampache
+git pull
+composer install --no-dev --prefer-source --no-interaction
+npm install
+npm run build
+```
+
+Check out [update_from_git.sh](https://github.com/ampache/ampache/blob/patch7/docs/examples/update_from_git.sh) for an updated example.
+
 ### Emplacement
 
 The project root folder of the Ampache is not the web root anymore.
