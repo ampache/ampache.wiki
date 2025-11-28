@@ -48,7 +48,7 @@ In addition to the default public releases; Ampache also provides 2 alternative 
 
 Before Ampache 5, everything was in the project root.
 
-The code was update to the current public structure and the squashed release was created for situations where people are unable to use the new type.
+The code was updated to the current public structure and the squashed release was created for situations where people are unable to use the new type.
 
 It is recommended that you don't use this release unless you have to.
 
