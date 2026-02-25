@@ -1,6 +1,7 @@
-# Which zip file do I use?
 
-Moved to [ampache.org](https://ampache.org/docs/information/which-zip)
+**NOTICE** The wiki has moved to [ampache.org](https://ampache.org/docs/information/which-zip)
+
+# Which zip file do I use?
 
 Ampache supports a lot of different install options.
 
